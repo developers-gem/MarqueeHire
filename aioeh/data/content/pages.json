@@ -1,0 +1,2256 @@
+[
+  {
+    "id": "page-home",
+    "path": "/",
+    "title": "Home",
+    "template": "landing",
+    "seo": {
+      "title": "Marquee Hire Ireland | Wedding, Party & Event Hire | All in One Event Hire",
+      "description": "Award-winning marquee and event hire from Wexford. Wedding marquees, corporate events, parties, festivals and party equipment hire nationwide. Request your estimate today.",
+      "ogImage": "gal-10"
+    },
+    "blocks": [
+      {
+        "id": "home-hero",
+        "type": "hero",
+        "data": {
+          "variant": "slider",
+          "eyebrow": "Award-winning marquee & event hire",
+          "heading": "Marquees and events,",
+          "headingAccent": "beautifully done",
+          "subheading": "A complete, full-service marquee and event hire company. We work with you from the first phone call to the final take-down — so your event is as effortless and as memorable as possible.",
+          "media": "gal-10",
+          "slides": [
+            "gal-10",
+            "pg-77d84d16-4f54-4ff0-a7f8-e5e3c3be632b",
+            "gal-2016-07-23-10-01-17",
+            "gal-2020-03-14-19-03-16"
+          ],
+          "ctas": [
+            {
+              "label": "Receive an estimate",
+              "href": "/receive-an-estimate/",
+              "variant": "primary"
+            },
+            {
+              "label": "Explore marquee hire",
+              "href": "/marquee-hire/",
+              "variant": "light"
+            }
+          ],
+          "height": "full",
+          "align": "left",
+          "overlay": 50
+        }
+      },
+      {
+        "id": "home-trust",
+        "type": "trustBar",
+        "data": {
+          "items": [
+            {
+              "icon": "award",
+              "label": "Award winning"
+            },
+            {
+              "icon": "sparkle",
+              "label": "Complete hire service"
+            },
+            {
+              "icon": "tent",
+              "label": "In-house marquee design team"
+            },
+            {
+              "icon": "clock",
+              "label": "20 years’ industry experience"
+            },
+            {
+              "icon": "shield",
+              "label": "Fully insured"
+            },
+            {
+              "icon": "check",
+              "label": "Health & safety compliant"
+            }
+          ]
+        }
+      },
+      {
+        "id": "home-intro",
+        "type": "intro",
+        "surface": "white",
+        "data": {
+          "eyebrow": "All in One Event Hire",
+          "heading": "Complete, professional events — without a hitch",
+          "body": "<p>All in One Event Hire is an award-winning, complete-service marquee and event hire company. Since 2007 we have built an excellent reputation for exceptional marquee weddings, corporate events and high-end parties.</p><p>We work with every client from the initial enquiry to the final marquee erection and beyond. We look after every detail — from the design of your marquee to the furnishings and lighting. You decide; we make it happen. You save time and stress, and the job gets done the way it needs to be done.</p>",
+          "bullets": [
+            "Marquees designed to the highest European wind-loading and safety standards",
+            "Furniture, tableware, lighting, power and toilet facilities from one point of contact",
+            "Dedicated on-site technician for large events",
+            "Every site left exactly as we found it"
+          ],
+          "media": "pg-old-but-modern-7",
+          "secondaryMedia": "gal-2016-05-27-09-54-49",
+          "ctas": [
+            {
+              "label": "About us",
+              "href": "/about-us/",
+              "variant": "secondary"
+            }
+          ]
+        }
+      },
+      {
+        "id": "home-services",
+        "type": "serviceGrid",
+        "surface": "dark",
+        "data": {
+          "eyebrow": "Marquee hire",
+          "heading": "Marquees for every occasion",
+          "intro": "Beautiful solid-glass and soft-walled marquees that transform any outdoor space into a stunning venue — whatever the weather.",
+          "columns": 3,
+          "items": [
+            {
+              "title": "Weddings",
+              "text": "Your day, your way — at home or the venue of your choice.",
+              "href": "/marquee-hire/weddings/",
+              "media": "gal-cawley-wedding-24"
+            },
+            {
+              "title": "Corporate events",
+              "text": "Launches, conferences, gala dinners and client days.",
+              "href": "/marquee-hire/event-marquees/",
+              "media": "gal-crowne-plaza-2018-18"
+            },
+            {
+              "title": "Parties",
+              "text": "Birthdays, anniversaries, communions and Christmas parties.",
+              "href": "/marquee-hire/party-marquees/",
+              "media": "pg-ultra-modern-led-21st-27"
+            },
+            {
+              "title": "Festivals",
+              "text": "Music, food, sporting and agricultural shows.",
+              "href": "/marquee-hire/festivals/",
+              "media": "pg-large-scale-marquee-event-1"
+            },
+            {
+              "title": "Long term hire",
+              "text": "Extra space for offices, warehousing and venues.",
+              "href": "/marquee-hire/long-term-hire/",
+              "media": "pg-34308a55-6664-4498-94a3-2bc79c932bbd"
+            },
+            {
+              "title": "Planning service",
+              "text": "Consultation, site visit, quote and on-site support.",
+              "href": "/marquee-hire/planning-service/",
+              "media": "pg-3d158a40-e9ea-4eba-931b-a9fea714d8ec"
+            }
+          ],
+          "cta": {
+            "label": "Receive an estimate",
+            "href": "/receive-an-estimate/",
+            "variant": "primary"
+          }
+        }
+      },
+      {
+        "id": "home-products",
+        "type": "categoryShowcase",
+        "surface": "white",
+        "data": {
+          "eyebrow": "Product hire",
+          "heading": "Everything for the table, bar and kitchen",
+          "intro": "Rent a full selection of equipment whether your event is in one of our marquees or at home. All our hire products come prepared, polished and packaged — ready to use.",
+          "limit": 11,
+          "cta": {
+            "label": "Browse all product hire",
+            "href": "/product-hire/",
+            "variant": "secondary"
+          }
+        }
+      },
+      {
+        "id": "home-packages",
+        "type": "productShowcase",
+        "surface": "ivory",
+        "data": {
+          "eyebrow": "Order online",
+          "heading": "Home party packages",
+          "intro": "Complete tableware for 10 or 20 guests, ready for collection from our Wexford showroom. Choose your date, place your order and we’ll confirm availability.",
+          "source": "packages",
+          "limit": 3,
+          "cta": {
+            "label": "Order online",
+            "href": "/product-hire/party-packages/",
+            "variant": "primary"
+          }
+        }
+      },
+      {
+        "id": "home-mosaic",
+        "type": "photoMosaic",
+        "surface": "white",
+        "data": {
+          "eyebrow": "Featured events",
+          "heading": "Spaces our clients will never forget",
+          "intro": "A glimpse of recent weddings, parties and corporate events we’ve designed, built and looked after.",
+          "images": [
+            "pg-77d84d16-4f54-4ff0-a7f8-e5e3c3be632b",
+            "gal-2019-05-25-18-21-43",
+            "gal-chic-wedding-with-a-room-with-a-view-18",
+            "pg-img-20220519-wa0003",
+            "gal-2020-03-14-19-05-13",
+            "gal-lanterns-in-the-sky-3",
+            "gal-norton-wedding-7"
+          ],
+          "cta": {
+            "label": "View the gallery",
+            "href": "/gallery/",
+            "variant": "secondary"
+          }
+        }
+      },
+      {
+        "id": "home-why",
+        "type": "features",
+        "surface": "stone",
+        "data": {
+          "eyebrow": "Why choose us",
+          "heading": "Ten reasons clients work with us — here are six",
+          "columns": 3,
+          "items": [
+            {
+              "icon": "users",
+              "title": "An experienced team",
+              "text": "A professionally experienced team with a record of successful events of every size."
+            },
+            {
+              "icon": "clock",
+              "title": "Replies within 2 working days",
+              "text": "Our client promise: every enquiry is answered within two working days."
+            },
+            {
+              "icon": "euro",
+              "title": "No hidden costs",
+              "text": "Transparent costs, impartial and qualified advice, and realistic timelines."
+            },
+            {
+              "icon": "clipboard",
+              "title": "One point of contact",
+              "text": "Marquee, furniture, tableware, lighting, power and toilets — all from one team."
+            },
+            {
+              "icon": "wrench",
+              "title": "Equipment you can rely on",
+              "text": "Extensive checks on every item before your event, so all that is promised is present and working."
+            },
+            {
+              "icon": "leaf",
+              "title": "Sites left as we found them",
+              "text": "We take pride in our work — every event site is left exactly as we found it."
+            }
+          ]
+        }
+      },
+      {
+        "id": "home-stats",
+        "type": "stats",
+        "surface": "brand",
+        "data": {
+          "eyebrow": "Experience & achievements",
+          "heading": "Trusted at Ireland’s weddings, shows and corporate events",
+          "items": [
+            {
+              "value": "2007",
+              "label": "Established",
+              "detail": "Based in Wexford, serving Ireland"
+            },
+            {
+              "value": "20",
+              "label": "Years’ industry experience",
+              "detail": "In-house marquee design team"
+            },
+            {
+              "value": "120+",
+              "label": "Products for hire",
+              "detail": "Tableware, furniture & equipment"
+            },
+            {
+              "value": "1st",
+              "label": "Marquee Event Showroom in Ireland",
+              "detail": "Clonard Road, Wexford"
+            }
+          ],
+          "awards": [
+            {
+              "title": "Winner — Irish Wedding Specialist Supplier of the Year",
+              "detail": "The 4th Irish Wedding Awards, 2020"
+            },
+            {
+              "title": "Finalist — Top 10 Wedding Specialist Suppliers",
+              "detail": "The 3rd Irish Wedding Awards, 2019"
+            }
+          ]
+        }
+      },
+      {
+        "id": "home-testimonials",
+        "type": "testimonials",
+        "surface": "white",
+        "data": {
+          "eyebrow": "Client testimonials",
+          "heading": "What our clients say",
+          "intro": "A selection of what our lovely clients have had to say about All in One Event Hire.",
+          "limit": 10,
+          "cta": {
+            "label": "Read all testimonials",
+            "href": "/testimonials/",
+            "variant": "secondary"
+          }
+        }
+      },
+      {
+        "id": "home-galleries",
+        "type": "galleryShowcase",
+        "surface": "ivory",
+        "data": {
+          "eyebrow": "Recent projects",
+          "heading": "Explore our galleries",
+          "slugs": [
+            "wedding",
+            "wedding-marquees-outside-view",
+            "corporate",
+            "festivals",
+            "home-parties",
+            "long-term-hire"
+          ],
+          "limit": 6,
+          "cta": {
+            "label": "All galleries",
+            "href": "/gallery/",
+            "variant": "secondary"
+          }
+        }
+      },
+      {
+        "id": "home-news",
+        "type": "latestPosts",
+        "surface": "white",
+        "data": {
+          "eyebrow": "News & articles",
+          "heading": "Advice & news from All in One",
+          "slugs": [
+            "why-choose-a-marquee-wedding",
+            "irish-wedding-awards-2020",
+            "table-size-guide"
+          ],
+          "limit": 3,
+          "cta": {
+            "label": "All news",
+            "href": "/news/",
+            "variant": "secondary"
+          }
+        }
+      },
+      {
+        "id": "home-cta",
+        "type": "ctaBanner",
+        "data": {
+          "eyebrow": "Let’s start planning",
+          "heading": "Your day, your way — let’s talk about your event",
+          "text": "Tell us about your plans and one of our team will be in touch within 2 working days. Or visit our showroom in Wexford to see everything in person.",
+          "media": "gal-2019-05-24-10-32-10",
+          "ctas": [
+            {
+              "label": "Receive an estimate",
+              "href": "/receive-an-estimate/",
+              "variant": "primary"
+            },
+            {
+              "label": "Contact us",
+              "href": "/contact-us/",
+              "variant": "light"
+            }
+          ],
+          "phone": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "page-marquee-hire",
+    "path": "/marquee-hire/",
+    "title": "Marquee Hire",
+    "template": "landing",
+    "seo": {
+      "title": "Marquee Hire Ireland — Glass & Soft-Walled Marquees",
+      "description": "Beautiful solid-glass and soft-walled marquees for weddings, corporate events, parties and festivals, with furniture, tableware, toilets and power supplied. Based in Wexford, serving Ireland.",
+      "ogImage": "gal-2016-07-23-10-01-17"
+    },
+    "blocks": [
+      {
+        "id": "mh-hero",
+        "type": "hero",
+        "data": {
+          "variant": "image",
+          "eyebrow": "Marquee hire",
+          "heading": "Marquees for every occasion,",
+          "headingAccent": "no matter how big or small",
+          "subheading": "Contemporary, incredibly versatile marquees that transform any outdoor space into a stunning event venue — regardless of the weather.",
+          "media": "gal-2016-07-23-10-01-17",
+          "ctas": [
+            {
+              "label": "Receive an estimate",
+              "href": "/receive-an-estimate/",
+              "variant": "primary"
+            }
+          ],
+          "height": "large",
+          "align": "left",
+          "overlay": 45
+        }
+      },
+      {
+        "id": "mh-trust",
+        "type": "trustBar",
+        "data": {
+          "items": [
+            {
+              "icon": "award",
+              "label": "Award winning"
+            },
+            {
+              "icon": "tent",
+              "label": "Glass & soft-walled marquees"
+            },
+            {
+              "icon": "shield",
+              "label": "European safety standards"
+            },
+            {
+              "icon": "users",
+              "label": "Trained erection crews"
+            }
+          ]
+        }
+      },
+      {
+        "id": "mh-intro",
+        "type": "mediaText",
+        "surface": "white",
+        "data": {
+          "eyebrow": "Personalised to you",
+          "heading": "Every detail just as you visualised it",
+          "body": "<p>We have a range of beautiful solid-glass walled and soft-walled marquees to suit every occasion. We work with you to personalise your event and make sure every detail of your marquee is just as you imagined.</p><p>From the first phone conversation through to the final take-down after the event, we are there to assist you every step of the way. We can also supply all your furniture, tabletop, toilet and power supply options.</p>",
+          "bullets": [],
+          "media": "gal-2020-03-14-19-03-16",
+          "mediaPosition": "right",
+          "ctas": [
+            {
+              "label": "See product hire",
+              "href": "/product-hire/",
+              "variant": "secondary"
+            }
+          ]
+        }
+      },
+      {
+        "id": "mh-services",
+        "type": "serviceGrid",
+        "surface": "ivory",
+        "data": {
+          "eyebrow": "Our services",
+          "heading": "How we can help",
+          "columns": 3,
+          "items": [
+            {
+              "title": "Weddings",
+              "text": "Bespoke wedding marquees, ceremonies and receptions.",
+              "href": "/marquee-hire/weddings/",
+              "media": "gal-garden-party-wedding-44"
+            },
+            {
+              "title": "Corporate events",
+              "text": "Product launches, conferences and gala dinners.",
+              "href": "/marquee-hire/event-marquees/",
+              "media": "pg-sulzer-2"
+            },
+            {
+              "title": "Parties",
+              "text": "Landmark birthdays, anniversaries and celebrations.",
+              "href": "/marquee-hire/party-marquees/",
+              "media": "gal-mackenzie-party-16-3"
+            },
+            {
+              "title": "Festivals",
+              "text": "Music, food and agricultural shows.",
+              "href": "/marquee-hire/festivals/",
+              "media": "gal-staff-relay-8"
+            },
+            {
+              "title": "Long term hire",
+              "text": "Temporary offices, storage and extra space.",
+              "href": "/marquee-hire/long-term-hire/",
+              "media": "pg-2020-07-11-12-17-31"
+            },
+            {
+              "title": "Wedding packages",
+              "text": "Compare our A, B and C marquee packages.",
+              "href": "/marquee-hire/wedding-packages/",
+              "media": "pg-white-042-16"
+            }
+          ]
+        }
+      },
+      {
+        "id": "mh-process",
+        "type": "process",
+        "surface": "white",
+        "data": {
+          "eyebrow": "How it works",
+          "heading": "From enquiry to completion",
+          "steps": [
+            {
+              "title": "Consultation & estimate",
+              "text": "Based on your guest numbers and the package you choose."
+            },
+            {
+              "title": "Site visit",
+              "text": "We assess the best location for the marquee and facilities."
+            },
+            {
+              "title": "Comprehensive quote",
+              "text": "Every element we’ll organise, from lighting to seating."
+            },
+            {
+              "title": "We build, you enjoy",
+              "text": "Trained crews erect early; we remove everything meticulously after."
+            }
+          ],
+          "cta": {
+            "label": "Our planning service",
+            "href": "/marquee-hire/planning-service/",
+            "variant": "secondary"
+          }
+        }
+      },
+      {
+        "id": "mh-testimonials",
+        "type": "testimonials",
+        "surface": "stone",
+        "data": {
+          "eyebrow": "Client testimonials",
+          "heading": "Trusted by couples, companies and communities",
+          "limit": 8
+        }
+      },
+      {
+        "id": "mh-cta",
+        "type": "ctaBanner",
+        "data": {
+          "heading": "Ready to plan your marquee?",
+          "text": "Tell us about your event and we’ll be in touch within 2 working days.",
+          "media": "gal-2016-07-30-18-06-47",
+          "ctas": [
+            {
+              "label": "Receive an estimate",
+              "href": "/receive-an-estimate/",
+              "variant": "primary"
+            }
+          ],
+          "phone": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "page-weddings",
+    "path": "/marquee-hire/weddings/",
+    "title": "Wedding Marquees",
+    "template": "landing",
+    "seo": {
+      "title": "Wedding Marquee Hire Ireland — Your Day, Your Way",
+      "description": "Award-winning wedding marquee hire. We plan, organise and implement every detail of your marquee wedding — catering equipment, bar, furniture, lighting, dance floors and toilets.",
+      "ogImage": "gal-cawley-wedding-24"
+    },
+    "blocks": [
+      {
+        "id": "wd-hero",
+        "type": "hero",
+        "data": {
+          "variant": "image",
+          "eyebrow": "Wedding marquees",
+          "heading": "Let us build your day,",
+          "headingAccent": "your way",
+          "subheading": "Every couple dreams of an unforgettable wedding that takes place without a hitch. We’re 100% committed to getting every detail right — in the location of your choice.",
+          "media": "gal-cawley-wedding-24",
+          "ctas": [
+            {
+              "label": "Receive an estimate",
+              "href": "/receive-an-estimate/",
+              "variant": "primary"
+            },
+            {
+              "label": "Wedding packages",
+              "href": "/marquee-hire/wedding-packages/",
+              "variant": "light"
+            }
+          ],
+          "height": "large",
+          "align": "left",
+          "overlay": 45
+        }
+      },
+      {
+        "id": "wd-trust",
+        "type": "trustBar",
+        "data": {
+          "items": [
+            {
+              "icon": "award",
+              "label": "Wedding Specialist Supplier of the Year 2020"
+            },
+            {
+              "icon": "heart",
+              "label": "Bespoke to every couple"
+            },
+            {
+              "icon": "map",
+              "label": "Showroom visits in Wexford"
+            },
+            {
+              "icon": "users",
+              "label": "On-site technician for large events"
+            }
+          ]
+        }
+      },
+      {
+        "id": "wd-intro",
+        "type": "intro",
+        "surface": "white",
+        "data": {
+          "eyebrow": "Weddings",
+          "heading": "We focus on the full day — not just the marquee",
+          "body": "<p>We will work closely with you to create a relaxed, magical atmosphere in the location of your choice. We can plan, organise and implement all the details of your big day from start to finish.</p><p>Every wedding is bespoke to the couple organising it, and we provide a wide variety of options for every wedding marquee. We look at all the small details and advise on layout, parking and more, so your day runs as smoothly as possible.</p>",
+          "bullets": [],
+          "media": "gal-garden-party-wedding-44",
+          "secondaryMedia": "pg-2016-07-08-12-31-04",
+          "ctas": [
+            {
+              "label": "Book a showroom visit",
+              "href": "/contact-us/",
+              "variant": "secondary"
+            }
+          ]
+        }
+      },
+      {
+        "id": "wd-inclusions",
+        "type": "checklist",
+        "surface": "ivory",
+        "data": {
+          "eyebrow": "What we can arrange",
+          "heading": "Everything your wedding needs",
+          "intro": "Here is a sample of the elements we can arrange for your wedding marquee:",
+          "columns": 3,
+          "items": [
+            "Professional catering equipment",
+            "Bar set-up equipment & furniture",
+            "Tables and chairs for comfort",
+            "Quality prepared delph, glasses & linen",
+            "Lighting & electrics",
+            "Solid dance floors",
+            "Complete toilet facilities",
+            "Weather-proof garden furniture",
+            "Purpose-built staging for your event"
+          ],
+          "note": "For your peace of mind we also provide a dedicated on-site technician (large events only)."
+        }
+      },
+      {
+        "id": "wd-gallery",
+        "type": "imageGrid",
+        "surface": "white",
+        "data": {
+          "eyebrow": "Real weddings",
+          "heading": "Wedding marquees we’ve created",
+          "images": [
+            "pg-77d84d16-4f54-4ff0-a7f8-e5e3c3be632b",
+            "pg-img-20220505-wa0009",
+            "gal-2019-05-25-18-21-43",
+            "pg-village-fate-style-wedding-3",
+            "gal-claire-murphy-august-2020-10",
+            "gal-carton-house-ceremony-flooring-3-1",
+            "pg-2016-09-02-17-10-33",
+            "gal-norton-wedding-7"
+          ],
+          "layout": "masonry"
+        }
+      },
+      {
+        "id": "wd-testimonials",
+        "type": "testimonials",
+        "surface": "stone",
+        "data": {
+          "eyebrow": "Real couples",
+          "heading": "Kind words from our couples",
+          "eventType": "wedding",
+          "limit": 10,
+          "cta": {
+            "label": "All testimonials",
+            "href": "/testimonials/",
+            "variant": "secondary"
+          }
+        }
+      },
+      {
+        "id": "wd-faq",
+        "type": "faq",
+        "surface": "white",
+        "data": {
+          "eyebrow": "Good to know",
+          "heading": "Wedding marquee questions",
+          "group": "marquees"
+        }
+      },
+      {
+        "id": "wd-cta",
+        "type": "ctaBanner",
+        "data": {
+          "eyebrow": "Let’s start planning",
+          "heading": "We’d be delighted to meet you",
+          "text": "Visit our showroom to discuss your day in more detail, or tell us about your plans online.",
+          "media": "gal-2019-05-24-10-32-10",
+          "ctas": [
+            {
+              "label": "Receive an estimate",
+              "href": "/receive-an-estimate/",
+              "variant": "primary"
+            }
+          ],
+          "phone": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "page-corporate",
+    "path": "/marquee-hire/event-marquees/",
+    "title": "Corporate Events",
+    "template": "landing",
+    "seo": {
+      "title": "Corporate Event Marquee Hire — Launches, Conferences & Gala Dinners",
+      "description": "Corporate marquee hire for product launches, conferences, gala dinners, Christmas parties, VIP and client days. We look after every element so your event is a success.",
+      "ogImage": "gal-crowne-plaza-2018-18"
+    },
+    "blocks": [
+      {
+        "id": "co-hero",
+        "type": "hero",
+        "data": {
+          "variant": "image",
+          "eyebrow": "Corporate events",
+          "heading": "Helping you create",
+          "headingAccent": "a successful event",
+          "subheading": "Success depends on getting the details right. We create a unique venue in the location of your choice — and look after every element so you can focus on your guests.",
+          "media": "gal-crowne-plaza-2018-18",
+          "ctas": [
+            {
+              "label": "Receive an estimate",
+              "href": "/receive-an-estimate/",
+              "variant": "primary"
+            }
+          ],
+          "height": "large",
+          "align": "left",
+          "overlay": 50
+        }
+      },
+      {
+        "id": "co-intro",
+        "type": "mediaText",
+        "surface": "white",
+        "data": {
+          "eyebrow": "Corporate marquees",
+          "heading": "A unique venue for every kind of corporate event",
+          "body": "<p>When organising a corporate event, we all know that success depends on getting the details right. At All in One Event Hire we are 100% committed to making sure every element of your event is perfect, helping you deliver a successful and positive occasion.</p>",
+          "bullets": [
+            "Successful product launches",
+            "Conferences that do the business",
+            "Auctions",
+            "Memorable gala dinners",
+            "Fun Christmas parties",
+            "Special anniversary celebrations",
+            "VIP days",
+            "Productive, enjoyable client days",
+            "Effective team-building days"
+          ],
+          "media": "pg-sulzer-2",
+          "mediaPosition": "right",
+          "ctas": []
+        }
+      },
+      {
+        "id": "co-inclusions",
+        "type": "checklist",
+        "surface": "dark",
+        "data": {
+          "eyebrow": "Why All in One",
+          "heading": "Not just the structure — every element of your event",
+          "intro": "We provide the professional event structure and look after everything inside it to make the process as smooth as possible.",
+          "columns": 3,
+          "items": [
+            "Professional catering equipment",
+            "Bar set-up equipment & furniture",
+            "Tables and chairs for comfort",
+            "Quality prepared delph, glasses & linen",
+            "Lighting & electrics",
+            "Solid dance floors",
+            "Complete toilet facilities",
+            "Weather-proof garden furniture",
+            "Purpose-built staging",
+            "Dedicated on-site technician (large events)"
+          ]
+        }
+      },
+      {
+        "id": "co-gallery",
+        "type": "imageGrid",
+        "surface": "white",
+        "data": {
+          "eyebrow": "Corporate projects",
+          "heading": "Recent corporate events",
+          "images": [
+            "gal-crowne-plaza-2018-8",
+            "pg-sulzer-2",
+            "gal-img-20230113-wa0001",
+            "pg-heritage-council-2015-06-06-11-28-6-1200x800-1",
+            "gal-scallans-food-factory-5m-x-5m-pagoda-x2-3",
+            "pg-wright-insurance-1-1"
+          ],
+          "layout": "grid"
+        }
+      },
+      {
+        "id": "co-testimonials",
+        "type": "testimonials",
+        "surface": "stone",
+        "data": {
+          "eyebrow": "Client testimonials",
+          "heading": "What our corporate clients say",
+          "eventType": "corporate",
+          "limit": 8
+        }
+      },
+      {
+        "id": "co-cta",
+        "type": "ctaBanner",
+        "data": {
+          "heading": "Let’s plan your successful event today",
+          "text": "We’d be delighted to meet you to discuss your event in more detail.",
+          "media": "gal-crowne-plaza-2018-8",
+          "ctas": [
+            {
+              "label": "Receive an estimate",
+              "href": "/receive-an-estimate/",
+              "variant": "primary"
+            }
+          ],
+          "phone": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "page-parties",
+    "path": "/marquee-hire/party-marquees/",
+    "title": "Party Marquees",
+    "template": "landing",
+    "seo": {
+      "title": "Party Marquee Hire — Birthdays, Anniversaries & Communions",
+      "description": "Make your party the social event of the year. Party marquee hire for landmark birthdays, anniversaries, engagements, communions, confirmations and Christmas — we take the pain out of planning.",
+      "ogImage": "pg-ultra-modern-led-21st-27"
+    },
+    "blocks": [
+      {
+        "id": "pa-hero",
+        "type": "hero",
+        "data": {
+          "variant": "image",
+          "eyebrow": "Party marquees",
+          "heading": "We take the pain out of",
+          "headingAccent": "planning your party",
+          "subheading": "Hiring a marquee could be the decision that makes your party the social event of the year.",
+          "media": "pg-ultra-modern-led-21st-27",
+          "ctas": [
+            {
+              "label": "Receive an estimate",
+              "href": "/receive-an-estimate/",
+              "variant": "primary"
+            },
+            {
+              "label": "Party packages",
+              "href": "/product-hire/party-packages/",
+              "variant": "light"
+            }
+          ],
+          "height": "large",
+          "align": "left",
+          "overlay": 45
+        }
+      },
+      {
+        "id": "pa-intro",
+        "type": "intro",
+        "surface": "white",
+        "data": {
+          "eyebrow": "Parties",
+          "heading": "Transform your home into a festive wonderland",
+          "body": "<p>Celebrating in an elegant marquee is a magical experience — whether it’s for a landmark birthday, anniversary, engagement, communion, confirmation, Christmas or New Year’s party. A marquee creates a distinctive, cheerful atmosphere right in your garden.</p><p>Of course, planning a successful party can be a daunting task. That’s where we come in. Our team will work closely with you, helping you organise your event from start to finish.</p>",
+          "bullets": [
+            "Landmark birthdays & 21sts",
+            "Anniversaries & engagements",
+            "Communions & confirmations",
+            "Christmas & New Year’s parties"
+          ],
+          "media": "gal-mackenzie-party-16-3",
+          "secondaryMedia": "pg-21st-party-roe-9",
+          "ctas": []
+        }
+      },
+      {
+        "id": "pa-packages",
+        "type": "productShowcase",
+        "surface": "ivory",
+        "data": {
+          "eyebrow": "Order online",
+          "heading": "Hosting at home? Our party packages",
+          "intro": "Complete tableware for your guests — choose your date and order online for collection.",
+          "source": "packages",
+          "limit": 3,
+          "cta": {
+            "label": "Order online",
+            "href": "/product-hire/party-packages/",
+            "variant": "primary"
+          }
+        }
+      },
+      {
+        "id": "pa-gallery",
+        "type": "imageGrid",
+        "surface": "white",
+        "data": {
+          "eyebrow": "Party gallery",
+          "heading": "Celebrations we’ve hosted",
+          "images": [
+            "pg-ultra-modern-led-21st-5",
+            "gal-ultra-modern-led-21st-31",
+            "pg-laura-mahoney-malahide-august-2019-1",
+            "pg-laura-mahoney-malahide-august-2019-6",
+            "gal-lanterns-in-the-sky-3",
+            "gal-2016-05-20-23-40-57"
+          ],
+          "layout": "grid"
+        }
+      },
+      {
+        "id": "pa-testimonials",
+        "type": "testimonials",
+        "surface": "stone",
+        "data": {
+          "eyebrow": "Client testimonials",
+          "heading": "Parties our clients are still talking about",
+          "eventType": "party",
+          "limit": 8
+        }
+      },
+      {
+        "id": "pa-cta",
+        "type": "ctaBanner",
+        "data": {
+          "heading": "Let’s start to plan your party",
+          "text": "We’d be delighted to meet you and invite you to visit our showroom to discuss your celebration.",
+          "media": "pg-laura-mahoney-malahide-august-2019-6",
+          "ctas": [
+            {
+              "label": "Receive an estimate",
+              "href": "/receive-an-estimate/",
+              "variant": "primary"
+            }
+          ],
+          "phone": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "page-festivals",
+    "path": "/marquee-hire/festivals/",
+    "title": "Festival Marquees",
+    "template": "landing",
+    "seo": {
+      "title": "Festival & Show Marquee Hire — Music, Food & Agricultural Shows",
+      "description": "Festival marquee hire with furniture included. Trusted at the National Ploughing Match, BBC Music’s Biggest Weekend, Westport Music Festival, Tullamore Show and more.",
+      "ogImage": "pg-large-scale-marquee-event-1"
+    },
+    "blocks": [
+      {
+        "id": "fe-hero",
+        "type": "hero",
+        "data": {
+          "variant": "image",
+          "eyebrow": "Festivals & shows",
+          "heading": "The perfect marquee solution",
+          "headingAccent": "for your festival",
+          "subheading": "From music festivals to food festivals and agricultural shows — we have the marquee for you, and we can look after all your furniture requirements too.",
+          "media": "pg-large-scale-marquee-event-1",
+          "ctas": [
+            {
+              "label": "Receive an estimate",
+              "href": "/receive-an-estimate/",
+              "variant": "primary"
+            }
+          ],
+          "height": "large",
+          "align": "left",
+          "overlay": 45
+        }
+      },
+      {
+        "id": "fe-intro",
+        "type": "mediaText",
+        "surface": "white",
+        "data": {
+          "eyebrow": "Festivals",
+          "heading": "Experience and expertise at scale",
+          "body": "<p>Our portfolio of festivals and events shows our experience and expertise in erecting marquees for a wide variety of shows and events across Ireland.</p>",
+          "bullets": [
+            "Music festivals",
+            "Food festivals",
+            "Agricultural shows",
+            "Sporting & charity events"
+          ],
+          "media": "gal-marquee-festival",
+          "mediaPosition": "left",
+          "ctas": []
+        }
+      },
+      {
+        "id": "fe-events",
+        "type": "pillList",
+        "surface": "brand",
+        "data": {
+          "eyebrow": "Past events",
+          "heading": "Some of the events we’ve worked on",
+          "items": [
+            "BBC Music — Biggest Weekend",
+            "Westport Music Festival",
+            "National Ploughing Match",
+            "Tullamore Show",
+            "Enniscorthy Rockin’ Food Fest",
+            "Dublin Staff Relay",
+            "Relay for Life — Wexford & Kilkenny",
+            "Liffey Descent",
+            "Hell & Back",
+            "Rock ’n’ Roll Half Marathon Dublin",
+            "Great Dublin Bike Race"
+          ]
+        }
+      },
+      {
+        "id": "fe-gallery",
+        "type": "imageGrid",
+        "surface": "white",
+        "data": {
+          "eyebrow": "Festival gallery",
+          "heading": "On site at Ireland’s festivals",
+          "images": [
+            "gal-staff-relay-8",
+            "gal-westport-2014-15",
+            "gal-sheepshearing-gorey-16",
+            "pg-relay-for-life-wexford-2018",
+            "gal-large-scale-marquee-event-1",
+            "pg-wexford-motor-show-2017"
+          ],
+          "layout": "grid"
+        }
+      },
+      {
+        "id": "fe-testimonials",
+        "type": "testimonials",
+        "surface": "stone",
+        "data": {
+          "eyebrow": "Client testimonials",
+          "heading": "What event organisers say",
+          "eventType": "festival",
+          "limit": 6
+        }
+      },
+      {
+        "id": "fe-cta",
+        "type": "ctaBanner",
+        "data": {
+          "heading": "Planning a festival or show?",
+          "text": "Talk to us about marquees, furniture and facilities for your event.",
+          "media": "gal-westport-2014-15",
+          "ctas": [
+            {
+              "label": "Receive an estimate",
+              "href": "/receive-an-estimate/",
+              "variant": "primary"
+            }
+          ],
+          "phone": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "page-long-term",
+    "path": "/marquee-hire/long-term-hire/",
+    "title": "Long Term Hire",
+    "template": "landing",
+    "seo": {
+      "title": "Long Term Marquee Hire — Temporary Offices, Storage & Space",
+      "description": "Long term temporary marquee structures for extra office, warehousing, classroom or event space. We install everything and monitor the structure for the duration of the hire.",
+      "ogImage": "pg-34308a55-6664-4498-94a3-2bc79c932bbd"
+    },
+    "blocks": [
+      {
+        "id": "lt-hero",
+        "type": "hero",
+        "data": {
+          "variant": "image",
+          "eyebrow": "Long term hire",
+          "heading": "Extra space,",
+          "headingAccent": "ready when you need it",
+          "subheading": "Our long term temporary marquee structures are the perfect solution when you need additional warehousing, office, classroom or event space.",
+          "media": "pg-34308a55-6664-4498-94a3-2bc79c932bbd",
+          "ctas": [
+            {
+              "label": "Discuss your requirements",
+              "href": "/receive-an-estimate/",
+              "variant": "primary"
+            }
+          ],
+          "height": "large",
+          "align": "left",
+          "overlay": 50
+        }
+      },
+      {
+        "id": "lt-intro",
+        "type": "mediaText",
+        "surface": "white",
+        "data": {
+          "eyebrow": "Long term hire",
+          "heading": "We install everything and monitor it for the duration",
+          "body": "<p>Whether you’re looking to extend your current space or add a temporary office extension, our long term marquee structures deal with the need for extra space quickly. We come and install everything, and monitor the install for the duration of the hire.</p>",
+          "bullets": [],
+          "media": "pg-2020-07-11-12-17-31",
+          "mediaPosition": "right",
+          "ctas": []
+        }
+      },
+      {
+        "id": "lt-benefits",
+        "type": "features",
+        "surface": "ivory",
+        "data": {
+          "eyebrow": "Benefits",
+          "heading": "Why long term hire works",
+          "columns": 3,
+          "items": [
+            {
+              "icon": "euro",
+              "title": "Increase revenue at busy times",
+              "text": "More space to fill when demand peaks."
+            },
+            {
+              "icon": "tent",
+              "title": "Fully functioning dedicated space",
+              "text": "Offices, warehousing, classrooms or wedding spaces."
+            },
+            {
+              "icon": "clock",
+              "title": "Ready to go",
+              "text": "No stress sourcing a space in a short time frame."
+            },
+            {
+              "icon": "wrench",
+              "title": "No operational headaches",
+              "text": "We handle set-up, monitoring and set-down."
+            },
+            {
+              "icon": "shield",
+              "title": "Built to standard",
+              "text": "Designed to the highest European wind-loading standards."
+            },
+            {
+              "icon": "map",
+              "title": "Anywhere on your site",
+              "text": "We advise on the best location during a site visit."
+            }
+          ]
+        }
+      },
+      {
+        "id": "lt-gallery",
+        "type": "imageGrid",
+        "surface": "white",
+        "data": {
+          "eyebrow": "Projects",
+          "heading": "Long term structures",
+          "images": [
+            "pg-intel-john-paul-construction-8",
+            "pg-2020-07-11-12-17-31",
+            "gal-2016-07-23-10-01-17",
+            "pg-34308a55-6664-4498-94a3-2bc79c932bbd"
+          ],
+          "layout": "grid"
+        }
+      },
+      {
+        "id": "lt-cta",
+        "type": "ctaBanner",
+        "data": {
+          "heading": "We’d be delighted to discuss your requirements",
+          "text": "Tell us how much space you need and for how long.",
+          "media": "pg-intel-john-paul-construction-8",
+          "ctas": [
+            {
+              "label": "Contact us",
+              "href": "/receive-an-estimate/",
+              "variant": "primary"
+            }
+          ],
+          "phone": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "page-planning",
+    "path": "/marquee-hire/planning-service/",
+    "title": "Planning Service",
+    "template": "landing",
+    "seo": {
+      "title": "Marquee Event Planning Service — Consultation to Completion",
+      "description": "Our marquee planning service: consultation and estimate, site visit, comprehensive quote, pre-event support, professional erection, on-site technician and meticulous completion.",
+      "ogImage": "pg-3d158a40-e9ea-4eba-931b-a9fea714d8ec"
+    },
+    "blocks": [
+      {
+        "id": "pl-hero",
+        "type": "hero",
+        "data": {
+          "variant": "image",
+          "eyebrow": "Planning service",
+          "heading": "To make sure your event",
+          "headingAccent": "goes to plan",
+          "subheading": "From the first consultation to the final take-down, every stage is handled by our experienced team.",
+          "media": "pg-3d158a40-e9ea-4eba-931b-a9fea714d8ec",
+          "ctas": [
+            {
+              "label": "Start with an estimate",
+              "href": "/receive-an-estimate/",
+              "variant": "primary"
+            }
+          ],
+          "height": "large",
+          "align": "left",
+          "overlay": 45
+        }
+      },
+      {
+        "id": "pl-process",
+        "type": "process",
+        "surface": "white",
+        "data": {
+          "eyebrow": "Our service",
+          "heading": "Seven steps to a perfect event",
+          "steps": [
+            {
+              "title": "Planning consultation",
+              "text": "An estimate based on the number of guests and the package chosen."
+            },
+            {
+              "title": "Site visit",
+              "text": "We assess the best location for the marquee and auxiliary facilities and recommend the right package."
+            },
+            {
+              "title": "Comprehensive quote",
+              "text": "Customised to your requirements, detailing every element we’ll organise — from lighting to seating."
+            },
+            {
+              "title": "Pre-event support",
+              "text": "We’re on hand to answer any queries that arise."
+            },
+            {
+              "title": "Marquee erection",
+              "text": "By a team of trained professionals, with extra time allowed so every detail is perfect."
+            },
+            {
+              "title": "On-site technician",
+              "text": "At large events, so everything runs smoothly and you can relax."
+            },
+            {
+              "title": "Completion",
+              "text": "After the event we remove all equipment in a timely and meticulous manner."
+            }
+          ],
+          "cta": {
+            "label": "Receive an estimate",
+            "href": "/receive-an-estimate/",
+            "variant": "primary"
+          }
+        }
+      },
+      {
+        "id": "pl-safety",
+        "type": "mediaText",
+        "surface": "ivory",
+        "data": {
+          "eyebrow": "Safety first",
+          "heading": "Designed to the most stringent standards in Europe",
+          "body": "<p>All of our marquees are meticulously designed to the highest European wind-loading and safety standards, and are erected by a team of trained professionals. We are fully insured and meet all health and safety regulations.</p>",
+          "bullets": [],
+          "media": "gal-2016-05-27-09-54-49",
+          "mediaPosition": "left",
+          "ctas": []
+        }
+      },
+      {
+        "id": "pl-faq",
+        "type": "faq",
+        "surface": "white",
+        "data": {
+          "heading": "Planning questions",
+          "group": "marquees"
+        }
+      },
+      {
+        "id": "pl-cta",
+        "type": "ctaBanner",
+        "data": {
+          "heading": "Start planning your event",
+          "media": "gal-2016-07-30-18-06-47",
+          "ctas": [
+            {
+              "label": "Receive an estimate",
+              "href": "/receive-an-estimate/",
+              "variant": "primary"
+            }
+          ],
+          "phone": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "page-wedding-packages",
+    "path": "/marquee-hire/wedding-packages/",
+    "title": "Wedding Packages",
+    "template": "landing",
+    "seo": {
+      "title": "Marquee Wedding Packages — Compare Packages A, B & C",
+      "description": "Compare our marquee wedding packages: A-grade aluminium marquee, linings, drapes, flooring, chandeliers, furniture, dance floor, starlight roof, LED uplighting and more.",
+      "ogImage": "pg-white-042-16"
+    },
+    "blocks": [
+      {
+        "id": "wp-header",
+        "type": "pageHeader",
+        "data": {
+          "eyebrow": "Marquee hire",
+          "heading": "Wedding packages",
+          "subheading": "Our packages cover the basic marquee requirements for your wedding. We have many more items in stock — if you have special requirements, just ask.",
+          "media": "pg-white-042-16",
+          "ctas": []
+        }
+      },
+      {
+        "id": "wp-table",
+        "type": "comparisonTable",
+        "surface": "white",
+        "data": {
+          "eyebrow": "Compare",
+          "heading": "What’s included",
+          "columns": [
+            "Package A",
+            "Package B",
+            "Package C"
+          ],
+          "rows": [
+            {
+              "label": "Elegant A-grade aluminium marquee",
+              "values": [
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "label": "Soft PVC window walls",
+              "values": [
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "label": "Professional-spec interior roof & wall linings",
+              "values": [
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "label": "Professional-spec window drapes & swags",
+              "values": [
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "label": "Raised, reinforced interlocking flooring",
+              "values": [
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "label": "Chandelier lighting",
+              "values": [
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "label": "Aluminium banqueting chairs",
+              "values": [
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "label": "Banqueting timber-top round tables",
+              "values": [
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "label": "Carpet (choice of colour)",
+              "values": [
+                false,
+                true,
+                true
+              ]
+            },
+            {
+              "label": "3m solid aluminium door unit",
+              "values": [
+                false,
+                true,
+                true
+              ]
+            },
+            {
+              "label": "Catering marquee",
+              "values": [
+                false,
+                true,
+                true
+              ]
+            },
+            {
+              "label": "Parquet dance floor",
+              "values": [
+                false,
+                true,
+                true
+              ]
+            },
+            {
+              "label": "Starlight roof clothing",
+              "values": [
+                false,
+                false,
+                true
+              ]
+            },
+            {
+              "label": "Back-wall wash LED uplighting",
+              "values": [
+                false,
+                false,
+                true
+              ]
+            },
+            {
+              "label": "Entrance pagoda",
+              "values": [
+                false,
+                false,
+                true
+              ]
+            }
+          ],
+          "note": "Package contents are indicative — every wedding is quoted individually after a site visit.",
+          "cta": {
+            "label": "Request a package quote",
+            "href": "/receive-an-estimate/",
+            "variant": "primary"
+          }
+        }
+      },
+      {
+        "id": "wp-testimonials",
+        "type": "testimonials",
+        "surface": "stone",
+        "data": {
+          "eyebrow": "Don’t take our word for it",
+          "heading": "What our wedding couples thought",
+          "eventType": "wedding",
+          "limit": 8
+        }
+      },
+      {
+        "id": "wp-cta",
+        "type": "ctaBanner",
+        "data": {
+          "heading": "Let’s design your wedding marquee",
+          "media": "gal-cawley-wedding-24",
+          "ctas": [
+            {
+              "label": "Receive an estimate",
+              "href": "/receive-an-estimate/",
+              "variant": "primary"
+            }
+          ],
+          "phone": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "page-about",
+    "path": "/about-us/",
+    "title": "About Us",
+    "template": "standard",
+    "seo": {
+      "title": "About Us — Award-Winning Marquee & Event Hire Since 2007",
+      "description": "All in One Event Hire is a full-service marquee and event hire company based in Wexford, established in 2007 and serving clients nationwide. Meet the team behind Ireland’s first Marquee Event Showroom.",
+      "ogImage": "pg-3d158a40-e9ea-4eba-931b-a9fea714d8ec"
+    },
+    "blocks": [
+      {
+        "id": "ab-header",
+        "type": "pageHeader",
+        "data": {
+          "eyebrow": "About us",
+          "heading": "A one-stop shop for unforgettable events",
+          "subheading": "A full-service marquee and event hire company in the South East of Ireland, serving clients nationwide since 2007.",
+          "media": "pg-3d158a40-e9ea-4eba-931b-a9fea714d8ec",
+          "ctas": []
+        }
+      },
+      {
+        "id": "ab-intro",
+        "type": "intro",
+        "surface": "white",
+        "data": {
+          "eyebrow": "Our story",
+          "heading": "Effortless, memorable events — without a hitch",
+          "body": "<p>To make organising an event less daunting, we provide a one-stop shop and work with you to make it as effortless and as memorable as possible. We are proud to offer an experienced, professional event team who support every client event to success.</p><p>Established in 2007, All in One Event Hire has an excellent reputation for organising exceptional weddings, corporate events, festivals and parties. We can look after every detail of your event, from your marquee to the furnishings and lighting, furniture and crockery — you decide!</p>",
+          "bullets": [],
+          "media": "gal-2016-07-23-10-01-17",
+          "secondaryMedia": "pg-old-but-modern-7",
+          "ctas": []
+        }
+      },
+      {
+        "id": "ab-reasons",
+        "type": "features",
+        "surface": "ivory",
+        "data": {
+          "eyebrow": "Why work with us",
+          "heading": "Ten reasons to work with us",
+          "columns": 2,
+          "items": [
+            {
+              "icon": "users",
+              "title": "Experienced team",
+              "text": "A professionally experienced team with a record of successful events."
+            },
+            {
+              "icon": "clock",
+              "title": "Fast responses",
+              "text": "Our client promise: all enquiries are responded to within 2 working days."
+            },
+            {
+              "icon": "euro",
+              "title": "No hidden costs",
+              "text": "Costs are transparent from the start."
+            },
+            {
+              "icon": "star",
+              "title": "Impartial advice",
+              "text": "Impartial and qualified advice on what will work for your event."
+            },
+            {
+              "icon": "wrench",
+              "title": "Checked equipment",
+              "text": "Extensive checks on all equipment so everything promised is present and in full working order."
+            },
+            {
+              "icon": "calendar",
+              "title": "Realistic timelines",
+              "text": "Realistic timelines and schedules, always."
+            },
+            {
+              "icon": "clipboard",
+              "title": "Consultative approach",
+              "text": "A complete, consultative approach to your event."
+            },
+            {
+              "icon": "phone",
+              "title": "One point of contact",
+              "text": "All your product requirements from a single point of contact."
+            },
+            {
+              "icon": "shield",
+              "title": "Insured & compliant",
+              "text": "Fully insured and compliant with all health and safety requirements."
+            },
+            {
+              "icon": "leaf",
+              "title": "Pride in our work",
+              "text": "All event sites are left exactly as we found them."
+            }
+          ]
+        }
+      },
+      {
+        "id": "ab-stats",
+        "type": "stats",
+        "surface": "brand",
+        "data": {
+          "eyebrow": "Achievements",
+          "heading": "Recognised by Ireland’s wedding industry",
+          "items": [
+            {
+              "value": "2007",
+              "label": "Established"
+            },
+            {
+              "value": "20",
+              "label": "Years’ industry experience"
+            },
+            {
+              "value": "2020",
+              "label": "Award winner"
+            }
+          ],
+          "awards": [
+            {
+              "title": "Winner — Irish Wedding Specialist Supplier of the Year",
+              "detail": "The 4th Irish Wedding Awards, 2020"
+            },
+            {
+              "title": "Finalist — Top 10 Wedding Specialist Suppliers",
+              "detail": "The 3rd Irish Wedding Awards, 2019"
+            }
+          ]
+        }
+      },
+      {
+        "id": "ab-showroom",
+        "type": "mediaText",
+        "surface": "white",
+        "data": {
+          "eyebrow": "Visit us",
+          "heading": "Ireland’s first Marquee Event Showroom",
+          "body": "<p>At our headquarters on the Clonard Road, Wexford you can view all your marquee essentials — chairs, tables, glassware, cutlery, crockery, dance floors, staging, lighting, linen and much more — and meet our event planners to discuss your requirements, all under one roof.</p><p>Appointments are recommended but not essential.</p>",
+          "bullets": [],
+          "media": "pg-2016-09-03-13-48-06-copy",
+          "mediaPosition": "right",
+          "ctas": [
+            {
+              "label": "Contact us",
+              "href": "/contact-us/",
+              "variant": "secondary"
+            }
+          ]
+        }
+      },
+      {
+        "id": "ab-testimonials",
+        "type": "testimonials",
+        "surface": "stone",
+        "data": {
+          "heading": "What our clients say",
+          "limit": 8,
+          "cta": {
+            "label": "All testimonials",
+            "href": "/testimonials/",
+            "variant": "secondary"
+          }
+        }
+      },
+      {
+        "id": "ab-cta",
+        "type": "ctaBanner",
+        "data": {
+          "heading": "Join the team",
+          "text": "We’re always on the lookout for great people to work on exciting weddings, festivals and private events.",
+          "media": "pg-intel-john-paul-construction-8",
+          "ctas": [
+            {
+              "label": "View careers",
+              "href": "/careers/",
+              "variant": "primary"
+            }
+          ],
+          "phone": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "page-product-hire",
+    "path": "/product-hire/",
+    "title": "Product Hire",
+    "template": "catalogue",
+    "seo": {
+      "title": "Event Equipment & Party Hire — Tableware, Furniture & Catering",
+      "description": "Hire crockery, cutlery, glassware, linen, chairs, tables, catering and bar equipment, dance floors and party packages. Collection from Wexford or delivery on request.",
+      "ogImage": "pg-2016-09-03-13-48-06-copy"
+    },
+    "blocks": [
+      {
+        "id": "ph-header",
+        "type": "pageHeader",
+        "data": {
+          "eyebrow": "Product hire",
+          "heading": "Event equipment & party hire",
+          "subheading": "All our hire products come prepared, polished and packaged correctly — ready to use. Return them rinsed only; we take the clean-up away from you.",
+          "media": "pg-2016-09-03-13-48-06-copy",
+          "ctas": [
+            {
+              "label": "Order online",
+              "href": "/product-hire/party-packages/",
+              "variant": "primary"
+            }
+          ]
+        }
+      },
+      {
+        "id": "ph-features",
+        "type": "trustBar",
+        "data": {
+          "items": [
+            {
+              "icon": "sparkle",
+              "label": "Prepared & polished"
+            },
+            {
+              "icon": "glass",
+              "label": "Return rinsed only"
+            },
+            {
+              "icon": "check",
+              "label": "Electrical equipment fully checked"
+            },
+            {
+              "icon": "map",
+              "label": "View the range in our showroom"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "page-contact",
+    "path": "/contact-us/",
+    "title": "Contact Us",
+    "template": "standard",
+    "seo": {
+      "title": "Contact Us — Marquee & Event Hire, Wexford",
+      "description": "Contact All in One Event Hire, Whitemill Industrial Estate, Clonard Road, Wexford. Call 053 918 4535 or email info@allinoneeventhire.ie."
+    },
+    "blocks": [
+      {
+        "id": "ct-header",
+        "type": "pageHeader",
+        "data": {
+          "eyebrow": "Contact us",
+          "heading": "Let’s talk about your event",
+          "subheading": "Call, email, visit our showroom or send us a message — we respond to all enquiries within 2 working days.",
+          "ctas": []
+        }
+      },
+      {
+        "id": "ct-form",
+        "type": "form",
+        "surface": "white",
+        "data": {
+          "heading": "Send us a message",
+          "intro": "For a marquee quote, our estimate form helps us give you the most accurate answer.",
+          "formKey": "contact",
+          "aside": "contact"
+        }
+      },
+      {
+        "id": "ct-details",
+        "type": "contactDetails",
+        "surface": "ivory",
+        "data": {
+          "heading": "Visit our showroom",
+          "intro": "See our chairs, tables, linen, glassware, dance floors and lighting in person. Appointments recommended.",
+          "showMap": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "page-estimate",
+    "path": "/receive-an-estimate/",
+    "title": "Receive an Estimate",
+    "template": "standard",
+    "seo": {
+      "title": "Receive an Estimate — Marquee & Event Hire Quote",
+      "description": "Tell us about your wedding, party, corporate event or festival and receive an estimate from All in One Event Hire. We respond within 2 working days."
+    },
+    "blocks": [
+      {
+        "id": "es-header",
+        "type": "pageHeader",
+        "data": {
+          "eyebrow": "Receive an estimate",
+          "heading": "Tell us about your event",
+          "subheading": "A few details help us prepare an accurate estimate. One of our team will then be in touch to discuss your event.",
+          "media": "gal-2019-05-24-10-32-10",
+          "ctas": []
+        }
+      },
+      {
+        "id": "es-form",
+        "type": "form",
+        "surface": "white",
+        "data": {
+          "heading": "Your enquiry",
+          "formKey": "estimate",
+          "aside": "contact"
+        }
+      },
+      {
+        "id": "es-process",
+        "type": "process",
+        "surface": "ivory",
+        "data": {
+          "eyebrow": "What happens next",
+          "heading": "From enquiry to event day",
+          "steps": [
+            {
+              "title": "We call you",
+              "text": "Within 2 working days to talk through your plans."
+            },
+            {
+              "title": "Site visit",
+              "text": "We visit your location and recommend the right set-up."
+            },
+            {
+              "title": "Your quote",
+              "text": "A comprehensive quote with every element detailed."
+            },
+            {
+              "title": "We do the rest",
+              "text": "Our crews build, support and take down."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "page-faqs",
+    "path": "/faqs/",
+    "title": "FAQs",
+    "template": "standard",
+    "seo": {
+      "title": "Frequently Asked Questions — Marquee & Product Hire",
+      "description": "Answers to common questions about marquee hire, product hire orders, notice periods, delivery and collection, VAT and payments."
+    },
+    "blocks": [
+      {
+        "id": "fq-header",
+        "type": "pageHeader",
+        "data": {
+          "eyebrow": "Help",
+          "heading": "Frequently asked questions",
+          "subheading": "Can’t find what you’re looking for? Call us on 053 918 4535.",
+          "ctas": []
+        }
+      },
+      {
+        "id": "fq-marquees",
+        "type": "faq",
+        "surface": "white",
+        "data": {
+          "heading": "Marquee hire",
+          "group": "marquees"
+        }
+      },
+      {
+        "id": "fq-orders",
+        "type": "faq",
+        "surface": "ivory",
+        "data": {
+          "heading": "Product hire & orders",
+          "group": "orders"
+        }
+      },
+      {
+        "id": "fq-payments",
+        "type": "faq",
+        "surface": "white",
+        "data": {
+          "heading": "Payments",
+          "group": "payments"
+        }
+      }
+    ]
+  },
+  {
+    "id": "page-gallery",
+    "path": "/gallery/",
+    "title": "Gallery",
+    "template": "collection",
+    "seo": {
+      "title": "Marquee Gallery — Weddings, Parties, Corporate & Festivals",
+      "description": "Browse photos of our wedding marquees, ceremony settings, corporate events, home parties, long term structures and festival marquees across Ireland.",
+      "ogImage": "gal-2019-05-25-18-21-43"
+    },
+    "blocks": [
+      {
+        "id": "ga-header",
+        "type": "pageHeader",
+        "data": {
+          "eyebrow": "Gallery",
+          "heading": "Our work",
+          "subheading": "Inside and out — a selection of the marquees, settings and events we’ve created.",
+          "media": "gal-2019-05-25-18-21-43",
+          "ctas": []
+        }
+      }
+    ]
+  },
+  {
+    "id": "page-testimonials",
+    "path": "/testimonials/",
+    "title": "Testimonials",
+    "template": "collection",
+    "seo": {
+      "title": "Customer Stories & Testimonials",
+      "description": "Read what couples, families, companies and event organisers say about All in One Event Hire’s marquees and service.",
+      "ogImage": "gal-chic-wedding-with-a-room-with-a-view-18"
+    },
+    "blocks": [
+      {
+        "id": "ts-header",
+        "type": "pageHeader",
+        "data": {
+          "eyebrow": "Testimonials",
+          "heading": "Customer stories",
+          "subheading": "A selection of what our lovely clients have had to say about All in One Event Hire.",
+          "media": "gal-chic-wedding-with-a-room-with-a-view-18",
+          "ctas": []
+        }
+      }
+    ],
+    "footerBlocks": [
+      {
+        "id": "ts-cta",
+        "type": "ctaBanner",
+        "data": {
+          "heading": "Ready to create your own story?",
+          "media": "gal-10",
+          "ctas": [
+            {
+              "label": "Receive an estimate",
+              "href": "/receive-an-estimate/",
+              "variant": "primary"
+            }
+          ],
+          "phone": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "page-news",
+    "path": "/news/",
+    "title": "News",
+    "template": "collection",
+    "seo": {
+      "title": "News & Articles",
+      "description": "News, advice and updates from All in One Event Hire — marquee weddings, new equipment, awards and events."
+    },
+    "blocks": [
+      {
+        "id": "nw-header",
+        "type": "pageHeader",
+        "data": {
+          "eyebrow": "News & articles",
+          "heading": "Latest news",
+          "subheading": "Advice, inspiration and updates from the All in One team.",
+          "ctas": []
+        }
+      }
+    ]
+  },
+  {
+    "id": "page-careers",
+    "path": "/careers/",
+    "title": "Careers",
+    "template": "collection",
+    "seo": {
+      "title": "Careers — Join the All in One Event Hire Team",
+      "description": "Join our team working on exciting weddings, festivals and private events. Current vacancies at All in One Event Hire, Wexford."
+    },
+    "blocks": [
+      {
+        "id": "cr-header",
+        "type": "pageHeader",
+        "data": {
+          "eyebrow": "Careers",
+          "heading": "Join the team",
+          "subheading": "We are always on the lookout for great people to join us and work on exciting weddings, festivals and private events.",
+          "media": "pg-intel-john-paul-construction-8",
+          "ctas": []
+        }
+      },
+      {
+        "id": "cr-jobs",
+        "type": "jobList",
+        "surface": "white",
+        "data": {
+          "heading": "Current openings",
+          "intro": "Vacancy details below are carried over from our previous website and are pending review — please contact us to confirm availability."
+        }
+      }
+    ]
+  },
+  {
+    "id": "page-pay-online",
+    "path": "/pay-online/",
+    "title": "Pay Online",
+    "template": "utility",
+    "noindex": false,
+    "seo": {
+      "title": "Pay Online — Deposits & Balances",
+      "description": "Pay your marquee or event hire deposit or balance online securely using the reference number on your quote or invoice."
+    },
+    "blocks": [
+      {
+        "id": "po-header",
+        "type": "pageHeader",
+        "data": {
+          "eyebrow": "Pay online",
+          "heading": "Make a secure payment",
+          "subheading": "Pay a deposit or balance against your quote or invoice. You’ll need your reference number, which begins with AIO.",
+          "ctas": []
+        }
+      }
+    ]
+  },
+  {
+    "id": "page-privacy",
+    "path": "/privacy-policy/",
+    "title": "Privacy Policy",
+    "template": "legal",
+    "seo": {
+      "title": "Privacy Policy",
+      "description": "How All in One Event Hire collects, uses and protects your personal data."
+    },
+    "blocks": [
+      {
+        "id": "pp-header",
+        "type": "pageHeader",
+        "data": {
+          "heading": "Privacy policy",
+          "ctas": []
+        }
+      },
+      {
+        "id": "pp-body",
+        "type": "richText",
+        "surface": "white",
+        "data": {
+          "html": "<p><strong>Content required from the client.</strong> The privacy policy on the current website is empty. A complete, GDPR-compliant privacy policy must be supplied (or approved by the client’s legal adviser) before launch — see open question 21 in the project plan.</p><p>In the meantime, for any question about your personal data please contact <a href=\"mailto:info@allinoneeventhire.ie\">info@allinoneeventhire.ie</a> or write to All in One Event Hire, Whitemill Industrial Estate, Clonard Road, Wexford.</p>",
+          "width": "narrow"
+        }
+      }
+    ]
+  },
+  {
+    "id": "page-cookies",
+    "path": "/cookie-policy/",
+    "title": "Cookie Policy",
+    "template": "legal",
+    "seo": {
+      "title": "Cookie Policy",
+      "description": "How All in One Event Hire uses cookies and how to manage your preferences."
+    },
+    "blocks": [
+      {
+        "id": "ck-header",
+        "type": "pageHeader",
+        "data": {
+          "heading": "Cookie policy",
+          "ctas": []
+        }
+      },
+      {
+        "id": "ck-body",
+        "type": "richText",
+        "surface": "white",
+        "data": {
+          "html": "@legal:cookie-policy",
+          "width": "narrow"
+        }
+      }
+    ]
+  },
+  {
+    "id": "page-terms",
+    "path": "/terms-conditions/",
+    "title": "Terms & Conditions",
+    "template": "legal",
+    "seo": {
+      "title": "Terms & Conditions of Hire",
+      "description": "Terms and conditions for product hire and online orders with All in One Event Hire."
+    },
+    "blocks": [
+      {
+        "id": "tc-header",
+        "type": "pageHeader",
+        "data": {
+          "heading": "Terms & conditions",
+          "ctas": []
+        }
+      },
+      {
+        "id": "tc-body",
+        "type": "richText",
+        "surface": "white",
+        "data": {
+          "html": "<h2>Product hire & online orders</h2><ul><li>Prices are based on collection and return from our offices in Clonard, Wexford.</li><li>For delivery and collection, please contact the office on 053 918 4535 to make your booking.</li><li>Package prices are based on a 72-hour rental period.</li><li>Packages are subject to availability on your chosen date — the office will notify you to confirm your order is in stock on the date requested.</li><li>48 hours’ notice is required for all orders.</li><li>Any losses or breakages incur an additional fee on return of goods.</li></ul><p><em>Full terms and conditions of hire are to be supplied by the client before launch (open question 21).</em></p>",
+          "width": "narrow"
+        }
+      }
+    ]
+  },
+  {
+    "id": "page-estimate-thanks",
+    "path": "/receive-an-estimate/thank-you/",
+    "title": "Thank you",
+    "template": "utility",
+    "noindex": true,
+    "seo": {
+      "title": "Thank you",
+      "description": "Your enquiry has been received."
+    },
+    "blocks": [
+      {
+        "id": "et-header",
+        "type": "pageHeader",
+        "data": {
+          "eyebrow": "Enquiry received",
+          "heading": "Thank you — we’ll be in touch",
+          "subheading": "One of our team will contact you within 2 working days. If it’s urgent, call us on 053 918 4535.",
+          "ctas": [
+            {
+              "label": "Back to home",
+              "href": "/",
+              "variant": "primary"
+            },
+            {
+              "label": "Browse the gallery",
+              "href": "/gallery/",
+              "variant": "light"
+            }
+          ]
+        }
+      },
+      {
+        "id": "et-galleries",
+        "type": "galleryShowcase",
+        "surface": "white",
+        "data": {
+          "heading": "Get inspired while you wait",
+          "limit": 3
+        }
+      }
+    ]
+  },
+  {
+    "id": "page-real-events",
+    "path": "/real-events/",
+    "title": "Real Events",
+    "template": "collection",
+    "status": "draft",
+    "seo": {
+      "title": "Real Events — Case Studies",
+      "description": "Weddings, parties, corporate events and festivals we have designed, built and looked after across Ireland."
+    },
+    "blocks": [
+      {
+        "id": "re-header",
+        "type": "pageHeader",
+        "data": {
+          "eyebrow": "Case studies",
+          "heading": "Real events",
+          "subheading": "A closer look at some of the events we have designed, built and looked after.",
+          "ctas": []
+        }
+      },
+      {
+        "id": "re-list",
+        "type": "caseStudies",
+        "surface": "white",
+        "data": {
+          "heading": "Recent projects",
+          "limit": 12
+        }
+      },
+      {
+        "id": "re-cta",
+        "type": "ctaBanner",
+        "data": {
+          "heading": "Planning something similar?",
+          "media": "gal-10",
+          "ctas": [
+            {
+              "label": "Receive an estimate",
+              "href": "/receive-an-estimate/",
+              "variant": "primary"
+            }
+          ],
+          "phone": true
+        }
+      }
+    ]
+  }
+]

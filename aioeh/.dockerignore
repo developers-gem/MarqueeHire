@@ -1,0 +1,19 @@
+# keep the build context small and secret-free
+node_modules
+.next
+.env
+.env.*
+!.env.example
+.git
+.github
+.data
+.logs
+storage/media/*
+!storage/media/brand
+storage/cache
+storage/runtime
+docs
+tests
+test-results
+**/*.log
+deploy/env/*.env

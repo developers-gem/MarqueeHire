@@ -1,0 +1,27 @@
+Load test: autocannon 8.0.0, local production build (next start), 4 vCPU container, MongoDB on the same host.
+
+== GET / (20 connections, 15 s)
+│ Stat    │ 2.5%   │ 50%    │ 97.5%  │ 99%    │ Avg       │ Stdev    │ Max    │
+│ Latency │ 375 ms │ 435 ms │ 568 ms │ 595 ms │ 443.42 ms │ 46.95 ms │ 602 ms │
+│ Stat      │ 1%      │ 2.5%    │ 50%     │ 97.5%   │ Avg     │ Stdev   │ Min     │
+│ Req/Sec   │ 40      │ 40      │ 43      │ 54      │ 44      │ 4.48    │ 40      │
+680 requests in 15.03s, 151 MB read
+== GET /product/10l-burco-boiler/ (20 connections, 15 s)
+│ Stat    │ 2.5%   │ 50%    │ 97.5%  │ 99%    │ Avg       │ Stdev    │ Max    │
+│ Latency │ 216 ms │ 251 ms │ 349 ms │ 412 ms │ 259.78 ms │ 35.78 ms │ 420 ms │
+│ Stat      │ 1%      │ 2.5%    │ 50%     │ 97.5%   │ Avg     │ Stdev  │ Min    │
+│ Req/Sec   │ 60      │ 60      │ 80      │ 99      │ 76      │ 10.03  │ 60     │
+1k requests in 15.03s, 98.9 MB read
+== Same endpoint with the production limit (one client IP): 600 allowed per minute, the rest answered 429 as designed
+│ Stat    │ 2.5%  │ 50%   │ 97.5%  │ 99%    │ Avg      │ Stdev    │ Max    │
+│ Latency │ 25 ms │ 32 ms │ 100 ms │ 110 ms │ 38.13 ms │ 18.61 ms │ 184 ms │
+│ Stat      │ 1%     │ 2.5%   │ 50%    │ 97.5%   │ Avg    │ Stdev   │ Min    │
+│ Req/Sec   │ 202    │ 202    │ 578    │ 670     │ 517.14 │ 156.34  │ 202    │
+600 2xx responses, 7157 non 2xx responses
+8k requests in 15.02s, 21 MB read
+== GET /api/v1/public/products?limit=24 (20 connections, 15 s; PUBLIC_READ_RATE_LIMIT raised for this run only — with the production limit one IP gets 600/min and the rest are 429)
+│ Stat    │ 2.5%  │ 50%   │ 97.5%  │ 99%    │ Avg      │ Stdev    │ Max    │
+│ Latency │ 62 ms │ 88 ms │ 129 ms │ 143 ms │ 90.19 ms │ 18.89 ms │ 260 ms │
+│ Stat      │ 1%      │ 2.5%    │ 50%     │ 97.5%   │ Avg     │ Stdev  │ Min     │
+│ Req/Sec   │ 150     │ 150     │ 228     │ 266     │ 220.14  │ 26.77  │ 150     │
+3k requests in 15.03s, 78.9 MB read

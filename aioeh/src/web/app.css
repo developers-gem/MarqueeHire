@@ -1,0 +1,181 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/figtree';
+@import '@fontsource/cormorant-garamond/500-italic.css';
+@import '@fontsource/cormorant-garamond/600-italic.css';
+
+/* ==========================================================================
+   All in One Event Hire — design tokens
+   Typography follows the Fews Marquees benchmark (bold geometric-humanist sans with
+   tight tracking, uppercase nav) using Figtree (SIL OFL) as the licensed alternative to
+   Karbon; Cormorant Garamond italic adds a luxury accent. Colour is built on the client's
+   own brand purple (#3B0083) with a champagne-gold accent. Swapping to Karbon later is a
+   one-line change to --font-sans (docs/plan/02 §D.2).
+   ========================================================================== */
+@theme {
+  --font-sans: 'Figtree Variable', 'Figtree', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-serif: 'Cormorant Garamond', 'Cormorant', Georgia, 'Times New Roman', serif;
+
+  --color-brand-50: #f6f1fb;
+  --color-brand-100: #ece2f6;
+  --color-brand-200: #d7c3ec;
+  --color-brand-300: #b893db;
+  --color-brand-400: #9061c6;
+  --color-brand-500: #6c31a9;
+  --color-brand-600: #521296;
+  --color-brand-700: #3b0083; /* logo purple */
+  --color-brand-800: #2d0064;
+  --color-brand-900: #1f0647;
+  --color-brand-950: #140330;
+
+  --color-gold-100: #f6eedd;
+  --color-gold-200: #ecdcb8;
+  --color-gold-300: #dfc48d;
+  --color-gold-400: #d2ae6c;
+  --color-gold-500: #c49a52;
+  --color-gold-600: #a37b38;
+  --color-gold-700: #7d5c28;
+
+  --color-ink: #1c1622;
+  --color-body: #463f4e;
+  --color-muted: #6d6676;
+  --color-line: #e6e0d8;
+  --color-ivory: #faf7f2;
+  --color-stone: #f1ece4;
+  --color-night: #170f20;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --shadow-card: 0 1px 2px rgb(23 15 32 / 0.04), 0 12px 32px -12px rgb(23 15 32 / 0.14);
+  --shadow-lift: 0 2px 4px rgb(23 15 32 / 0.05), 0 24px 48px -16px rgb(23 15 32 / 0.25);
+
+  --animate-fade-up: fade-up 0.9s var(--ease-out-expo) both;
+  --animate-kenburns: kenburns 18s ease-out both;
+  @keyframes fade-up {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes kenburns {
+    from { transform: scale(1.08); }
+    to { transform: scale(1); }
+  }
+}
+
+@layer base {
+  :root { --header-h: 4.5rem; }
+  @media (min-width: 1024px) { :root { --header-h: 5.5rem; } }
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+    scroll-padding-top: 7rem;
+  }
+  body {
+    @apply bg-white font-sans text-body antialiased;
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    font-feature-settings: 'ss01', 'cv11';
+  }
+  h1, h2, h3, h4 {
+    @apply text-ink;
+    font-weight: 700;
+    text-wrap: balance;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-gold-500);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+  ::selection { background: var(--color-brand-200); color: var(--color-ink); }
+  img { max-width: 100%; height: auto; }
+  [hidden] { display: none !important; }
+}
+
+@layer components {
+  /* ---------- layout ---------- */
+  .container-x { @apply mx-auto w-full px-4 sm:px-6 lg:px-10; max-width: var(--container-max, 1320px); }
+  .container-narrow { @apply mx-auto w-full max-w-[860px] px-4 sm:px-6; }
+  .section { @apply py-16 sm:py-20 lg:py-28; }
+  .section-tight { @apply py-12 sm:py-14 lg:py-16; }
+
+  /* ---------- typography scale (fluid) ---------- */
+  .text-display { font-size: clamp(2.6rem, 1.4rem + 4.6vw, 5.25rem); line-height: 1.02; letter-spacing: -0.03em; font-weight: 700; }
+  .text-h1 { font-size: clamp(2.25rem, 1.5rem + 3vw, 4rem); line-height: 1.05; letter-spacing: -0.025em; font-weight: 700; }
+  .text-h2 { font-size: clamp(1.9rem, 1.35rem + 2.1vw, 3.25rem); line-height: 1.08; letter-spacing: -0.022em; font-weight: 700; }
+  .text-h3 { font-size: clamp(1.3rem, 1.1rem + 0.7vw, 1.75rem); line-height: 1.2; letter-spacing: -0.012em; font-weight: 700; }
+  .text-lead { font-size: clamp(1.08rem, 1rem + 0.35vw, 1.3rem); line-height: 1.6; }
+  .eyebrow { @apply text-[0.78rem] font-semibold uppercase tracking-[0.18em] text-brand-600; }
+  .accent-serif { font-family: var(--font-serif); font-style: italic; font-weight: 500; letter-spacing: -0.01em; }
+  .rule { @apply mt-6 h-px w-16 bg-gold-500; }
+  .rule-center { @apply mx-auto; }
+
+  /* ---------- buttons ---------- */
+  .btn {
+    @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-6 py-3 text-[0.95rem] font-semibold tracking-[0.01em] whitespace-nowrap transition duration-300 select-none;
+    transition-timing-function: var(--ease-out-expo);
+  }
+  .btn:disabled, .btn[aria-disabled='true'] { @apply pointer-events-none opacity-60; }
+  .btn-primary { @apply bg-brand-700 text-white shadow-[0_8px_24px_-10px_rgb(59_0_131/0.7)] hover:-translate-y-0.5 hover:bg-brand-600; }
+  .btn-secondary { @apply border border-ink/15 bg-white text-ink hover:-translate-y-0.5 hover:border-brand-700 hover:text-brand-700; }
+  .btn-light { @apply border border-white/50 bg-white/10 text-white backdrop-blur-md hover:bg-white hover:text-ink; }
+  .btn-gold { @apply bg-gold-400 text-night hover:-translate-y-0.5 hover:bg-gold-300; }
+  .btn-ghost { @apply px-0 text-brand-700 hover:text-brand-500; }
+  .btn-sm { @apply min-h-10 px-4 py-2 text-sm; }
+  .link-arrow { @apply inline-flex items-center gap-1.5 font-semibold text-brand-700 transition hover:gap-2.5; }
+
+  /* ---------- surfaces ---------- */
+  .surface-white { @apply bg-white; }
+  .surface-ivory { @apply bg-ivory; }
+  .surface-stone { @apply bg-stone; }
+  .surface-dark { @apply bg-night text-white/80; }
+  .surface-brand { @apply bg-brand-800 text-white/85; }
+  .surface-dark :is(h2, h3, h4), .surface-brand :is(h2, h3, h4) { @apply text-white; }
+  .surface-dark .eyebrow, .surface-brand .eyebrow { @apply text-gold-300; }
+  .surface-dark .btn-secondary, .surface-brand .btn-secondary { @apply border-white/40 bg-transparent text-white hover:bg-white hover:text-ink; }
+  .surface-dark .btn-primary, .surface-brand .btn-primary { @apply bg-gold-400 text-night shadow-none hover:bg-gold-300; }
+
+  /* ---------- rich text ---------- */
+  .prose-aio { @apply max-w-none text-body; }
+  .prose-aio > * + * { margin-top: 1.1em; }
+  .prose-aio h2 { @apply mt-12 text-3xl tracking-tight; }
+  .prose-aio h3 { @apply mt-10 text-2xl tracking-tight; }
+  .prose-aio h4 { @apply mt-8 text-xl; }
+  .prose-aio a { @apply font-medium text-brand-700 underline decoration-brand-300 underline-offset-4 hover:decoration-brand-700; }
+  .prose-aio ul { @apply list-none space-y-2 pl-0; }
+  .prose-aio ul > li { @apply relative pl-7; }
+  .prose-aio ul > li::before { content: ''; @apply absolute top-[0.7em] left-1 h-1.5 w-1.5 rounded-full bg-gold-500; }
+  .prose-aio ol { @apply list-decimal space-y-2 pl-6; }
+  .prose-aio blockquote { @apply border-l-2 border-gold-500 pl-5 text-lg text-ink italic; }
+  .prose-aio table { @apply w-full border-collapse text-sm; }
+  .prose-aio td, .prose-aio th { @apply border-b border-line px-3 py-2 text-left; }
+  .prose-aio strong { @apply font-semibold text-ink; }
+  .surface-dark .prose-aio, .surface-brand .prose-aio { @apply text-white/80; }
+
+  /* ---------- forms ---------- */
+  .field-label { @apply mb-1.5 block text-sm font-semibold text-ink; }
+  .field-input {
+    @apply block w-full rounded-xl border border-line bg-white px-4 py-3 text-base text-ink shadow-[inset_0_1px_2px_rgb(0_0_0/0.03)] transition placeholder:text-muted/70 focus:border-brand-500 focus:ring-4 focus:ring-brand-100 focus:outline-none;
+  }
+  .field-input[aria-invalid='true'] { @apply border-red-600 focus:ring-red-100; }
+  .field-error { @apply mt-1.5 text-sm font-medium text-red-700; }
+  .field-help { @apply mt-1.5 text-sm text-muted; }
+
+  /* ---------- cards ---------- */
+  .card { @apply overflow-hidden rounded-2xl bg-white shadow-card; }
+  .img-zoom img { @apply transition duration-[1200ms]; transition-timing-function: var(--ease-out-expo); }
+  .img-zoom:hover img, .img-zoom:focus-within img { transform: scale(1.05); }
+}
+
+/* ---------- scroll reveal: hidden only after hydration and only below the fold (see Reveal.jsx) ---------- */
+[data-reveal] { transition: opacity 0.9s var(--ease-out-expo), transform 0.9s var(--ease-out-expo); transition-delay: var(--reveal-delay, 0ms); }
+[data-reveal][data-pending] { opacity: 0; transform: translateY(28px); }
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal] { opacity: 1 !important; transform: none !important; transition: none; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* Offscreen CMS sections: rendered lazily by the browser; the remembered size avoids scroll jumps (see BlockRenderer). */
+.cv-auto {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 720px;
+}

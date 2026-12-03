@@ -1,0 +1,18 @@
+node_modules
+.next
+next-env.d.ts
+.env
+*.log
+.logs
+test-results
+# generated/migrated media is re-creatable via tooling/migrate (see README); brand assets are committed
+# storage/media/*
+# !storage/media/brand
+storage/cache
+storage/runtime
+.data
+# deployment secrets (only the *.example templates are committed)
+deploy/env/*.env
+/deploy/.rehearsal.vars
+/deploy/.deploy.vars
+/deploy/.versions

@@ -1,0 +1,37 @@
+# TLS certificates are issued and renewed automatically (Let's Encrypt / ZeroSSL) once DNS points at this host.
+{
+	email {$ACME_EMAIL}
+	servers {
+		trusted_proxies static private_ranges
+	}
+}
+
+(common) {
+	encode zstd gzip
+	header -Server
+	log {
+		output stdout
+		format json
+	}
+}
+
+# Every non-canonical variant reaches https://www… in ONE permanent redirect (no http→https→www chains):
+#   http://marqueehire.ie, https://marqueehire.ie, http://www.marqueehire.ie
+http://{$APEX_DOMAIN:apex.invalid}, https://{$APEX_DOMAIN:apex.invalid}, http://{$DOMAIN} {
+	redir https://{$DOMAIN}{uri} 301
+}
+
+# The application: website, CMS (/admin) and API (/api) — one Next.js service
+{$DOMAIN} {
+	import common
+	# staging password protection + noindex are done by the app (BASIC_AUTH, SITE_NOINDEX in app.env)
+	# Optional: restrict the CMS to the office IP → uncomment and edit
+	# @blockedCms {
+	# 	path /admin /admin/* /api/auth/*
+	# 	not remote_ip 203.0.113.10/32
+	# }
+	# respond @blockedCms 403
+	reverse_proxy app:3000 {
+		header_up X-Forwarded-Proto {scheme}
+	}
+}

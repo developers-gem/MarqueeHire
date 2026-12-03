@@ -1,0 +1,161 @@
+{
+  "site": {
+    "name": "All in One Event Hire",
+    "legalName": "All in One Event Hire",
+    "tagline": "Marquee & Event Hire · Est. 2007",
+    "description": "Award-winning, full-service marquee and event hire company based in Wexford, providing marquees, furniture, tableware and catering equipment for weddings, parties, corporate events and festivals nationwide.",
+    "logo": {
+      "src": "/media/brand/logo.svg",
+      "alt": "All in One Event Hire",
+      "width": 160,
+      "height": 160
+    },
+    "favicon": "/media/brand/favicon.svg",
+    "defaultOgImage": "gal-10",
+    "phone": {
+      "display": "053 918 4535",
+      "international": "+353 53 918 4535",
+      "href": "tel:+353539184535"
+    },
+    "email": "info@allinoneeventhire.ie",
+    "address": {
+      "name": "Head office & showroom",
+      "lines": [
+        "Whitemill Industrial Estate",
+        "Clonard Road",
+        "Wexford"
+      ],
+      "locality": "Wexford",
+      "region": "Co. Wexford",
+      "country": "IE",
+      "geo": {
+        "lat": 52.33208777977907,
+        "lng": -6.4844186844
+      },
+      "mapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2438.1134583367893!2d-6.486607384449229!3d52.33208777977907!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48681c98ba5caf39%3A0x173956d04c5787d1!2sAll+in+One+Event+Hire!5e0!3m2!1sen!2sie!4v1532495590263",
+      "mapLink": "https://maps.google.com/?q=All+in+One+Event+Hire+Clonard+Road+Wexford"
+    },
+    "hours": [
+      {
+        "days": "Monday – Friday",
+        "time": "9:00 – 17:30"
+      },
+      {
+        "days": "Saturday",
+        "time": "By appointment"
+      }
+    ],
+    "hoursNote": "Opening hours to be confirmed by the client before launch.",
+    "social": [
+      {
+        "network": "facebook",
+        "label": "Facebook",
+        "url": "https://www.facebook.com/allinoneeventhire/"
+      },
+      {
+        "network": "instagram",
+        "label": "Instagram",
+        "url": "https://www.instagram.com/allinoneeventhire/"
+      }
+    ],
+    "foundedYear": 2007,
+    "responsePromise": "All enquiries are responded to within 2 working days."
+  },
+  "header": {
+    "cta": {
+      "label": "Receive an estimate",
+      "href": "/receive-an-estimate/"
+    },
+    "utilityLinks": [
+      {
+        "label": "Pay online",
+        "href": "/pay-online/",
+        "icon": "card"
+      },
+      {
+        "label": "Order online",
+        "href": "/product-hire/party-packages/",
+        "icon": "basket"
+      }
+    ]
+  },
+  "footer": {
+    "blurb": "We work with you to make sure your marquee event is as effortless and as memorable as possible — from the first phone call to the final take-down.",
+    "awards": [
+      {
+        "title": "Winner",
+        "detail": "Irish Wedding Specialist Supplier of the Year 2020"
+      },
+      {
+        "title": "Finalist",
+        "detail": "Top 10 Wedding Specialist Suppliers 2019"
+      }
+    ],
+    "legal": "© {year} All in One Event Hire. All rights reserved."
+  },
+  "announcement": {
+    "enabled": true,
+    "text": "Planning a 2027 wedding? Visit Ireland’s first Marquee Event Showroom in Wexford — appointments recommended.",
+    "link": {
+      "label": "Book a visit",
+      "href": "/contact-us/"
+    },
+    "startsAt": null,
+    "endsAt": null
+  },
+  "commerce": {
+    "currency": "EUR",
+    "vatRate": 23,
+    "pricesIncludeVat": false,
+    "leadTimeHours": 48,
+    "rentalPeriodHours": 72,
+    "blackoutDates": [
+      "2026-12-25",
+      "2026-12-26",
+      "2027-01-01"
+    ],
+    "collectionAddress": "Whitemill Industrial Estate, Clonard Road, Wexford",
+    "deliveryEnabled": true,
+    "deliveryNote": "Delivery and collection can be arranged on request — we’ll confirm the price with you when we confirm your booking.",
+    "onlinePaymentMode": "request",
+    "orderTerms": [
+      "Prices are based on collection and return from our offices in Clonard, Wexford.",
+      "Package prices are based on a 72-hour rental period.",
+      "Orders are subject to availability on your chosen date — the office will contact you to confirm stock.",
+      "48 hours’ notice is required for all orders.",
+      "Losses and breakages incur an additional fee on return of goods.",
+      "Equipment can be returned rinsed only — we take the clean-up away from you."
+    ],
+    "maxOnlineHireDays": 14,
+    "deliveryPricing": "quote",
+    "deliveryZones": [],
+    "freeDeliveryOverCents": 0,
+    "minOrderExVatCents": 0,
+    "damageWaiverPct": 0,
+    "depositPct": 25,
+    "depositMinCents": 0
+  },
+  "payments": {
+    "enabled": true,
+    "minAmountCents": 1000,
+    "maxAmountCents": 5000000,
+    "referenceHint": "Your reference begins with AIO — you’ll find it on your quote or invoice.",
+    "mode": "legacy",
+    "legacyUrl": "https://www.marqueehire.ie/payment_form/payment-form/",
+    "requestLinkDays": 14
+  },
+  "seoDefaults": {
+    "titleTemplate": "%s | All in One Event Hire",
+    "defaultTitle": "Marquee Hire Ireland | All in One Event Hire",
+    "defaultDescription": "Award-winning marquee and event hire from Wexford. Wedding marquees, corporate events, parties, festivals and party equipment hire across Ireland. Request your estimate today."
+  },
+  "tracking": {
+    "gtmId": "",
+    "metaPixelId": ""
+  },
+  "consent": {
+    "title": "We value your privacy",
+    "text": "We use essential cookies to make this site work. With your consent we’d also like to use analytics and marketing cookies to understand how the site is used and to improve our service.",
+    "policyHref": "/cookie-policy/"
+  }
+}

@@ -1,0 +1,3879 @@
+[
+ {
+  "id": "prd_3049",
+  "legacyId": 3049,
+  "legacySlug": "cake-slice",
+  "slug": "cake-slice",
+  "name": "Cake Slice",
+  "kind": "item",
+  "categories": [
+   "cat_28"
+  ],
+  "primaryCategory": "cat_28",
+  "sku": null,
+  "highlights": [
+   "Black handle cake slice"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 150,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-cake-slice"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_3047",
+  "legacyId": 3047,
+  "legacySlug": "fish-knife",
+  "slug": "fish-knife",
+  "name": "Fish Knife",
+  "kind": "item",
+  "categories": [
+   "cat_24"
+  ],
+  "primaryCategory": "cat_24",
+  "sku": null,
+  "highlights": [],
+  "components": [],
+  "description": "<p>PLAIN FISH KNIFE</p>",
+  "priceExVatCents": 125,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-fish-knife"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_3045",
+  "legacyId": 3045,
+  "legacySlug": "fish-slice",
+  "slug": "fish-slice",
+  "name": "Fish Slice",
+  "kind": "item",
+  "categories": [
+   "cat_28"
+  ],
+  "primaryCategory": "cat_28",
+  "sku": null,
+  "highlights": [
+   "LONG HANDLED FISH SLICE"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 150,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-flipper"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_3042",
+  "legacyId": 3042,
+  "legacySlug": "lismore-cake-knife",
+  "slug": "lismore-cake-knife",
+  "name": "Lismore Cake Knife",
+  "kind": "item",
+  "categories": [
+   "cat_24"
+  ],
+  "primaryCategory": "cat_24",
+  "sku": null,
+  "highlights": [
+   "LISMORE PATTERN CAKE CUTTING KNIFE LARGE"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 595,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_3039",
+  "legacyId": 3039,
+  "legacySlug": "kings-pattern-cake-knife",
+  "slug": "kings-pattern-cake-knife",
+  "name": "Kings Pattern Cake Knife",
+  "kind": "item",
+  "categories": [
+   "cat_24"
+  ],
+  "primaryCategory": "cat_24",
+  "sku": null,
+  "highlights": [],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 0,
+  "priceOnRequest": true,
+  "purchasable": false,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-cake-knife-2"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_3024",
+  "legacyId": 3024,
+  "legacySlug": "starter-dessert-plate-10",
+  "slug": "starter-dessert-plate-10",
+  "name": "Starter / Dessert Plate 10″",
+  "kind": "item",
+  "categories": [
+   "cat_23"
+  ],
+  "primaryCategory": "cat_23",
+  "sku": null,
+  "highlights": [
+   "White Wide Rimmed 10″ Plate",
+   "Pack of 10"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 50,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-white-ceramic-dinner-plate-11inch"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_2620",
+  "legacyId": 2620,
+  "legacySlug": "folding-picnic-benches-table",
+  "slug": "folding-picnic-benches-table",
+  "name": "Folding Picnic Benches & Table",
+  "kind": "item",
+  "categories": [
+   "cat_21"
+  ],
+  "primaryCategory": "cat_21",
+  "sku": null,
+  "highlights": [
+   "Our folding picnic benches are perfect for an outdoor gathering or family BBQ celebration",
+   "Each set includes 1x table & 2 benches"
+  ],
+  "components": [],
+  "description": "<p>Our folding picnic benches are perfect for an outdoor gathering or family BBQ celebration</p>\n<p>Each set includes 1x table &amp; 2 benches<br>\nTable 220 x 50cm<br>\nBench 220 x 25cm</p>",
+  "priceExVatCents": 4995,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-folding-picnic-benches-table"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_2351",
+  "legacyId": 2351,
+  "legacySlug": "1l-glass-water-carafe",
+  "slug": "1l-glass-water-carafe",
+  "name": "1L Glass Water Carafe",
+  "kind": "item",
+  "categories": [
+   "cat_25"
+  ],
+  "primaryCategory": "cat_25",
+  "sku": null,
+  "highlights": [
+   "Stylish Water Carafe – 1L",
+   "Ideal for any occasion"
+  ],
+  "components": [],
+  "description": "<p>Stylish Water Carafe &#8211; 1L</p>\n<p>Ideal for any occasion</p>",
+  "priceExVatCents": 395,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-gg928-glasscarafe1"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_2347",
+  "legacyId": 2347,
+  "legacySlug": "patio-heater",
+  "slug": "patio-heater",
+  "name": "Patio Heater",
+  "kind": "item",
+  "categories": [
+   "cat_49"
+  ],
+  "primaryCategory": "cat_49",
+  "sku": null,
+  "highlights": [
+   "Safe to use outdoors only (except for in adverse weather)",
+   "Adjustable Heat Ranging from 5-12kW.",
+   "Requires 1 x 25lb Propane Gas (hired separately)",
+   "5M³ Coverage",
+   "Two Wheels: Easy to move around when needed.",
+   "DIMENSIONS: Whole: 221H x 81cm. Base plate: Φ46 x 86Hcm. Gas tank: Φ37.8 x 76.5Hcm."
+  ],
+  "components": [],
+  "description": "<ul>\n<li>Safe to use outdoors only (except for in adverse weather)</li>\n<li>Adjustable Heat Ranging from 5-12kW.</li>\n<li>Requires 1 x 25lb Propane Gas <em><strong>(hired separately)</strong></em></li>\n<li>5M³ Coverage</li>\n<li>Two Wheels: Easy to move around when needed.</li>\n<li>DIMENSIONS: Whole: 221H x 81cm. Base plate: 46 x 86Hcm. Gas tank: 37.8 x 76.5Hcm.</li>\n</ul>",
+  "priceExVatCents": 8500,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-patio-heater"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_2307",
+  "legacyId": 2307,
+  "legacySlug": "elegant-spandex-cover-antracite",
+  "slug": "elegant-spandex-cover-antracite",
+  "name": "Elegant Spandex Cover – Antracite",
+  "kind": "item",
+  "categories": [
+   "cat_26"
+  ],
+  "primaryCategory": "cat_26",
+  "sku": null,
+  "highlights": [
+   "Elegant Spandex Cover for Pod Tables"
+  ],
+  "components": [],
+  "description": "<p>Elegant Spandex Cover for Pod Tables</p>",
+  "priceExVatCents": 1995,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-spandex-cover-fiesta-antracite"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_2305",
+  "legacyId": 2305,
+  "legacySlug": "elegant-spandex-cover-champagne",
+  "slug": "elegant-spandex-cover-champagne",
+  "name": "Elegant Spandex Cover – Champagne",
+  "kind": "item",
+  "categories": [
+   "cat_26"
+  ],
+  "primaryCategory": "cat_26",
+  "sku": null,
+  "highlights": [
+   "Elegant Spandex Cover for Pod Tables"
+  ],
+  "components": [],
+  "description": "<p>Elegant Spandex Cover for Pod Tables</p>",
+  "priceExVatCents": 1995,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-spandex-cover-fiesta-champagne"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_2302",
+  "legacyId": 2302,
+  "legacySlug": "steak-knife",
+  "slug": "steak-knife",
+  "name": "Steak Knife",
+  "kind": "item",
+  "categories": [
+   "cat_24"
+  ],
+  "primaryCategory": "cat_24",
+  "sku": null,
+  "highlights": [
+   "Material: Stainless Steel",
+   "Ideal shape for cutting steaks and other tough foods"
+  ],
+  "components": [],
+  "description": "<p>Material: Stainless Steel<br>\nIdeal shape for cutting steaks and other tough foods</p>",
+  "priceExVatCents": 75,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-steak-knife"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_2300",
+  "legacyId": 2300,
+  "legacySlug": "straight-sided-mug-12oz",
+  "slug": "straight-sided-mug-12oz",
+  "name": "Straight-Sided Mug 12oz",
+  "kind": "item",
+  "categories": [
+   "cat_23"
+  ],
+  "primaryCategory": "cat_23",
+  "sku": null,
+  "highlights": [
+   "Height: 90 mm",
+   "Diameter: 80 mm",
+   "Length: 110 mm"
+  ],
+  "components": [],
+  "description": "<p>12oz porcelain white Tea/Coffee Mug</p>\n<ul>\n<li>Height: 90 mm</li>\n<li>Diameter: 80 mm</li>\n<li>Length: 110 mm</li>\n</ul>",
+  "priceExVatCents": 65,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-straight-side-12oz-mug"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_2175",
+  "legacyId": 2175,
+  "legacySlug": "undercounter-cooler",
+  "slug": "undercounter-cooler",
+  "name": "Undercounter Cooler",
+  "kind": "item",
+  "categories": [
+   "cat_47"
+  ],
+  "primaryCategory": "cat_47",
+  "sku": null,
+  "highlights": [
+   "Undercounter Cooler Cabinet 2 Door Glass",
+   "Holds approx 160 x 330ml bottles of beer and 48 wine bottles",
+   "Suitable for placing under a bar counter unit",
+   "Dimensions : Height 3ft / 91.44cm Length 3ft / 91.44cmDepth 20” / 50.8cm"
+  ],
+  "components": [],
+  "description": "<p>Undercounter Cooler Cabinet 2 Door Glass</p>\n<p>Holds approx 160 x 330ml bottles of beer and 48 wine bottles<br>\nSuitable for placing under a bar counter unit</p>\n<p><strong>Dimensions</strong>: Height 3ft / 91.44cm Length 3ft / 91.44cmDepth 20&#8221; / 50.8cm</p>",
+  "priceExVatCents": 16500,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-undercounter-cooler"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_2149",
+  "legacyId": 2149,
+  "legacySlug": "hand-wash-sink",
+  "slug": "hand-wash-sink",
+  "name": "Hand Wash Sink",
+  "kind": "item",
+  "categories": [
+   "cat_47",
+   "cat_28",
+   "cat_49"
+  ],
+  "primaryCategory": "cat_47",
+  "sku": null,
+  "highlights": [
+   "Ideal for where mains water isn’t available",
+   "Perfect for outdoor catering, events and other locations such as building sites",
+   "Allows over 85 hand washes per fill",
+   "Simply fill with water and plug in, simple internal waste water collections allows for easy emptying",
+   "10L tank capacity",
+   "Foot operated infrared system guarantees maximum hygiene",
+   "Temperature limited to 42°C for comfort & safety",
+   "Large fitted wheels make transport safe & easy"
+  ],
+  "components": [],
+  "description": "<ul>\n<li>Ideal for where mains water isn’t available</li>\n<li>Perfect for outdoor catering, events and other locations such as building sites</li>\n<li>Allows over 85 hand washes per fill</li>\n<li>Simply fill with water and plug in, simple internal waste water collections allows for easy emptying</li>\n<li>10L tank capacity</li>\n<li>Foot operated infrared system guarantees maximum hygiene</li>\n<li>Temperature limited to 42°C for comfort &amp; safety</li>\n<li>Large fitted wheels make transport safe &amp; easy</li>\n<li>Fitted plug and lead</li>\n</ul>",
+  "priceExVatCents": 11000,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-hand-wash-sink"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_2136",
+  "legacyId": 2136,
+  "legacySlug": "gold-spandex-chair-band",
+  "slug": "gold-spandex-chair-band",
+  "name": "Gold Spandex Chair Band",
+  "kind": "item",
+  "categories": [
+   "cat_26"
+  ],
+  "primaryCategory": "cat_26",
+  "sku": null,
+  "highlights": [
+   "Spandex Chair Bands with round diamante buckles.",
+   "Bands are easy to apply",
+   "Pair with the spandex chair covers"
+  ],
+  "components": [],
+  "description": "<p>Spandex Chair Bands with round diamante buckles.<br>\nBands are easy to apply<br>\nPair with the spandex chair covers</p>",
+  "priceExVatCents": 110,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-gold-spandex-chair-band"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_2134",
+  "legacyId": 2134,
+  "legacySlug": "royal-blue-spandex-chair-band",
+  "slug": "royal-blue-spandex-chair-band",
+  "name": "Royal Blue Spandex Chair Band",
+  "kind": "item",
+  "categories": [
+   "cat_26"
+  ],
+  "primaryCategory": "cat_26",
+  "sku": null,
+  "highlights": [
+   "Spandex Chair Bands with round diamante buckles.",
+   "Bands are easy to apply",
+   "Pair with the spandex chair covers"
+  ],
+  "components": [],
+  "description": "<p>Spandex Chair Bands with round diamante buckles.<br>\nBands are easy to apply<br>\nPair with the spandex chair covers</p>",
+  "priceExVatCents": 110,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-royal-blue-spandex-chair-band"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_2123",
+  "legacyId": 2123,
+  "legacySlug": "gin-balloon-glass-72cl",
+  "slug": "gin-balloon-glass-72cl",
+  "name": "Gin Balloon Glass 72cl",
+  "kind": "item",
+  "categories": [
+   "cat_25"
+  ],
+  "primaryCategory": "cat_25",
+  "sku": null,
+  "highlights": [
+   "Oversized Gin Balloon Glass",
+   "72cl / 24 1/4 oz",
+   "Rack Size: 16"
+  ],
+  "components": [],
+  "description": "<p>Oversized Gin Balloon Glass</p>\n<p>72cl / 24 1/4 oz</p>\n<p>Rack Size: 16</p>",
+  "priceExVatCents": 125,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-gin-glass-1",
+   "prd-gin-glass-1"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_2122",
+  "legacyId": 2122,
+  "legacySlug": "martini-glass-7oz",
+  "slug": "martini-glass-7oz",
+  "name": "Martini Glass 7oz",
+  "kind": "item",
+  "categories": [
+   "cat_25"
+  ],
+  "primaryCategory": "cat_25",
+  "sku": null,
+  "highlights": [
+   "Martini Glass – 7oz",
+   "Perfect for Cocktails",
+   "Rack Size: 16"
+  ],
+  "components": [],
+  "description": "<p>Martini Glass &#8211; 7oz</p>\n<p>Perfect for Cocktails</p>\n<p>Rack Size: 16</p>",
+  "priceExVatCents": 165,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-martini-glass"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1988",
+  "legacyId": 1988,
+  "legacySlug": "bottle-opener",
+  "slug": "bottle-opener",
+  "name": "Bottle Opener",
+  "kind": "item",
+  "categories": [
+   "cat_47"
+  ],
+  "primaryCategory": "cat_47",
+  "sku": null,
+  "highlights": [
+   "Cork Screw / Bottle Opener"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 195,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-wine-opener-e1544689092908"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1982",
+  "legacyId": 1982,
+  "legacySlug": "podium",
+  "slug": "podium",
+  "name": "Podium",
+  "kind": "item",
+  "categories": [
+   "cat_50",
+   "cat_49"
+  ],
+  "primaryCategory": "cat_50",
+  "sku": null,
+  "highlights": [
+   "Light Weight Modern Podium",
+   "Perfect for conferences"
+  ],
+  "components": [],
+  "description": "<p>Light Weight Modern Podium<br>\nPerfect for conferences</p>\n<p>Case Size: 1</p>",
+  "priceExVatCents": 8500,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-podium"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1942",
+  "legacyId": 1942,
+  "legacySlug": "pallet-bar",
+  "slug": "pallet-bar",
+  "name": "Pallet Bar",
+  "kind": "item",
+  "categories": [
+   "cat_47"
+  ],
+  "primaryCategory": "cat_47",
+  "sku": null,
+  "highlights": [
+   "PRICE ON REQUEST",
+   "Various Size combinations available"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 0,
+  "priceOnRequest": true,
+  "purchasable": false,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-2016-09-03-13-48-06-copy"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1939",
+  "legacyId": 1939,
+  "legacySlug": "parquet-wooden-dance-floor",
+  "slug": "parquet-wooden-dance-floor",
+  "name": "Parquet Wooden Dance Floor",
+  "kind": "item",
+  "categories": [
+   "cat_50"
+  ],
+  "primaryCategory": "cat_50",
+  "sku": null,
+  "highlights": [
+   "PRICE ON REQUEST"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 0,
+  "priceOnRequest": true,
+  "purchasable": false,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-rental-dance-floor-1024x1024"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1935",
+  "legacyId": 1935,
+  "legacySlug": "white-dance-floor",
+  "slug": "white-dance-floor",
+  "name": "White Dance Floor",
+  "kind": "item",
+  "categories": [
+   "cat_50"
+  ],
+  "primaryCategory": "cat_50",
+  "sku": null,
+  "highlights": [
+   "Price on Request"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 0,
+  "priceOnRequest": true,
+  "purchasable": false,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-white-stage-call-for-price-2"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1904",
+  "legacyId": 1904,
+  "legacySlug": "ice-bucket",
+  "slug": "ice-bucket",
+  "name": "Ice Bucket",
+  "kind": "item",
+  "categories": [
+   "cat_47"
+  ],
+  "primaryCategory": "cat_47",
+  "sku": null,
+  "highlights": [
+   "Stainless Steel Ice Bucket"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 550,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-ice-bucket"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1902",
+  "legacyId": 1902,
+  "legacySlug": "soup-ladle",
+  "slug": "soup-ladle",
+  "name": "Soup Ladle",
+  "kind": "item",
+  "categories": [
+   "cat_28"
+  ],
+  "primaryCategory": "cat_28",
+  "sku": null,
+  "highlights": [
+   "Stainless Steel Soup Ladle"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 200,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-soup-ladle"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1900",
+  "legacyId": 1900,
+  "legacySlug": "stand-up-ash-tray",
+  "slug": "stand-up-ash-tray",
+  "name": "Stand up Ash Tray",
+  "kind": "item",
+  "categories": [
+   "cat_47",
+   "cat_49"
+  ],
+  "primaryCategory": "cat_47",
+  "sku": null,
+  "highlights": [
+   "Stainless Steel Stand Up Ashtray"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 1050,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-stand-up-ash-tray"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1898",
+  "legacyId": 1898,
+  "legacySlug": "soup-bowl",
+  "slug": "soup-bowl",
+  "name": "Soup Bowl",
+  "kind": "item",
+  "categories": [
+   "cat_23"
+  ],
+  "primaryCategory": "cat_23",
+  "sku": null,
+  "highlights": [
+   "Size: 10oz"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 45,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 10,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-soup-bowl"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1896",
+  "legacyId": 1896,
+  "legacySlug": "bottle-bin",
+  "slug": "bottle-bin",
+  "name": "Bottle Bin",
+  "kind": "item",
+  "categories": [
+   "cat_47"
+  ],
+  "primaryCategory": "cat_47",
+  "sku": null,
+  "highlights": [
+   "Used for collecting empty bottles"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 1500,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-bottle-bin1"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1875",
+  "legacyId": 1875,
+  "legacySlug": "cooling-cabinet-large",
+  "slug": "cooling-cabinet-large",
+  "name": "Cooling Cabinet – Large",
+  "kind": "item",
+  "categories": [
+   "cat_47",
+   "cat_28"
+  ],
+  "primaryCategory": "cat_47",
+  "sku": null,
+  "highlights": [
+   "Tall Cooling Cabinet",
+   "Comes with 5 adjustable Shelves",
+   "Size: 72″ x 23.5″ x 23″"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 15000,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-cooling-cabinet-select"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1857",
+  "legacyId": 1857,
+  "legacySlug": "lismore-dinner-knife",
+  "slug": "lismore-dinner-knife",
+  "name": "Kings Pattern Serving Spoon",
+  "kind": "item",
+  "categories": [
+   "cat_24"
+  ],
+  "primaryCategory": "cat_24",
+  "sku": null,
+  "highlights": [
+   "Serving Spoon"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 150,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-kings-pattern-serving-spoon-2016"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1855",
+  "legacyId": 1855,
+  "legacySlug": "kings-pattern-dessert-spoon",
+  "slug": "kings-pattern-dessert-spoon",
+  "name": "Kings Pattern Dessert Spoon",
+  "kind": "item",
+  "categories": [
+   "cat_24"
+  ],
+  "primaryCategory": "cat_24",
+  "sku": null,
+  "highlights": [
+   "Dessert Spoon"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 45,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 10,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-kings-pattern-dessert-spoon-2016"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1853",
+  "legacyId": 1853,
+  "legacySlug": "kings-pattern-soup-spoon",
+  "slug": "kings-pattern-soup-spoon",
+  "name": "Kings Pattern Soup Spoon",
+  "kind": "item",
+  "categories": [
+   "cat_24"
+  ],
+  "primaryCategory": "cat_24",
+  "sku": null,
+  "highlights": [
+   "Soup Spoon"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 45,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 10,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-kings-pattern-soup-spoon-2016"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1851",
+  "legacyId": 1851,
+  "legacySlug": "kings-pattern-tea-spoon",
+  "slug": "kings-pattern-tea-spoon",
+  "name": "Kings Pattern Tea Spoon",
+  "kind": "item",
+  "categories": [
+   "cat_24"
+  ],
+  "primaryCategory": "cat_24",
+  "sku": null,
+  "highlights": [
+   "Tea Spoon"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 40,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 10,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-kings-pattern-tea-spoon11"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1847",
+  "legacyId": 1847,
+  "legacySlug": "kings-pattern-dinner-knife",
+  "slug": "kings-pattern-dinner-knife",
+  "name": "Kings Pattern Dinner Knife",
+  "kind": "item",
+  "categories": [
+   "cat_24"
+  ],
+  "primaryCategory": "cat_24",
+  "sku": null,
+  "highlights": [
+   "Dinner Knife"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 45,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 10,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-kings-pattern-dinner-knife-2016"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1845",
+  "legacyId": 1845,
+  "legacySlug": "kings-pattern-dinner-fork",
+  "slug": "kings-pattern-dinner-fork",
+  "name": "Kings Pattern Dinner Fork",
+  "kind": "item",
+  "categories": [
+   "cat_24"
+  ],
+  "primaryCategory": "cat_24",
+  "sku": null,
+  "highlights": [
+   "Dinner Fork"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 45,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 10,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-kings-pattern-dinner-fork-2016"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1843",
+  "legacyId": 1843,
+  "legacySlug": "kings-pattern-starter-fork-2",
+  "slug": "kings-pattern-starter-fork-2",
+  "name": "Kings Pattern Starter / Dessert Fork",
+  "kind": "item",
+  "categories": [
+   "cat_24"
+  ],
+  "primaryCategory": "cat_24",
+  "sku": null,
+  "highlights": [
+   "Starter Fork"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 45,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 10,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-kings-pattern-dessert-starter-fork-2016"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1841",
+  "legacyId": 1841,
+  "legacySlug": "kings-pattern-starter-fork",
+  "slug": "kings-pattern-starter-fork",
+  "name": "Kings Pattern Starter/ Dessert Knife",
+  "kind": "item",
+  "categories": [
+   "cat_24"
+  ],
+  "primaryCategory": "cat_24",
+  "sku": null,
+  "highlights": [
+   "Starter/Dessert Knife"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 45,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 10,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-kings-pattern-side-starter-knife-2016"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1815",
+  "legacyId": 1815,
+  "legacySlug": "small-ramekin-dish",
+  "slug": "small-ramekin-dish",
+  "name": "Ramekin Dish",
+  "kind": "item",
+  "categories": [
+   "cat_23"
+  ],
+  "primaryCategory": "cat_23",
+  "sku": null,
+  "highlights": [
+   "White Ramekin Dish",
+   "Size: 3in x 1.5in"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 110,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-ramekin"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1810",
+  "legacyId": 1810,
+  "legacySlug": "non-slip-drinks-tray",
+  "slug": "non-slip-drinks-tray",
+  "name": "Non Slip Drinks Tray",
+  "kind": "item",
+  "categories": [
+   "cat_47"
+  ],
+  "primaryCategory": "cat_47",
+  "sku": null,
+  "highlights": [
+   "Non Slip Drinks Tray",
+   "Size: 14″ Round"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 475,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-non-slip-drinks-tray"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1809",
+  "legacyId": 1809,
+  "legacySlug": "serving-tray-small",
+  "slug": "serving-tray-small",
+  "name": "Serving Tray – Small",
+  "kind": "item",
+  "categories": [
+   "cat_28"
+  ],
+  "primaryCategory": "cat_28",
+  "sku": null,
+  "highlights": [
+   "Small Brown Serving Tray",
+   "Size: 18″ x 13.5″"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 395,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-brown-serving-trayss"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1807",
+  "legacyId": 1807,
+  "legacySlug": "chest-deep-freezer-large",
+  "slug": "chest-deep-freezer-large",
+  "name": "Chest Deep Freezer – Large",
+  "kind": "item",
+  "categories": [
+   "cat_28"
+  ],
+  "primaryCategory": "cat_28",
+  "sku": null,
+  "highlights": [
+   "Chest Deep Freezer – Large – White",
+   "Size: 81″ Length x 25″ Width x 37″ Height"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 16000,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-chest-freezer"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1806",
+  "legacyId": 1806,
+  "legacySlug": "wooden-coat-hangers",
+  "slug": "wooden-coat-hangers",
+  "name": "Wooden Coat Hangers",
+  "kind": "item",
+  "categories": [
+   "cat_49"
+  ],
+  "primaryCategory": "cat_49",
+  "sku": null,
+  "highlights": [
+   "For use with 5ft Coat Rail",
+   "50 Per Rail"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 25,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-wooden-coat-hanger"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1800",
+  "legacyId": 1800,
+  "legacySlug": "spandex-pod-cover-champagne",
+  "slug": "spandex-pod-cover-champagne",
+  "name": "Spandex Pod Cover – Champagne",
+  "kind": "item",
+  "categories": [
+   "cat_26"
+  ],
+  "primaryCategory": "cat_26",
+  "sku": null,
+  "highlights": [
+   "Spandex Covers are for use with our High Bar Pod Tables.",
+   "Choice of Colours Available."
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 1500,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-champagne-spandex-cover"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1799",
+  "legacyId": 1799,
+  "legacySlug": "spandex-pod-cover-yellow",
+  "slug": "spandex-pod-cover-yellow",
+  "name": "Spandex Pod Cover – Yellow",
+  "kind": "item",
+  "categories": [
+   "cat_26"
+  ],
+  "primaryCategory": "cat_26",
+  "sku": null,
+  "highlights": [
+   "Spandex Covers are for use with our High Bar Pod Tables.",
+   "Choice of Colours Available."
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 1500,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-yellow-spandex-cover"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1792",
+  "legacyId": 1792,
+  "legacySlug": "long-handle-serving-spoon-11",
+  "slug": "long-handle-serving-spoon-11",
+  "name": "Long Handle Serving Spoon",
+  "kind": "item",
+  "categories": [
+   "cat_28"
+  ],
+  "primaryCategory": "cat_28",
+  "sku": null,
+  "highlights": [
+   "Long Handle Serving Spoon Case Size: 1"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 195,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-long-handle-serving-spoon"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1791",
+  "legacyId": 1791,
+  "legacySlug": "food-tong-short",
+  "slug": "food-tong-short",
+  "name": "Food Tong – Short",
+  "kind": "item",
+  "categories": [
+   "cat_28"
+  ],
+  "primaryCategory": "cat_28",
+  "sku": null,
+  "highlights": [
+   "Stainless steel short food tongs Case Size: 1"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 195,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-short-food-tongs"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1790",
+  "legacyId": 1790,
+  "legacySlug": "table-number-stand",
+  "slug": "table-number-stand",
+  "name": "Table Number Stand",
+  "kind": "item",
+  "categories": [
+   "cat_49"
+  ],
+  "primaryCategory": "cat_49",
+  "sku": null,
+  "highlights": [
+   "Stainless Steel – Table Number Stands",
+   "Size: Height 8” (Excluding Number)"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 250,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-table-number-stand-1"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1788",
+  "legacyId": 1788,
+  "legacySlug": "chest-deep-freezer",
+  "slug": "chest-deep-freezer",
+  "name": "Chest Deep Freezer – Small",
+  "kind": "item",
+  "categories": [
+   "cat_28"
+  ],
+  "primaryCategory": "cat_28",
+  "sku": null,
+  "highlights": [
+   "Chest Deep Freezer – Small – White",
+   "Size: 46″ Length x 26″ Width x 35″ Height"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 13500,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-chest-freezer"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1786",
+  "legacyId": 1786,
+  "legacySlug": "coat-rail",
+  "slug": "coat-rail",
+  "name": "Coat Rail",
+  "kind": "item",
+  "categories": [
+   "cat_49"
+  ],
+  "primaryCategory": "cat_49",
+  "sku": null,
+  "highlights": [
+   "5ft Sturdy Coat Rail",
+   "Holds up to 50 coats",
+   "Hangers Sold Separately"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 1299,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-coat-rail"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1785",
+  "legacyId": 1785,
+  "legacySlug": "refuse-sack-holder",
+  "slug": "refuse-sack-holder",
+  "name": "Refuse Sack Holder",
+  "kind": "item",
+  "categories": [
+   "cat_47",
+   "cat_28",
+   "cat_49"
+  ],
+  "primaryCategory": "cat_47",
+  "sku": null,
+  "highlights": [
+   "Refuse Sack Holder"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 495,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-refuse-sack-holder"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1784",
+  "legacyId": 1784,
+  "legacySlug": "ice-cream-scoop",
+  "slug": "ice-cream-scoop",
+  "name": "Ice Cream Scoop",
+  "kind": "item",
+  "categories": [
+   "cat_28"
+  ],
+  "primaryCategory": "cat_28",
+  "sku": null,
+  "highlights": [],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 175,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-ice-cream-scoop"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1783",
+  "legacyId": 1783,
+  "legacySlug": "double-sink-unit",
+  "slug": "double-sink-unit",
+  "name": "Double Sink Unit",
+  "kind": "item",
+  "categories": [
+   "cat_28"
+  ],
+  "primaryCategory": "cat_28",
+  "sku": null,
+  "highlights": [
+   "Stainless steel double sink unit",
+   "* Plumbing & fitting not included, water source required"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 15000,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-double-sink-unit"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1782",
+  "legacyId": 1782,
+  "legacySlug": "black-melamine-platters-21-x-13",
+  "slug": "black-melamine-platters-21-x-13",
+  "name": "Black Melamine Slate Platters 21″ x 13″",
+  "kind": "item",
+  "categories": [
+   "cat_28"
+  ],
+  "primaryCategory": "cat_28",
+  "sku": null,
+  "highlights": [
+   "Black Melamine Platters",
+   "Size: 21″ x 13″"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 595,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-blake-melamine-slate-platter"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1779",
+  "legacyId": 1779,
+  "legacySlug": "spandex-pod-cover-red",
+  "slug": "spandex-pod-cover-red",
+  "name": "Spandex Pod Cover – Red",
+  "kind": "item",
+  "categories": [
+   "cat_26"
+  ],
+  "primaryCategory": "cat_26",
+  "sku": null,
+  "highlights": [
+   "Spandex Covers are for use with our High Bar Pod Tables.",
+   "Choice of Colours Available."
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 1500,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-red-spandex-cover"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1777",
+  "legacyId": 1777,
+  "legacySlug": "spandex-pod-cover-purple",
+  "slug": "spandex-pod-cover-purple",
+  "name": "Spandex Pod Cover – Purple",
+  "kind": "item",
+  "categories": [
+   "cat_26"
+  ],
+  "primaryCategory": "cat_26",
+  "sku": null,
+  "highlights": [
+   "Spandex Covers are for use with our High Bar Pod Tables.",
+   "Choice of Colours Available."
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 1500,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-purple-spandex-cover"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1775",
+  "legacyId": 1775,
+  "legacySlug": "spandex-pod-cover-white",
+  "slug": "spandex-pod-cover-white",
+  "name": "Spandex Pod Cover – White",
+  "kind": "item",
+  "categories": [
+   "cat_26"
+  ],
+  "primaryCategory": "cat_26",
+  "sku": null,
+  "highlights": [
+   "Spandex Covers are for use with our High Bar Pod Tables.",
+   "Choice of Colours Available."
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 1800,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-white-spandex-cover"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1773",
+  "legacyId": 1773,
+  "legacySlug": "spandex-cover-black",
+  "slug": "spandex-cover-black",
+  "name": "Spandex Pod Cover – Black",
+  "kind": "item",
+  "categories": [
+   "cat_26"
+  ],
+  "primaryCategory": "cat_26",
+  "sku": null,
+  "highlights": [
+   "Spandex Covers are for use with our High Bar Pod Tables.",
+   "Choice of Colours Available."
+  ],
+  "components": [],
+  "description": "<p>Spandex Covers are for use with our High Bar Pod Tables.</p>\n<p>Choice of Colours Available.</p>\n<p>Case Size: 1</p>",
+  "priceExVatCents": 1500,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-black-spandex-cover",
+   "prd-dublin-port-1",
+   "prd-dublin-port-3"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1771",
+  "legacyId": 1771,
+  "legacySlug": "spandex-pod-cover-orange",
+  "slug": "spandex-pod-cover-orange",
+  "name": "Spandex Pod Cover – Orange",
+  "kind": "item",
+  "categories": [
+   "cat_26"
+  ],
+  "primaryCategory": "cat_26",
+  "sku": null,
+  "highlights": [],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 1500,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-orange-spandex-cover"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1769",
+  "legacyId": 1769,
+  "legacySlug": "spandex-pod-cover-pink",
+  "slug": "spandex-pod-cover-pink",
+  "name": "Spandex Pod Cover – Pink",
+  "kind": "item",
+  "categories": [
+   "cat_26"
+  ],
+  "primaryCategory": "cat_26",
+  "sku": null,
+  "highlights": [
+   "Spandex Covers are for use with our High Bar Pod Tables.",
+   "Choice of Colours Available."
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 1500,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-pink-spandex-cover"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1767",
+  "legacyId": 1767,
+  "legacySlug": "spandex-pod-cover-blue",
+  "slug": "spandex-pod-cover-blue",
+  "name": "Spandex Pod Cover – Blue",
+  "kind": "item",
+  "categories": [
+   "cat_26"
+  ],
+  "primaryCategory": "cat_26",
+  "sku": null,
+  "highlights": [
+   "Spandex Covers are for use with our High Bar Pod Tables.",
+   "Choice of Colours Available."
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 1500,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-blue-spandex-cover"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1765",
+  "legacyId": 1765,
+  "legacySlug": "spandex-pod-cover-green",
+  "slug": "spandex-pod-cover-green",
+  "name": "Spandex Pod Cover – Green",
+  "kind": "item",
+  "categories": [
+   "cat_26"
+  ],
+  "primaryCategory": "cat_26",
+  "sku": null,
+  "highlights": [
+   "Spandex Covers are for use with our High Bar Pod Tables.",
+   "Choice of Colours Available."
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 1500,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-green-spandex-cover"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1717",
+  "legacyId": 1717,
+  "legacySlug": "black-linen-table-cloth",
+  "slug": "black-linen-table-cloth",
+  "name": "Black Linen Table Cloth",
+  "kind": "item",
+  "categories": [
+   "cat_26"
+  ],
+  "primaryCategory": "cat_26",
+  "sku": null,
+  "highlights": [
+   "70 x 144 (8ft Rectangular Table) – €14.99",
+   "70 x 108 (6ft Rectangular Table) – €13.99"
+  ],
+  "components": [],
+  "description": "<ul>\n<li>70 x 144 (8ft Rectangular Table) &#8211; €14.99</li>\n<li>70 x 108 (6ft Rectangular Table) &#8211; €13.99</li>\n</ul>",
+  "priceExVatCents": 1499,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-black-linen-table-cloth-copy-1"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1708",
+  "legacyId": 1708,
+  "legacySlug": "serving-tray",
+  "slug": "serving-tray",
+  "name": "Serving Tray – Large",
+  "kind": "item",
+  "categories": [
+   "cat_28"
+  ],
+  "primaryCategory": "cat_28",
+  "sku": null,
+  "highlights": [
+   "Large Brown Serving Tray",
+   "Size: 24″ x 18″"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 495,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-brown-serving-trayss"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1702",
+  "legacyId": 1702,
+  "legacySlug": "5ft-half-round-table",
+  "slug": "5ft-half-round-table",
+  "name": "5ft Half Round Table",
+  "kind": "item",
+  "categories": [
+   "cat_21"
+  ],
+  "primaryCategory": "cat_21",
+  "sku": null,
+  "highlights": [
+   "5ft Half Round Table",
+   "This table can be put at the end of rectangular tables to make an oval shaped table.",
+   "This is a great option for a wedding top table"
+  ],
+  "components": [],
+  "description": "<p>5ft Half Round Table</p>",
+  "priceExVatCents": 1450,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-5ft-half-round-table"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1657",
+  "legacyId": 1657,
+  "legacySlug": "home-party-packages-20-people",
+  "slug": "home-party-packages-20-people",
+  "name": "Home Party Packages-20 people",
+  "kind": "package",
+  "categories": [
+   "cat_48"
+  ],
+  "primaryCategory": "cat_48",
+  "sku": null,
+  "highlights": [],
+  "components": [
+   "20 x Starter Plate White",
+   "20 x Starter Knife Kings Pattern",
+   "20 x Starter Fork Kings Pattern",
+   "20 x 11″ Dinner Plate White",
+   "20 x Dinner Knife Kings Pattern",
+   "20 x Dinner Fork Kings Pattern",
+   "20 x Dessert Plate White",
+   "20 x Dessert Spoon Kings Pattern",
+   "1 x Rack of 11OZ Wine Glass Elegance Range (Rack of 25)",
+   "1 x rack of Slim Jims 12oz. (rack of 36)",
+   "White Linen Table Cloth 70 x 144"
+  ],
+  "description": "<p><strong>PLEASE NOTE:</strong></p>\n<ul>\n<li>THESE PRICES ARE BASED ON COLLECTION &amp; RETURN FROM OUR OFFICES IN CLONARD, WEXFORD</li>\n<li>FOR DELIVERY &amp; COLLECTION, PLEASE CONTACT THE OFFICE ON 053-9184535 TO MAKE YOUR BOOKING</li>\n<li>PACKAGE PRICES ARE BASED ON 72 HOUR RENTAL PERIOD</li>\n<li>PACKAGES ARE SUBJECT TO AVAILABILITY ON YOUR CHOSEN DATE – THE OFFICE WILL NOTIFY YOU TO CONFIRM YOUR ORDER IS IN STOCK ON THE DATE REQUESTED.</li>\n<li>48 HOUR NOTICE PERIOD REQUIRED FOR ALL ORDERS</li>\n<li>ANY LOSSES/BREAKAGES INCUR ADDITIONAL FEE ON RETURN OF GOODS</li>\n</ul>",
+  "priceExVatCents": 10999,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-waterford-wedding-15-9"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1656",
+  "legacyId": 1656,
+  "legacySlug": "home-tableware-party-packages-10-people-extended",
+  "slug": "home-tableware-party-packages-10-people-extended",
+  "name": "Home Tableware Party Packages-10 People Extended",
+  "kind": "package",
+  "categories": [
+   "cat_48"
+  ],
+  "primaryCategory": "cat_48",
+  "sku": null,
+  "highlights": [],
+  "components": [
+   "10 x Starter Plate White",
+   "10 x Starter Knife Kings Pattern",
+   "10 x Starter Fork Kings Pattern",
+   "10 x 11″ Dinner Plate White",
+   "10 x Dinner Knife Kings Pattern",
+   "10 x Dinner Fork Kings Pattern",
+   "10 x Dessert Plate White",
+   "10 x Dessert Spoon Kings Pattern",
+   "1 x Rack of 11OZ Wine Glass Elegance Range (Rack of 25)"
+  ],
+  "description": "<p><strong>PLEASE NOTE:</strong></p>\n<p>THESE PRICES ARE BASED ON COLLECTION &amp; RETURN FROM OUR OFFICES IN CLONARD, WEXFORD</p>\n<p>FOR DELIVERY &amp; COLLECTION, PLEASE CONTACT THE OFFICE ON 053-9184535 TO MAKE YOUR BOOKING</p>\n<p>PACKAGE PRICES ARE BASED ON 72 HOUR RENTAL PERIOD</p>\n<p>PACKAGES ARE SUBJECT TO AVAILABILITY ON YOUR CHOSEN DATE – THE OFFICE WILL NOTIFY YOU TO CONFIRM YOUR ORDER IS IN STOCK ON THE DATE REQUESTED.</p>\n<p>48 HOUR NOTICE PERIOD REQUIRED FOR ALL ORDERS</p>\n<p>ANY LOSSES/BREAKAGES INCUR ADDITIONAL FEE ON RETURN OF GOODS</p>",
+  "priceExVatCents": 4999,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-waterford-wedding-15-9"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1655",
+  "legacyId": 1655,
+  "legacySlug": "home-tableware-party-packages-10-people",
+  "slug": "home-tableware-party-packages-10-people",
+  "name": "Home Tableware Party Packages-10 people",
+  "kind": "package",
+  "categories": [
+   "cat_48"
+  ],
+  "primaryCategory": "cat_48",
+  "sku": null,
+  "highlights": [],
+  "components": [
+   "10 x 11″ Dinner Plate White",
+   "10 x Dinner Knife Kings Pattern",
+   "10 x Dinner Fork Kings Pattern",
+   "10 x Dessert Plate White",
+   "10 x Dessert Spoon Kings Pattern",
+   "1 x Rack of 11OZ Wine Glass Elegance Range (Rack of 25)"
+  ],
+  "description": "<p><strong>PLEASE NOTE:</strong></p>\n<p>THESE PRICES ARE BASED ON COLLECTION &amp; RETURN FROM OUR OFFICES IN CLONARD, WEXFORD</p>\n<p>FOR DELIVERY &amp; COLLECTION, PLEASE CONTACT THE OFFICE ON 053-9184535 TO MAKE YOUR BOOKING</p>\n<p>PACKAGE PRICES ARE BASED ON 72 HOUR RENTAL PERIOD</p>\n<p>PACKAGES ARE SUBJECT TO AVAILABILITY ON YOUR CHOSEN DATE – THE OFFICE WILL NOTIFY YOU TO CONFIRM YOUR ORDER IS IN STOCK ON THE DATE REQUESTED.</p>\n<p>48 HOUR NOTICE PERIOD REQUIRED FOR ALL ORDERS</p>\n<p>ANY LOSSES/BREAKAGES INCUR ADDITIONAL FEE ON RETURN OF GOODS</p>",
+  "priceExVatCents": 3999,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-waterford-wedding-15-9"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1585",
+  "legacyId": 1585,
+  "legacySlug": "white-resin-chair",
+  "slug": "white-resin-chair",
+  "name": "White Resin Chair",
+  "kind": "item",
+  "categories": [
+   "cat_22"
+  ],
+  "primaryCategory": "cat_22",
+  "sku": null,
+  "highlights": [
+   "White Resin Chair",
+   "Foldable",
+   "Suitable for Indoor & Outdoor Use"
+  ],
+  "components": [],
+  "description": "<p>White Resin Chair</p>",
+  "priceExVatCents": 550,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-white-resin-wooden-folding-wedding-chair-3"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1583",
+  "legacyId": 1583,
+  "legacySlug": "6ft-round-table",
+  "slug": "6ft-round-table",
+  "name": "6ft Round Table",
+  "kind": "item",
+  "categories": [
+   "cat_21"
+  ],
+  "primaryCategory": "cat_21",
+  "sku": null,
+  "highlights": [
+   "6ft Round Wooden Table",
+   "Seats 10-12 with full place setting",
+   "Requires 90in x 90in cloth or 132in circular cloth"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 1195,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-6ft-round-wooden-table"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1580",
+  "legacyId": 1580,
+  "legacySlug": "5ft-6-round-table",
+  "slug": "5ft-6-round-table",
+  "name": "5ft 6″ Round Table",
+  "kind": "item",
+  "categories": [
+   "cat_21"
+  ],
+  "primaryCategory": "cat_21",
+  "sku": null,
+  "highlights": [
+   "5ft 6″ Round Wooden Table",
+   "Seats 8-10 with full place setting",
+   "Requires 90in x 90in cloth or 120in circular cloth"
+  ],
+  "components": [],
+  "description": "<p>5ft 6&#8243; Round Wooden Table</p>",
+  "priceExVatCents": 1095,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-5ft-6in-wooden-round-table"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1578",
+  "legacyId": 1578,
+  "legacySlug": "5ft-round-table",
+  "slug": "5ft-round-table",
+  "name": "5ft Round Table",
+  "kind": "item",
+  "categories": [
+   "cat_21"
+  ],
+  "primaryCategory": "cat_21",
+  "sku": null,
+  "highlights": [
+   "5ft Round Wooden Table",
+   "Seats 8 with full place setting",
+   "Requires 90in x 90in cloth or 120in circular cloth"
+  ],
+  "components": [],
+  "description": "<p>5ft Round Wooden Table</p>",
+  "priceExVatCents": 1000,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-5ft-round-wooden-table"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1575",
+  "legacyId": 1575,
+  "legacySlug": "4ft-trestle-table",
+  "slug": "4ft-trestle-table",
+  "name": "4ft Trestle Table",
+  "kind": "item",
+  "categories": [
+   "cat_21"
+  ],
+  "primaryCategory": "cat_21",
+  "sku": null,
+  "highlights": [
+   "Wooden Rectangle Trestle Table",
+   "Seats 4 – 6 people",
+   "Size: 4ft x 2.6ft",
+   "Requires 70in x 70in Cloth"
+  ],
+  "components": [],
+  "description": "<p>4ft x 2.6ft Wooden Rectangle Trestle Table</p>",
+  "priceExVatCents": 795,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-4ft-trestle-tables"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1573",
+  "legacyId": 1573,
+  "legacySlug": "6ft-trestle-table",
+  "slug": "6ft-trestle-table",
+  "name": "6ft Trestle Table",
+  "kind": "item",
+  "categories": [
+   "cat_21"
+  ],
+  "primaryCategory": "cat_21",
+  "sku": null,
+  "highlights": [
+   "6ft x 2.6ft Wooden Rectangle Trestle Table"
+  ],
+  "components": [],
+  "description": "<p>Wooden Rectangle Trestle Table</p>\n<p>Seats 6 &#8211; 8 people</p>\n<p>Size: 6ft x 2.6ft</p>\n<p>Requires 70in x 108in Cloth</p>",
+  "priceExVatCents": 850,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-6ft-trestle-table"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1572",
+  "legacyId": 1572,
+  "legacySlug": "8ft-trestle-table",
+  "slug": "8ft-trestle-table",
+  "name": "8ft Trestle Table",
+  "kind": "item",
+  "categories": [
+   "cat_21"
+  ],
+  "primaryCategory": "cat_21",
+  "sku": null,
+  "highlights": [
+   "Wooden Rectangle Trestle Table",
+   "Seats 8 – 10 people",
+   "Size: 8ft x 2.6ft",
+   "Requires 70in x 144in Cloth"
+  ],
+  "components": [],
+  "description": "<p>8ft x 2.6ft Wooden Rectangle Trestle Table</p>",
+  "priceExVatCents": 1095,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-8ft-x-2-6ft-wooden-rectangle-trestle-table-e1588200146438"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1468",
+  "legacyId": 1468,
+  "legacySlug": "linen",
+  "slug": "linen",
+  "name": "Linen",
+  "kind": "item",
+  "categories": [
+   "cat_26"
+  ],
+  "primaryCategory": "cat_26",
+  "sku": null,
+  "highlights": [
+   "70 x 70 (4ft Rectangular Table)",
+   "70 x 108 (6ft Rectangular Table)",
+   "90 x 90 (5ft & 6ft Rounds)",
+   "70 x 144 (8ft Rectangular Table)",
+   "120″ Circular Round (5ft Round Table)",
+   "132″ Circular Round (6ft Round Table)"
+  ],
+  "components": [],
+  "description": "<p>Selection of White Linen Table Cloths available</p>\n<ul>\n<li>70 x 70 (4ft Rectangular Table)</li>\n<li>70 x 108 (6ft Rectangular Table)</li>\n<li>90 x 90 (5ft &amp; 6ft Rounds)</li>\n<li>70 x 144 (8ft Rectangular Table)</li>\n<li>120&#8243; Circular Round (5ft Round Table)</li>\n<li>132&#8243; Circular Round (6ft Round Table)</li>\n</ul>",
+  "priceExVatCents": 995,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [
+   {
+    "name": "120\" Circular Cloth",
+    "attribute": "Setting Type"
+   },
+   {
+    "name": "132\" Circular Round",
+    "attribute": "Setting Type"
+   },
+   {
+    "name": "70 x 70",
+    "attribute": "Setting Type"
+   },
+   {
+    "name": "70 x 108",
+    "attribute": "Setting Type"
+   },
+   {
+    "name": "70 x 144",
+    "attribute": "Setting Type"
+   },
+   {
+    "name": "90 x 90",
+    "attribute": "Setting Type"
+   }
+  ],
+  "images": [
+   "prd-0705-370-370"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1452",
+  "legacyId": 1452,
+  "legacySlug": "pod-tables",
+  "slug": "pod-tables",
+  "name": "Pod Tables",
+  "kind": "item",
+  "categories": [
+   "cat_21"
+  ],
+  "primaryCategory": "cat_21",
+  "sku": null,
+  "highlights": [
+   "High Bar Pod Table",
+   "Stands 4 – 6 people",
+   "Seats 4 Chrome stools",
+   "Spandex covers available in a range of colours"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 1250,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-pod-table-high-web-2"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1477",
+  "legacyId": 1477,
+  "legacySlug": "linen-servietttes",
+  "slug": "linen-servietttes",
+  "name": "Linen Serviettes",
+  "kind": "item",
+  "categories": [
+   "cat_26"
+  ],
+  "primaryCategory": "cat_26",
+  "sku": null,
+  "highlights": [
+   "White Linen Napkins"
+  ],
+  "components": [],
+  "description": "<p>White Linen Napkins</p>",
+  "priceExVatCents": 115,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-ce450-napkin-ivyleaf"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1476",
+  "legacyId": 1476,
+  "legacySlug": "spandex-ivory-chair-covers",
+  "slug": "spandex-ivory-chair-covers",
+  "name": "Spandex Ivory Chair Covers",
+  "kind": "item",
+  "categories": [
+   "cat_26"
+  ],
+  "primaryCategory": "cat_26",
+  "sku": null,
+  "highlights": [],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 375,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-white-spandex-chair-cover-e1544523750422"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1467",
+  "legacyId": 1467,
+  "legacySlug": "gas-for-bbq-propane",
+  "slug": "gas-for-bbq-propane",
+  "name": "Gas for BBQ (Propane)",
+  "kind": "item",
+  "categories": [
+   "cat_28"
+  ],
+  "primaryCategory": "cat_28",
+  "sku": null,
+  "highlights": [
+   "For Use with BBQ"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 3999,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-propane-gas"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1466",
+  "legacyId": 1466,
+  "legacySlug": "cinders-bbq-2-5ft-x-1-5ft",
+  "slug": "cinders-bbq-2-5ft-x-1-5ft",
+  "name": "Cinders BBQ 2.5ft x 1.5ft",
+  "kind": "item",
+  "categories": [
+   "cat_28"
+  ],
+  "primaryCategory": "cat_28",
+  "sku": null,
+  "highlights": [
+   "Cook up to 30 burgers at any one time",
+   "Foldable to 190mm for transport and storage.",
+   "25lb propane gas bottle required – not included in cost",
+   "Case Rack Size: 1"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 8200,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-cinders-bbq"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1465",
+  "legacyId": 1465,
+  "legacySlug": "sternofuel",
+  "slug": "sternofuel",
+  "name": "SternoFuel",
+  "kind": "item",
+  "categories": [
+   "cat_28"
+  ],
+  "primaryCategory": "cat_28",
+  "sku": null,
+  "highlights": [
+   "Required for used with Chafer Set",
+   "2x Steno Fuel Per Chafer",
+   "4 Hours Burn Time"
+  ],
+  "components": [],
+  "description": "<p>2 per Chaffer 4 hours</p>",
+  "priceExVatCents": 395,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-sterno-fuel-2-hour"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1464",
+  "legacyId": 1464,
+  "legacySlug": "chaffer",
+  "slug": "chaffer",
+  "name": "Chafing Set",
+  "kind": "item",
+  "categories": [
+   "cat_28"
+  ],
+  "primaryCategory": "cat_28",
+  "sku": null,
+  "highlights": [
+   "Includes Well & Inserts",
+   "Choice of two half size inserts or one full size insert with each chafer",
+   "Chafer require 2x sterno fuels, sold seperately."
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 3500,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-chafing-set"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1462",
+  "legacyId": 1462,
+  "legacySlug": "soup-kettle",
+  "slug": "soup-kettle",
+  "name": "Soup Kettle",
+  "kind": "item",
+  "categories": [
+   "cat_28"
+  ],
+  "primaryCategory": "cat_28",
+  "sku": null,
+  "highlights": [
+   "10L Soup Kettle"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 3000,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-soup-kettle"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1461",
+  "legacyId": 1461,
+  "legacySlug": "pump-action-flask",
+  "slug": "pump-action-flask",
+  "name": "Pump Action Flask",
+  "kind": "item",
+  "categories": [
+   "cat_28"
+  ],
+  "primaryCategory": "cat_28",
+  "sku": null,
+  "highlights": [
+   "Pump action – 3 Litres (15 -18 cups)"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 1000,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-pump-action-flask"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1460",
+  "legacyId": 1460,
+  "legacySlug": "10l-burco-boiler",
+  "slug": "10l-burco-boiler",
+  "name": "10L Burco Boiler",
+  "kind": "item",
+  "categories": [
+   "cat_28"
+  ],
+  "primaryCategory": "cat_28",
+  "sku": null,
+  "highlights": [],
+  "components": [],
+  "description": "<p>Burco Boiler</p>\n<p>10L</p>\n<p>Case Size: 1</p>",
+  "priceExVatCents": 1950,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-burco-boiler-10l"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1459",
+  "legacyId": 1459,
+  "legacySlug": "20l-burco-boiler",
+  "slug": "20l-burco-boiler",
+  "name": "20L Burco Boiler",
+  "kind": "item",
+  "categories": [
+   "cat_28"
+  ],
+  "primaryCategory": "cat_28",
+  "sku": null,
+  "highlights": [],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 2495,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-20l-burco-boiler"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1457",
+  "legacyId": 1457,
+  "legacySlug": "2-jug-coffee-machine",
+  "slug": "2-jug-coffee-machine",
+  "name": "2 Jug Coffee Machine",
+  "kind": "item",
+  "categories": [
+   "cat_28"
+  ],
+  "primaryCategory": "cat_28",
+  "sku": null,
+  "highlights": [
+   "Coffee Machine comes with 2x Glass Jugs"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 2995,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-pour-over-coffee-machine-1-8l"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1456",
+  "legacyId": 1456,
+  "legacySlug": "90-cup-coffee-percolator",
+  "slug": "90-cup-coffee-percolator",
+  "name": "90 Cup Coffee Percolator",
+  "kind": "item",
+  "categories": [
+   "cat_28"
+  ],
+  "primaryCategory": "cat_28",
+  "sku": null,
+  "highlights": [
+   "Coffee Percolator",
+   "Requires Ground Coffee",
+   "Requires 1640 watts of power"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 3975,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-90-cup-coffee-perculator"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1437",
+  "legacyId": 1437,
+  "legacySlug": "white-garden-table",
+  "slug": "white-garden-table",
+  "name": "White Garden Table",
+  "kind": "item",
+  "categories": [
+   "cat_21"
+  ],
+  "primaryCategory": "cat_21",
+  "sku": null,
+  "highlights": [
+   "White Garden Table – 3ft"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 550,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-plastic-table"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1435",
+  "legacyId": 1435,
+  "legacySlug": "3-seater-cream-sofa",
+  "slug": "3-seater-cream-sofa",
+  "name": "3 Seater Cream Sofa",
+  "kind": "item",
+  "categories": [
+   "cat_22"
+  ],
+  "primaryCategory": "cat_22",
+  "sku": null,
+  "highlights": [],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 16500,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-3-seater-cream-leather-couch"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1432",
+  "legacyId": 1432,
+  "legacySlug": "oviedo-chrome-bar-stools",
+  "slug": "oviedo-chrome-bar-stools",
+  "name": "Oviedo Chrome Bar Stools",
+  "kind": "item",
+  "categories": [
+   "cat_22"
+  ],
+  "primaryCategory": "cat_22",
+  "sku": null,
+  "highlights": [],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 995,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-oviedo-bar-stool-003"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1431",
+  "legacyId": 1431,
+  "legacySlug": "garden-white-chairs",
+  "slug": "garden-white-chairs",
+  "name": "Garden White Chairs",
+  "kind": "item",
+  "categories": [
+   "cat_22"
+  ],
+  "primaryCategory": "cat_22",
+  "sku": null,
+  "highlights": [
+   "Plastic White Garden Chair Stackable Case Size: 1"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 250,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-patio-chair-plastic"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1430",
+  "legacyId": 1430,
+  "legacySlug": "baby-high-chair",
+  "slug": "baby-high-chair",
+  "name": "Baby High Chair",
+  "kind": "item",
+  "categories": [
+   "cat_22"
+  ],
+  "primaryCategory": "cat_22",
+  "sku": null,
+  "highlights": [],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 550,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-baby-chair-1-e1540378667425"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1429",
+  "legacyId": 1429,
+  "legacySlug": "folding-samsonite-clue-chair",
+  "slug": "folding-samsonite-clue-chair",
+  "name": "Folding Samsonite Blue Chair",
+  "kind": "item",
+  "categories": [
+   "cat_22"
+  ],
+  "primaryCategory": "cat_22",
+  "sku": null,
+  "highlights": [
+   "Chairs have rubber bungs on each foot so safe for use on wooden floors",
+   "Perfect for indoor & outdoor use"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 170,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-blue-folding-samsonite-chairs-1"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1428",
+  "legacyId": 1428,
+  "legacySlug": "banqueting-chair-blue-diamond-back",
+  "slug": "banqueting-chair-blue-diamond-back",
+  "name": "Banqueting Chair – Blue Diamond Back",
+  "kind": "item",
+  "categories": [
+   "cat_22"
+  ],
+  "primaryCategory": "cat_22",
+  "sku": null,
+  "highlights": [
+   "Banqueting Chair – Blue Diamond Back",
+   "Stackable"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 395,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-blue-banqueting-chair-1-e1539790696447"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1427",
+  "legacyId": 1427,
+  "legacySlug": "chivari-limewash-with-ivory-pad",
+  "slug": "chivari-limewash-with-ivory-pad",
+  "name": "Chivari Limewash Chair with Ivory Pad",
+  "kind": "item",
+  "categories": [
+   "cat_22"
+  ],
+  "primaryCategory": "cat_22",
+  "sku": null,
+  "highlights": [
+   "Chivari Limewash Chair",
+   "Ivory Pad",
+   "Stackable",
+   "Perfect for Weddings"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 550,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-limewash-chivari-ivory-pad-1-e1539790946940"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1426",
+  "legacyId": 1426,
+  "legacySlug": "bread-basket-s-s",
+  "slug": "bread-basket-s-s",
+  "name": "Bread/Fruit Basket",
+  "kind": "item",
+  "categories": [
+   "cat_28"
+  ],
+  "primaryCategory": "cat_28",
+  "sku": null,
+  "highlights": [
+   "Stainless Steel",
+   "Bread/Fruit Basket"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 195,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-bread-fruit-basket-1"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1425",
+  "legacyId": 1425,
+  "legacySlug": "glass-salt-pepper-mills",
+  "slug": "glass-salt-pepper-mills",
+  "name": "Glass Salt & Pepper Mills",
+  "kind": "item",
+  "categories": [
+   "cat_28"
+  ],
+  "primaryCategory": "cat_28",
+  "sku": null,
+  "highlights": [
+   "Glass Salt & Pepper Mill Set",
+   "Filled"
+  ],
+  "components": [],
+  "description": "<p>Priced per set</p>",
+  "priceExVatCents": 350,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-glass-filled-salt-and-pepper-mills1"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1424",
+  "legacyId": 1424,
+  "legacySlug": "vegetable-serving-dish",
+  "slug": "vegetable-serving-dish",
+  "name": "Vegetable Serving Dish",
+  "kind": "item",
+  "categories": [
+   "cat_28"
+  ],
+  "primaryCategory": "cat_28",
+  "sku": null,
+  "highlights": [
+   "Oval White Serving Dish",
+   "Size: 12″"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 495,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-vegetable-serving-dish"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1423",
+  "legacyId": 1423,
+  "legacySlug": "glass-salad-bowl",
+  "slug": "glass-salad-bowl",
+  "name": "Glass Salad Bowl",
+  "kind": "item",
+  "categories": [
+   "cat_28"
+  ],
+  "primaryCategory": "cat_28",
+  "sku": null,
+  "highlights": [
+   "1 Litre Glass Salad"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 310,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-glass-salad-bowl"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1422",
+  "legacyId": 1422,
+  "legacySlug": "white-ceramic-salad-bowl",
+  "slug": "white-ceramic-salad-bowl",
+  "name": "White Ceramic Salad Bowl",
+  "kind": "item",
+  "categories": [
+   "cat_28"
+  ],
+  "primaryCategory": "cat_28",
+  "sku": null,
+  "highlights": [
+   "Medium White Salad Bowl",
+   "Size: 9″"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 610,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-white-ceramic-salad-bowl2"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1421",
+  "legacyId": 1421,
+  "legacySlug": "gravy-boat",
+  "slug": "gravy-boat",
+  "name": "Gravy Boat",
+  "kind": "item",
+  "categories": [
+   "cat_23"
+  ],
+  "primaryCategory": "cat_23",
+  "sku": null,
+  "highlights": [
+   "White Gravy Boat",
+   "Perfect for serving Gravy or sauces"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 320,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-gravy-boat-black-background"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1420",
+  "legacyId": 1420,
+  "legacySlug": "sugar-bowl",
+  "slug": "sugar-bowl",
+  "name": "White Ceramic Sugar Bowl",
+  "kind": "item",
+  "categories": [
+   "cat_23"
+  ],
+  "primaryCategory": "cat_23",
+  "sku": null,
+  "highlights": [
+   "White Sugar Bowl",
+   "Unit Price: €0.75"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 125,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-sugar-bowl-black-background"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1419",
+  "legacyId": 1419,
+  "legacySlug": "milk-jug",
+  "slug": "milk-jug",
+  "name": "Milk Jug",
+  "kind": "item",
+  "categories": [
+   "cat_23"
+  ],
+  "primaryCategory": "cat_23",
+  "sku": null,
+  "highlights": [
+   "White Milk Jug",
+   "Unit Price: €0.35"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 150,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-milk-jug"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1418",
+  "legacyId": 1418,
+  "legacySlug": "butter-dish",
+  "slug": "butter-dish",
+  "name": "Butter Dish",
+  "kind": "item",
+  "categories": [
+   "cat_23"
+  ],
+  "primaryCategory": "cat_23",
+  "sku": null,
+  "highlights": [
+   "Classic White Butter Dish"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 135,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-butter-dish"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1417",
+  "legacyId": 1417,
+  "legacySlug": "espresso-saucer",
+  "slug": "espresso-saucer",
+  "name": "Espresso Saucer",
+  "kind": "item",
+  "categories": [
+   "cat_23"
+  ],
+  "primaryCategory": "cat_23",
+  "sku": null,
+  "highlights": [
+   "White Espresso Saucer",
+   "Unit Price: €0.35"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 70,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-saucer-1"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1416",
+  "legacyId": 1416,
+  "legacySlug": "espresso-cup",
+  "slug": "espresso-cup",
+  "name": "Espresso Cup",
+  "kind": "item",
+  "categories": [
+   "cat_23"
+  ],
+  "primaryCategory": "cat_23",
+  "sku": null,
+  "highlights": [
+   "White Espresso Cup",
+   "3.5 Oz",
+   "Unit Price: €0.35"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 70,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-espresso-cup-1"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1415",
+  "legacyId": 1415,
+  "legacySlug": "saucer",
+  "slug": "saucer",
+  "name": "Saucer",
+  "kind": "item",
+  "categories": [
+   "cat_23"
+  ],
+  "primaryCategory": "cat_23",
+  "sku": null,
+  "highlights": [
+   "White Saucer – for use with white stackable cups",
+   "Unit Price: €0.35"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 45,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-saucer"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1413",
+  "legacyId": 1413,
+  "legacySlug": "tea-coffee-cup",
+  "slug": "tea-coffee-cup",
+  "name": "Tea/Coffee Cup",
+  "kind": "item",
+  "categories": [
+   "cat_23"
+  ],
+  "primaryCategory": "cat_23",
+  "sku": null,
+  "highlights": [
+   "7oz White Tea/Coffee Cup",
+   "Stackable",
+   "Unit Price: €0.35"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 45,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-tea-coffee-cup-7oz-tbc"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1397",
+  "legacyId": 1397,
+  "legacySlug": "6-2-side-plate",
+  "slug": "6-2-side-plate",
+  "name": "6.2″ Side Plate",
+  "kind": "item",
+  "categories": [
+   "cat_23"
+  ],
+  "primaryCategory": "cat_23",
+  "sku": null,
+  "highlights": [
+   "6.2″ White Plate",
+   "Unit Price: €0.35"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 45,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-side-plate-6-2-inch"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1409",
+  "legacyId": 1409,
+  "legacySlug": "soup-pasta-plate-9",
+  "slug": "soup-pasta-plate-9",
+  "name": "Soup/Pasta Plate 9″",
+  "kind": "item",
+  "categories": [
+   "cat_23"
+  ],
+  "primaryCategory": "cat_23",
+  "sku": null,
+  "highlights": [
+   "9″ White Pasta/Soup Plate",
+   "Unit Price: €0.35"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 45,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-soup-pasta-bowl"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1403",
+  "legacyId": 1403,
+  "legacySlug": "starter-dessert-plate",
+  "slug": "starter-dessert-plate",
+  "name": "Dinner Plate 11″",
+  "kind": "item",
+  "categories": [
+   "cat_23"
+  ],
+  "primaryCategory": "cat_23",
+  "sku": null,
+  "highlights": [
+   "11″ White Plate",
+   "Unit Price: €0.50"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 50,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-side-plate-6-2-inch"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1400",
+  "legacyId": 1400,
+  "legacySlug": "dinner-plate-11",
+  "slug": "dinner-plate-11",
+  "name": "Dinner Plate 12″",
+  "kind": "item",
+  "categories": [
+   "cat_23"
+  ],
+  "primaryCategory": "cat_23",
+  "sku": null,
+  "highlights": [
+   "12″ White Plate",
+   "Unit Price: €0.35"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 55,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-white-ceramic-dinner-plate-11inch"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1393",
+  "legacyId": 1393,
+  "legacySlug": "%c2%bd-pint-glasses",
+  "slug": "half-pint-glasses",
+  "name": "½ Pint Glasses",
+  "kind": "item",
+  "categories": [
+   "cat_25"
+  ],
+  "primaryCategory": "cat_25",
+  "sku": null,
+  "highlights": [
+   "Traditional 1/2 Pint Glass",
+   "Size: 10oz / 28.4cl"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 40,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-half-pint-glass-1"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1390",
+  "legacyId": 1390,
+  "legacySlug": "shot-glasses",
+  "slug": "shot-glasses",
+  "name": "Shot Glasses",
+  "kind": "item",
+  "categories": [
+   "cat_25"
+  ],
+  "primaryCategory": "cat_25",
+  "sku": null,
+  "highlights": [
+   "Size: 2oz"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 55,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-shot-glass"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1387",
+  "legacyId": 1387,
+  "legacySlug": "pint-glasses",
+  "slug": "pint-glasses",
+  "name": "Pint Glasses",
+  "kind": "item",
+  "categories": [
+   "cat_25"
+  ],
+  "primaryCategory": "cat_25",
+  "sku": null,
+  "highlights": [
+   "Unbranded Pint Glass",
+   "Size: 20oz / 53.8cl"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 45,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-pint-glass1-20oz"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1384",
+  "legacyId": 1384,
+  "legacySlug": "whiskey-tumblers",
+  "slug": "whiskey-tumblers",
+  "name": "Whiskey Tumblers",
+  "kind": "item",
+  "categories": [
+   "cat_25"
+  ],
+  "primaryCategory": "cat_25",
+  "sku": null,
+  "highlights": [
+   "Size: 10 3/4 Oz / 32Cl"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 70,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 1,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-whiskey-tumbler"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1381",
+  "legacyId": 1381,
+  "legacySlug": "senastion-champagne-glass",
+  "slug": "senastion-champagne-glass",
+  "name": "Sensation Champagne Glass",
+  "kind": "item",
+  "categories": [
+   "cat_25"
+  ],
+  "primaryCategory": "cat_25",
+  "sku": null,
+  "highlights": [
+   "Long Stemmed Champagne Glass",
+   "Size: 6oz / 18cl"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 95,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-sensation-champagne-flute"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1378",
+  "legacyId": 1378,
+  "legacySlug": "slimjims-12oz",
+  "slug": "slimjims-12oz",
+  "name": "Slim Jims Glass 12oz",
+  "kind": "item",
+  "categories": [
+   "cat_25"
+  ],
+  "primaryCategory": "cat_25",
+  "sku": null,
+  "highlights": [
+   "12oz Slim Jim Glass",
+   "Perfect for Water or mixed drinks",
+   "Size: 12oz / 35cl"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 40,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-107-10oz-slim-jim"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1372",
+  "legacyId": 1372,
+  "legacySlug": "elegance-11oz",
+  "slug": "elegance-11oz",
+  "name": "Elegance 11oz Wine Glass",
+  "kind": "item",
+  "categories": [
+   "cat_25"
+  ],
+  "primaryCategory": "cat_25",
+  "sku": null,
+  "highlights": [
+   "Stylish Red Wine Glass",
+   "Rack of 25",
+   "Size: 11oz / 33cl"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 75,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 25,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-elegance-11oz-wine-glass1"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1369",
+  "legacyId": 1369,
+  "legacySlug": "alora-11oz",
+  "slug": "alora-11oz",
+  "name": "Alora 11oz Wine Glass",
+  "kind": "item",
+  "categories": [
+   "cat_25"
+  ],
+  "primaryCategory": "cat_25",
+  "sku": null,
+  "highlights": [
+   "Stylish Tulip Shaped White Wine Glass",
+   "Rack of 25",
+   "Size: 8oz / 32.5cl"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 85,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 25,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-alora-11oz-wine-glass"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1366",
+  "legacyId": 1366,
+  "legacySlug": "alora-16oz",
+  "slug": "alora-16oz",
+  "name": "Alora 16oz Wine Glass",
+  "kind": "item",
+  "categories": [
+   "cat_25"
+  ],
+  "primaryCategory": "cat_25",
+  "sku": null,
+  "highlights": [
+   "Stylish Red Wine Glass",
+   "Rack of 25",
+   "Size: 16oz / 45.5cl"
+  ],
+  "components": [],
+  "description": "",
+  "priceExVatCents": 95,
+  "priceOnRequest": false,
+  "purchasable": true,
+  "caseSize": 25,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-alora-16oz-wine-glass"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ },
+ {
+  "id": "prd_1358",
+  "legacyId": 1358,
+  "legacySlug": "lismore-pattern-cutlery",
+  "slug": "lismore-pattern-cutlery",
+  "name": "Lismore Pattern Cutlery",
+  "kind": "item",
+  "categories": [
+   "cat_24"
+  ],
+  "primaryCategory": "cat_24",
+  "sku": null,
+  "highlights": [
+   "Pack of 10"
+  ],
+  "components": [],
+  "description": "<p>All Items come in a Pack of 10.</p>\n<p>Items available:</p>\n<p>Lismore Starter Knife<br>\nLismore Starter Fork<br>\nLismore Dinner Knife<br>\nLismore Dinner Fork<br>\nLismore Dessert Knife<br>\nLismore Dessert Fork<br>\nLismore Dessert Spoon<br>\nLismore Tea Spoon</p>",
+  "priceExVatCents": 60,
+  "priceOnRequest": false,
+  "purchasable": false,
+  "caseSize": null,
+  "minQty": 1,
+  "variants": [],
+  "images": [
+   "prd-lismore-cutlery"
+  ],
+  "seo": {},
+  "status": "published",
+  "order": 0
+ }
+]

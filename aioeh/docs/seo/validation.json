@@ -1,0 +1,1615 @@
+{
+ "base": "http://localhost:3000",
+ "at": "2026-12-02T17:15:37.162Z",
+ "errors": [],
+ "warnings": [
+  {
+   "url": "/",
+   "msg": "title 74 chars (>70 may truncate)"
+  },
+  {
+   "url": "/gallery/",
+   "msg": "only 51 words of server-rendered text"
+  },
+  {
+   "url": "/gallery/wedding-ceremony-settings/",
+   "msg": "only 40 words of server-rendered text"
+  },
+  {
+   "url": "/gallery/home-parties/",
+   "msg": "only 39 words of server-rendered text"
+  },
+  {
+   "url": "/gallery/long-term-hire/",
+   "msg": "only 41 words of server-rendered text"
+  },
+  {
+   "url": "/gallery/wedding-marquees-outside-view/",
+   "msg": "only 41 words of server-rendered text"
+  },
+  {
+   "url": "/gallery/wedding/",
+   "msg": "only 41 words of server-rendered text"
+  },
+  {
+   "url": "/gallery/corporate/",
+   "msg": "only 39 words of server-rendered text"
+  },
+  {
+   "url": "/gallery/festivals/",
+   "msg": "only 37 words of server-rendered text"
+  },
+  {
+   "url": "/news/irish-wedding-awards-2020/",
+   "msg": "title 101 chars (>70 may truncate)"
+  },
+  {
+   "url": "/news/thank-you-tom-and-anne-for-sending-our-latest-testimonial-about-our-marquee-event-service/",
+   "msg": "title 90 chars (>70 may truncate)"
+  },
+  {
+   "url": "/news/watch-out-for-our-new-marquee-event-helpful-hints-guide-coming-shortly/",
+   "msg": "title 73 chars (>70 may truncate)"
+  },
+  {
+   "url": "/news/a-christmas-wish-from-all-in-one-event-hire/",
+   "msg": "description 36 chars"
+  },
+  {
+   "url": "/news/what-a-year-and-we-are-still-committed-to-making-all-in-one-event-hire-even-better/",
+   "msg": "title 85 chars (>70 may truncate)"
+  },
+  {
+   "url": "/news/marquee-wedding-packages-still-proving-popular/",
+   "msg": "title 85 chars (>70 may truncate)"
+  },
+  {
+   "url": "/news/new-starlight-interior-roofing-and-led-lighting-a-match-made-in-heaven/",
+   "msg": "title 72 chars (>70 may truncate)"
+  }
+ ],
+ "pages": [
+  {
+   "path": "/marquee-hire/festivals/",
+   "title": "Festival & Show Marquee Hire — Music, Food & Agricultural Shows",
+   "words": 475,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/marquee-hire/",
+   "title": "Marquee Hire Ireland — Glass & Soft-Walled Marquees",
+   "words": 851,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/marquee-hire/event-marquees/",
+   "title": "Corporate Event Marquee Hire — Launches, Conferences & Gala Dinners",
+   "words": 922,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/marquee-hire/weddings/",
+   "title": "Wedding Marquee Hire Ireland — Your Day, Your Way",
+   "words": 1279,
+   "h1": 1,
+   "ld": 3
+  },
+  {
+   "path": "/marquee-hire/party-marquees/",
+   "title": "Party Marquee Hire — Birthdays, Anniversaries & Communions",
+   "words": 1051,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/",
+   "title": "Marquee Hire Ireland | Wedding, Party & Event Hire | All in One Event Hire",
+   "words": 1743,
+   "h1": 1,
+   "ld": 3
+  },
+  {
+   "path": "/marquee-hire/long-term-hire/",
+   "title": "Long Term Marquee Hire — Temporary Offices, Storage & Space",
+   "words": 190,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/marquee-hire/planning-service/",
+   "title": "Marquee Event Planning Service — Consultation to Completion",
+   "words": 394,
+   "h1": 1,
+   "ld": 3
+  },
+  {
+   "path": "/receive-an-estimate/",
+   "title": "Receive an Estimate — Marquee & Event Hire Quote",
+   "words": 123,
+   "h1": 1,
+   "ld": 1
+  },
+  {
+   "path": "/contact-us/",
+   "title": "Contact Us — Marquee & Event Hire, Wexford",
+   "words": 148,
+   "h1": 1,
+   "ld": 1
+  },
+  {
+   "path": "/marquee-hire/wedding-packages/",
+   "title": "Marquee Wedding Packages — Compare Packages A, B & C",
+   "words": 728,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/faqs/",
+   "title": "Frequently Asked Questions — Marquee & Product Hire",
+   "words": 464,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/about-us/",
+   "title": "About Us — Award-Winning Marquee & Event Hire Since 2007",
+   "words": 946,
+   "h1": 1,
+   "ld": 1
+  },
+  {
+   "path": "/product-hire/",
+   "title": "Event Equipment & Party Hire — Tableware, Furniture & Catering",
+   "words": 559,
+   "h1": 1,
+   "ld": 1
+  },
+  {
+   "path": "/gallery/",
+   "title": "Marquee Gallery — Weddings, Parties, Corporate & Festivals",
+   "words": 51,
+   "h1": 1,
+   "ld": 1
+  },
+  {
+   "path": "/careers/",
+   "title": "Careers — Join the All in One Event Hire Team",
+   "words": 214,
+   "h1": 1,
+   "ld": 1
+  },
+  {
+   "path": "/privacy-policy/",
+   "title": "Privacy Policy | All in One Event Hire",
+   "words": 71,
+   "h1": 1,
+   "ld": 1
+  },
+  {
+   "path": "/pay-online/",
+   "title": "Pay Online — Deposits & Balances | All in One Event Hire",
+   "words": 98,
+   "h1": 1,
+   "ld": 1
+  },
+  {
+   "path": "/news/",
+   "title": "News & Articles | All in One Event Hire",
+   "words": 554,
+   "h1": 1,
+   "ld": 1
+  },
+  {
+   "path": "/testimonials/",
+   "title": "Customer Stories & Testimonials | All in One Event Hire",
+   "words": 3545,
+   "h1": 1,
+   "ld": 1
+  },
+  {
+   "path": "/terms-conditions/",
+   "title": "Terms & Conditions of Hire | All in One Event Hire",
+   "words": 110,
+   "h1": 1,
+   "ld": 1
+  },
+  {
+   "path": "/cookie-policy/",
+   "title": "Cookie Policy | All in One Event Hire",
+   "words": 2051,
+   "h1": 1,
+   "ld": 1
+  },
+  {
+   "path": "/product-hire/crockery/",
+   "title": "Crockery Hire for Weddings, Parties & Events",
+   "words": 327,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product-hire/cutlery/",
+   "title": "Cutlery Hire for Weddings, Parties & Events",
+   "words": 295,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product-hire/glassware/",
+   "title": "Glassware Hire for Weddings, Parties & Events",
+   "words": 277,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product-hire/chairs/",
+   "title": "Chairs Hire for Weddings, Parties & Events",
+   "words": 223,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product-hire/tables/",
+   "title": "Tables Hire for Weddings, Parties & Events",
+   "words": 247,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product-hire/dance-floors/",
+   "title": "Dance Floors & Staging Hire for Weddings, Parties & Events",
+   "words": 149,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product-hire/bar-accessories/",
+   "title": "Bar & Accessories Hire for Weddings, Parties & Events",
+   "words": 256,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product-hire/linen/",
+   "title": "Linen Hire for Weddings, Parties & Events | All in One Event Hire",
+   "words": 379,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product-hire/catering-equipment/",
+   "title": "Catering Equipment Hire for Weddings, Parties & Events",
+   "words": 494,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product-hire/miscellaneous/",
+   "title": "Miscellaneous Hire for Weddings, Parties & Events",
+   "words": 217,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/cake-slice/",
+   "title": "Cake Slice Hire | All in One Event Hire",
+   "words": 203,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/fish-knife/",
+   "title": "Fish Knife Hire | All in One Event Hire",
+   "words": 199,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/lismore-cake-knife/",
+   "title": "Lismore Cake Knife Hire | All in One Event Hire",
+   "words": 201,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/fish-slice/",
+   "title": "Fish Slice Hire | All in One Event Hire",
+   "words": 203,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product-hire/party-packages/",
+   "title": "Party Packages — Order Tableware Online | All in One Event Hire",
+   "words": 180,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/kings-pattern-cake-knife/",
+   "title": "Kings Pattern Cake Knife Hire | All in One Event Hire",
+   "words": 204,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/starter-dessert-plate-10/",
+   "title": "Starter / Dessert Plate 10″ Hire | All in One Event Hire",
+   "words": 202,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/folding-picnic-benches-table/",
+   "title": "Folding Picnic Benches & Table Hire | All in One Event Hire",
+   "words": 248,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/1l-glass-water-carafe/",
+   "title": "1L Glass Water Carafe Hire | All in One Event Hire",
+   "words": 216,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/patio-heater/",
+   "title": "Patio Heater Hire | All in One Event Hire",
+   "words": 289,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/elegant-spandex-cover-champagne/",
+   "title": "Elegant Spandex Cover – Champagne Hire | All in One Event Hire",
+   "words": 209,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/elegant-spandex-cover-antracite/",
+   "title": "Elegant Spandex Cover – Antracite Hire | All in One Event Hire",
+   "words": 209,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/steak-knife/",
+   "title": "Steak Knife Hire | All in One Event Hire",
+   "words": 218,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/straight-sided-mug-12oz/",
+   "title": "Straight-Sided Mug 12oz Hire | All in One Event Hire",
+   "words": 216,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/undercounter-cooler/",
+   "title": "Undercounter Cooler Hire | All in One Event Hire",
+   "words": 266,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/gold-spandex-chair-band/",
+   "title": "Gold Spandex Chair Band Hire | All in One Event Hire",
+   "words": 233,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/gin-balloon-glass-72cl/",
+   "title": "Gin Balloon Glass 72cl Hire | All in One Event Hire",
+   "words": 222,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/royal-blue-spandex-chair-band/",
+   "title": "Royal Blue Spandex Chair Band Hire | All in One Event Hire",
+   "words": 238,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/hand-wash-sink/",
+   "title": "Hand Wash Sink Hire | All in One Event Hire",
+   "words": 333,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/white-dance-floor/",
+   "title": "White Dance Floor Hire | All in One Event Hire",
+   "words": 177,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/parquet-wooden-dance-floor/",
+   "title": "Parquet Wooden Dance Floor Hire | All in One Event Hire",
+   "words": 178,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/pallet-bar/",
+   "title": "Pallet Bar Hire | All in One Event Hire",
+   "words": 209,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/martini-glass-7oz/",
+   "title": "Martini Glass 7oz Hire | All in One Event Hire",
+   "words": 216,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/bottle-opener/",
+   "title": "Bottle Opener Hire | All in One Event Hire",
+   "words": 199,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/podium/",
+   "title": "Podium Hire | All in One Event Hire",
+   "words": 210,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/soup-ladle/",
+   "title": "Soup Ladle Hire | All in One Event Hire",
+   "words": 203,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/stand-up-ash-tray/",
+   "title": "Stand up Ash Tray Hire | All in One Event Hire",
+   "words": 204,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/bottle-bin/",
+   "title": "Bottle Bin Hire | All in One Event Hire",
+   "words": 200,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/ice-bucket/",
+   "title": "Ice Bucket Hire | All in One Event Hire",
+   "words": 199,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/soup-bowl/",
+   "title": "Soup Bowl Hire | All in One Event Hire",
+   "words": 197,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/cooling-cabinet-large/",
+   "title": "Cooling Cabinet – Large Hire | All in One Event Hire",
+   "words": 210,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/lismore-dinner-knife/",
+   "title": "Kings Pattern Serving Spoon Hire | All in One Event Hire",
+   "words": 199,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/kings-pattern-soup-spoon/",
+   "title": "Kings Pattern Soup Spoon Hire | All in One Event Hire",
+   "words": 204,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/kings-pattern-dessert-spoon/",
+   "title": "Kings Pattern Dessert Spoon Hire | All in One Event Hire",
+   "words": 204,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/kings-pattern-dinner-knife/",
+   "title": "Kings Pattern Dinner Knife Hire | All in One Event Hire",
+   "words": 204,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/kings-pattern-tea-spoon/",
+   "title": "Kings Pattern Tea Spoon Hire | All in One Event Hire",
+   "words": 204,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/kings-pattern-dinner-fork/",
+   "title": "Kings Pattern Dinner Fork Hire | All in One Event Hire",
+   "words": 204,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/kings-pattern-starter-fork-2/",
+   "title": "Kings Pattern Starter / Dessert Fork Hire | All in One Event Hire",
+   "words": 206,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/small-ramekin-dish/",
+   "title": "Ramekin Dish Hire | All in One Event Hire",
+   "words": 197,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/kings-pattern-starter-fork/",
+   "title": "Kings Pattern Starter/ Dessert Knife Hire | All in One Event Hire",
+   "words": 206,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/non-slip-drinks-tray/",
+   "title": "Non Slip Drinks Tray Hire | All in One Event Hire",
+   "words": 206,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/serving-tray-small/",
+   "title": "Serving Tray – Small Hire | All in One Event Hire",
+   "words": 209,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/chest-deep-freezer-large/",
+   "title": "Chest Deep Freezer – Large Hire | All in One Event Hire",
+   "words": 217,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/wooden-coat-hangers/",
+   "title": "Wooden Coat Hangers Hire | All in One Event Hire",
+   "words": 201,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/spandex-pod-cover-champagne/",
+   "title": "Spandex Pod Cover – Champagne Hire | All in One Event Hire",
+   "words": 214,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/food-tong-short/",
+   "title": "Food Tong – Short Hire | All in One Event Hire",
+   "words": 209,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/long-handle-serving-spoon-11/",
+   "title": "Long Handle Serving Spoon Hire | All in One Event Hire",
+   "words": 210,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/table-number-stand/",
+   "title": "Table Number Stand Hire | All in One Event Hire",
+   "words": 202,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/spandex-pod-cover-yellow/",
+   "title": "Spandex Pod Cover – Yellow Hire | All in One Event Hire",
+   "words": 214,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/chest-deep-freezer/",
+   "title": "Chest Deep Freezer – Small Hire | All in One Event Hire",
+   "words": 217,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/coat-rail/",
+   "title": "Coat Rail Hire | All in One Event Hire",
+   "words": 204,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/refuse-sack-holder/",
+   "title": "Refuse Sack Holder Hire | All in One Event Hire",
+   "words": 200,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/ice-cream-scoop/",
+   "title": "Ice Cream Scoop Hire | All in One Event Hire",
+   "words": 201,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/black-melamine-platters-21-x-13/",
+   "title": "Black Melamine Slate Platters 21″ x 13″ Hire",
+   "words": 216,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/double-sink-unit/",
+   "title": "Double Sink Unit Hire | All in One Event Hire",
+   "words": 213,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/spandex-pod-cover-red/",
+   "title": "Spandex Pod Cover – Red Hire | All in One Event Hire",
+   "words": 214,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/spandex-pod-cover-purple/",
+   "title": "Spandex Pod Cover – Purple Hire | All in One Event Hire",
+   "words": 214,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/spandex-cover-black/",
+   "title": "Spandex Pod Cover – Black Hire | All in One Event Hire",
+   "words": 233,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/spandex-pod-cover-pink/",
+   "title": "Spandex Pod Cover – Pink Hire | All in One Event Hire",
+   "words": 214,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/spandex-pod-cover-white/",
+   "title": "Spandex Pod Cover – White Hire | All in One Event Hire",
+   "words": 214,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/spandex-pod-cover-blue/",
+   "title": "Spandex Pod Cover – Blue Hire | All in One Event Hire",
+   "words": 214,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/spandex-pod-cover-orange/",
+   "title": "Spandex Pod Cover – Orange Hire | All in One Event Hire",
+   "words": 199,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/spandex-pod-cover-green/",
+   "title": "Spandex Pod Cover – Green Hire | All in One Event Hire",
+   "words": 214,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/black-linen-table-cloth/",
+   "title": "Black Linen Table Cloth Hire | All in One Event Hire",
+   "words": 225,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/home-tableware-party-packages-10-people-extended/",
+   "title": "Home Tableware Party Packages-10 People Extended Hire",
+   "words": 309,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/home-tableware-party-packages-10-people/",
+   "title": "Home Tableware Party Packages-10 people Hire",
+   "words": 294,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/5ft-half-round-table/",
+   "title": "5ft Half Round Table Hire | All in One Event Hire",
+   "words": 232,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/serving-tray/",
+   "title": "Serving Tray – Large Hire | All in One Event Hire",
+   "words": 209,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/home-party-packages-20-people/",
+   "title": "Home Party Packages-20 people Hire | All in One Event Hire",
+   "words": 323,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/white-resin-chair/",
+   "title": "White Resin Chair Hire | All in One Event Hire",
+   "words": 212,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/6ft-round-table/",
+   "title": "6ft Round Table Hire | All in One Event Hire",
+   "words": 214,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/5ft-6-round-table/",
+   "title": "5ft 6″ Round Table Hire | All in One Event Hire",
+   "words": 222,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/5ft-round-table/",
+   "title": "5ft Round Table Hire | All in One Event Hire",
+   "words": 219,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/4ft-trestle-table/",
+   "title": "4ft Trestle Table Hire | All in One Event Hire",
+   "words": 220,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/6ft-trestle-table/",
+   "title": "6ft Trestle Table Hire | All in One Event Hire",
+   "words": 220,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/8ft-trestle-table/",
+   "title": "8ft Trestle Table Hire | All in One Event Hire",
+   "words": 220,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/linen/",
+   "title": "Linen Hire | All in One Event Hire",
+   "words": 273,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/pod-tables/",
+   "title": "Pod Tables Hire | All in One Event Hire",
+   "words": 213,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/cinders-bbq-2-5ft-x-1-5ft/",
+   "title": "Cinders BBQ 2.5ft x 1.5ft Hire | All in One Event Hire",
+   "words": 234,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/spandex-ivory-chair-covers/",
+   "title": "Spandex Ivory Chair Covers Hire | All in One Event Hire",
+   "words": 199,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/linen-servietttes/",
+   "title": "Linen Serviettes Hire | All in One Event Hire",
+   "words": 202,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/gas-for-bbq-propane/",
+   "title": "Gas for BBQ (Propane) Hire | All in One Event Hire",
+   "words": 207,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/sternofuel/",
+   "title": "SternoFuel Hire | All in One Event Hire",
+   "words": 218,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/chaffer/",
+   "title": "Chafing Set Hire | All in One Event Hire",
+   "words": 223,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/soup-kettle/",
+   "title": "Soup Kettle Hire | All in One Event Hire",
+   "words": 202,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/10l-burco-boiler/",
+   "title": "10L Burco Boiler Hire | All in One Event Hire",
+   "words": 212,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/pump-action-flask/",
+   "title": "Pump Action Flask Hire | All in One Event Hire",
+   "words": 208,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/20l-burco-boiler/",
+   "title": "20L Burco Boiler Hire | All in One Event Hire",
+   "words": 205,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/2-jug-coffee-machine/",
+   "title": "2 Jug Coffee Machine Hire | All in One Event Hire",
+   "words": 213,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/white-garden-table/",
+   "title": "White Garden Table Hire | All in One Event Hire",
+   "words": 199,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/oviedo-chrome-bar-stools/",
+   "title": "Oviedo Chrome Bar Stools Hire | All in One Event Hire",
+   "words": 201,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/90-cup-coffee-percolator/",
+   "title": "90 Cup Coffee Percolator Hire | All in One Event Hire",
+   "words": 216,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/garden-white-chairs/",
+   "title": "Garden White Chairs Hire | All in One Event Hire",
+   "words": 207,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/baby-high-chair/",
+   "title": "Baby High Chair Hire | All in One Event Hire",
+   "words": 200,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/3-seater-cream-sofa/",
+   "title": "3 Seater Cream Sofa Hire | All in One Event Hire",
+   "words": 201,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/folding-samsonite-clue-chair/",
+   "title": "Folding Samsonite Blue Chair Hire | All in One Event Hire",
+   "words": 220,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/glass-salt-pepper-mills/",
+   "title": "Glass Salt & Pepper Mills Hire | All in One Event Hire",
+   "words": 213,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/vegetable-serving-dish/",
+   "title": "Vegetable Serving Dish Hire | All in One Event Hire",
+   "words": 207,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/bread-basket-s-s/",
+   "title": "Bread/Fruit Basket Hire | All in One Event Hire",
+   "words": 203,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/banqueting-chair-blue-diamond-back/",
+   "title": "Banqueting Chair – Blue Diamond Back Hire | All in One Event Hire",
+   "words": 208,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/chivari-limewash-with-ivory-pad/",
+   "title": "Chivari Limewash Chair with Ivory Pad Hire",
+   "words": 212,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/glass-salad-bowl/",
+   "title": "Glass Salad Bowl Hire | All in One Event Hire",
+   "words": 205,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/sugar-bowl/",
+   "title": "White Ceramic Sugar Bowl Hire | All in One Event Hire",
+   "words": 200,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/white-ceramic-salad-bowl/",
+   "title": "White Ceramic Salad Bowl Hire | All in One Event Hire",
+   "words": 209,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/milk-jug/",
+   "title": "Milk Jug Hire | All in One Event Hire",
+   "words": 196,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/gravy-boat/",
+   "title": "Gravy Boat Hire | All in One Event Hire",
+   "words": 199,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/butter-dish/",
+   "title": "Butter Dish Hire | All in One Event Hire",
+   "words": 194,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/espresso-saucer/",
+   "title": "Espresso Saucer Hire | All in One Event Hire",
+   "words": 196,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/saucer/",
+   "title": "Saucer Hire | All in One Event Hire",
+   "words": 199,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/espresso-cup/",
+   "title": "Espresso Cup Hire | All in One Event Hire",
+   "words": 198,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/6-2-side-plate/",
+   "title": "6.2″ Side Plate Hire | All in One Event Hire",
+   "words": 197,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/tea-coffee-cup/",
+   "title": "Tea/Coffee Cup Hire | All in One Event Hire",
+   "words": 198,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/soup-pasta-plate-9/",
+   "title": "Soup/Pasta Plate 9″ Hire | All in One Event Hire",
+   "words": 199,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/dinner-plate-11/",
+   "title": "Dinner Plate 12″ Hire | All in One Event Hire",
+   "words": 197,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/starter-dessert-plate/",
+   "title": "Dinner Plate 11″ Hire | All in One Event Hire",
+   "words": 197,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/pint-glasses/",
+   "title": "Pint Glasses Hire | All in One Event Hire",
+   "words": 201,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/half-pint-glasses/",
+   "title": "½ Pint Glasses Hire | All in One Event Hire",
+   "words": 202,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/shot-glasses/",
+   "title": "Shot Glasses Hire | All in One Event Hire",
+   "words": 197,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/whiskey-tumblers/",
+   "title": "Whiskey Tumblers Hire | All in One Event Hire",
+   "words": 200,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/senastion-champagne-glass/",
+   "title": "Sensation Champagne Glass Hire | All in One Event Hire",
+   "words": 204,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/lismore-pattern-cutlery/",
+   "title": "Lismore Pattern Cutlery Hire | All in One Event Hire",
+   "words": 238,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/elegance-11oz/",
+   "title": "Elegance 11oz Wine Glass Hire | All in One Event Hire",
+   "words": 214,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/slimjims-12oz/",
+   "title": "Slim Jims Glass 12oz Hire | All in One Event Hire",
+   "words": 212,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/alora-16oz/",
+   "title": "Alora 16oz Wine Glass Hire | All in One Event Hire",
+   "words": 214,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/product/alora-11oz/",
+   "title": "Alora 11oz Wine Glass Hire | All in One Event Hire",
+   "words": 216,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/gallery/wedding-ceremony-settings/",
+   "title": "Wedding Ceremony Settings — Photo Gallery | All in One Event Hire",
+   "words": 40,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/gallery/home-parties/",
+   "title": "Home Parties — Photo Gallery | All in One Event Hire",
+   "words": 39,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/gallery/long-term-hire/",
+   "title": "Long Term Hire — Photo Gallery | All in One Event Hire",
+   "words": 41,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/gallery/wedding-marquees-outside-view/",
+   "title": "Wedding Marquees — Outside View — Photo Gallery",
+   "words": 41,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/gallery/wedding/",
+   "title": "Wedding Marquees — Inside Set-up — Photo Gallery",
+   "words": 41,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/gallery/corporate/",
+   "title": "Corporate Events — Photo Gallery | All in One Event Hire",
+   "words": 39,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/gallery/festivals/",
+   "title": "Festivals — Photo Gallery | All in One Event Hire",
+   "words": 37,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/table-size-guide/",
+   "title": "Table Size Guide | All in One Event Hire",
+   "words": 227,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/are-you-recently-engaged-let-us-build-your-day-your-way/",
+   "title": "Are you recently engaged? “Let us build Your Day, Your Way”",
+   "words": 228,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/merry-christmas/",
+   "title": "Merry Christmas | All in One Event Hire",
+   "words": 252,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/covid-19-marquee-solutions/",
+   "title": "Covid 19 Marquee Solutions | All in One Event Hire",
+   "words": 555,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/essential-services-marquees/",
+   "title": "Are you an essential service? do you need extra space?",
+   "words": 245,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/charity-donation/",
+   "title": "Charity Donation | All in One Event Hire",
+   "words": 239,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/testimonial-couldnt-be-more-helpful/",
+   "title": "Testimonial – “Couldn’t be more helpful” | All in One Event Hire",
+   "words": 227,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/girls-under-14-rugby-presentation/",
+   "title": "Girls Under 14 Rugby Presentation | All in One Event Hire",
+   "words": 206,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/tables-sizes-for-your-marquee-event/",
+   "title": "Tables Sizes for your Marquee Event | All in One Event Hire",
+   "words": 368,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/christmas-tableware/",
+   "title": "Christmas Tableware | All in One Event Hire",
+   "words": 221,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/irish-wedding-awards-2020/",
+   "title": "All in One Event Hire lead the way in the Irish wedding business at The 4th Irish Wedding Awards 2020",
+   "words": 583,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/christmas-party-marquees/",
+   "title": "Christmas Party Marquees | All in One Event Hire",
+   "words": 428,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/weddings-after-covid-19/",
+   "title": "Weddings after Covid-19 | All in One Event Hire",
+   "words": 993,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/new-stock-2019/",
+   "title": "New Stock | All in One Event Hire",
+   "words": 277,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/new-stock-has-arrived/",
+   "title": "New Stock Has Arrived | All in One Event Hire",
+   "words": 212,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/new-product-has-arrived/",
+   "title": "New Product Has Arrived | All in One Event Hire",
+   "words": 241,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/communion-confirmation-packages-now-available/",
+   "title": "Communion & Confirmation Packages now available",
+   "words": 209,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/why-choose-a-marquee-wedding/",
+   "title": "Why Choose a Marquee Wedding? | All in One Event Hire",
+   "words": 527,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/irish-wedding-awards-2019-finalist/",
+   "title": "Irish Wedding Awards 2019 – Finalist | All in One Event Hire",
+   "words": 586,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/new-sofa-units-have-arrived/",
+   "title": "New Sofa Units Have Arrived | All in One Event Hire",
+   "words": 229,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/season-2016-so-far-is-now-available-to-view/",
+   "title": "Season 2016 so far, is now available to view",
+   "words": 283,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/new-pallet-bar-going-down-a-treat/",
+   "title": "New Pallet Bar Going Down a Treat | All in One Event Hire",
+   "words": 248,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/chivari-chair-ceremony-for-our-final-wedding-in-2015/",
+   "title": "Chivari Chair Ceremony for Our Final Wedding in 2015",
+   "words": 278,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/tableware-packages-proving-very-popular/",
+   "title": "Tableware Packages Proving Very Popular. | All in One Event Hire",
+   "words": 344,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/great-night-on-wexford-quay-side/",
+   "title": "Great Night on Wexford Quay Side | All in One Event Hire",
+   "words": 352,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/home-party-packages-2018/",
+   "title": "Home Party Packages 2018 Just Launched | All in One Event Hire",
+   "words": 497,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/christmas-at-home-packages-2015-are-now-available/",
+   "title": "Christmas at Home Packages 2015 are Now Available",
+   "words": 413,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/we-are-opening-irelands-first-marquee-event-showroom/",
+   "title": "We are Opening Ireland’s First “Marquee Event Showroom”",
+   "words": 399,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/official-company-opening-with-all-in-one-event-hire/",
+   "title": "Official Company Opening with All in One Event Hire",
+   "words": 245,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/saving-a-wedding-day/",
+   "title": "Saving a Wedding Day | All in One Event Hire",
+   "words": 537,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/all-in-one-event-hire-and-cobh-150/",
+   "title": "All in One Event Hire and Cobh 150",
+   "words": 310,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/it-is-christmas-time-of-year-again/",
+   "title": "It is Christmas Time of Year Again | All in One Event Hire",
+   "words": 242,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/new-crockery-cutlery-furniture-linen-hire-centre-opens/",
+   "title": "New Crockery, Cutlery, Furniture & Linen Hire Centre Opens.",
+   "words": 364,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/thank-you-tom-and-anne-for-sending-our-latest-testimonial-about-our-marquee-event-service/",
+   "title": "Thank you Tom and Anne for sending our latest Testimonial about our Marquee Event Service.",
+   "words": 396,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/watch-out-for-our-new-marquee-event-helpful-hints-guide-coming-shortly/",
+   "title": "Watch out for our new Marquee Event “Helpful Hints Guide” coming shortly.",
+   "words": 289,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/a-christmas-wish-from-all-in-one-event-hire/",
+   "title": "A Christmas Wish from All in One Event Hire",
+   "words": 216,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/what-a-year-and-we-are-still-committed-to-making-all-in-one-event-hire-even-better/",
+   "title": "What a Year!! And We Are Still Committed to Making All in One Event Hire Even Better.",
+   "words": 347,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/marquee-wedding-packages-still-proving-popular/",
+   "title": "All in One Event Hire’s Marquee Wedding Packages, Still Proving Great Value for 2014.",
+   "words": 518,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/all-in-one-event-hire-do-all-the-washing-up-for-christmas/",
+   "title": "All in One Event Hire do all the Washing Up for Christmas.",
+   "words": 409,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/marquee-hire-wedding-and-party-packages-unvailed/",
+   "title": "Marquee Hire Wedding and Party Packages 2014",
+   "words": 350,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/gearing-up-for-christmas-period-2013/",
+   "title": "Gearing up for Christmas Period, 2013 | All in One Event Hire",
+   "words": 332,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/home-party-season-getting-busy/",
+   "title": "Home Marquee Party & Marquee Wedding Season Getting Busy",
+   "words": 308,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/crockery-cutlery-glassware-from-all-in-one-event-hire/",
+   "title": "Crockery, Cutlery & Glassware from All in One Event Hire",
+   "words": 373,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/biggest-ploughing-ever-for-all-in-one/",
+   "title": "Biggest Ploughing Ever for All in One | All in One Event Hire",
+   "words": 490,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/new-heater-units-for-winter-201213/",
+   "title": "New Heater Units for Winter 2012/13 | All in One Event Hire",
+   "words": 352,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/even-more-new-marquee-equipment-arrives-for-our-clients/",
+   "title": "Even More New Marquee Equipment Arrives for our Clients",
+   "words": 390,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/iarnrod-eireann-all-in-one-in-cobh-for-150/",
+   "title": "Iarnród Éireann & All in One in Cobh for 150",
+   "words": 417,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/new-starlight-interior-roofing-and-led-lighting-a-match-made-in-heaven/",
+   "title": "New Starlight Interior Roofing and LED Lighting, a match made in heaven.",
+   "words": 291,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/all-new-equipment-for-2012/",
+   "title": "All New Equipment for 2012 | All in One Event Hire",
+   "words": 296,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/news/new-premises-for-all-in-one-event-hire/",
+   "title": "New Premises for All in One Event Hire",
+   "words": 312,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/careers/operations-manager/",
+   "title": "Operations Manager — Careers | All in One Event Hire",
+   "words": 551,
+   "h1": 1,
+   "ld": 1
+  },
+  {
+   "path": "/news/equipment-hire-for-all-events/",
+   "title": "Equipment Hire for All Events | All in One Event Hire",
+   "words": 321,
+   "h1": 1,
+   "ld": 2
+  },
+  {
+   "path": "/careers/truck-driver/",
+   "title": "Truck Driver — Careers | All in One Event Hire",
+   "words": 402,
+   "h1": 1,
+   "ld": 1
+  },
+  {
+   "path": "/careers/lead-foreman/",
+   "title": "Lead Foreman — Careers | All in One Event Hire",
+   "words": 587,
+   "h1": 1,
+   "ld": 1
+  },
+  {
+   "path": "/careers/site-build-crew/",
+   "title": "Site Build Crew — Careers | All in One Event Hire",
+   "words": 228,
+   "h1": 1,
+   "ld": 1
+  }
+ ],
+ "sitemapUrls": 219,
+ "summary": {
+  "checked": 219,
+  "sitemapUrls": 219,
+  "errors": 0,
+  "warnings": 16,
+  "withJsonLd": 219,
+  "avgWords": 302
+ }
+}

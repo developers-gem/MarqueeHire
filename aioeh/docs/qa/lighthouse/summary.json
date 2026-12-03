@@ -1,0 +1,208 @@
+[
+ {
+  "page": "/",
+  "throttling": "devtools",
+  "lighthouse": "12.8.2",
+  "fetchedAt": "2026-12-02T10:49:36.463Z",
+  "scores": {
+   "performance": 82,
+   "accessibility": 97,
+   "best-practices": 100,
+   "seo": 100
+  },
+  "metrics": {
+   "first-contentful-paint": "2.0 s",
+   "largest-contentful-paint": "2.0 s",
+   "total-blocking-time": "590 ms",
+   "cumulative-layout-shift": "0.001",
+   "speed-index": "2.5 s"
+  },
+  "failedAudits": [
+   "color-contrast"
+  ]
+ },
+ {
+  "page": "/",
+  "throttling": "simulate",
+  "lighthouse": "12.8.2",
+  "fetchedAt": "2026-12-02T10:49:18.365Z",
+  "scores": {
+   "performance": 78,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  "metrics": {
+   "first-contentful-paint": "3.1 s",
+   "largest-contentful-paint": "4.2 s",
+   "total-blocking-time": "170 ms",
+   "cumulative-layout-shift": "0.001",
+   "speed-index": "3.1 s"
+  },
+  "failedAudits": []
+ },
+ {
+  "page": "/marquee-hire/weddings/",
+  "throttling": "devtools",
+  "lighthouse": "12.8.2",
+  "fetchedAt": "2026-12-02T10:50:24.867Z",
+  "scores": {
+   "performance": 89,
+   "accessibility": 96,
+   "best-practices": 100,
+   "seo": 100
+  },
+  "metrics": {
+   "first-contentful-paint": "1.9 s",
+   "largest-contentful-paint": "2.1 s",
+   "total-blocking-time": "350 ms",
+   "cumulative-layout-shift": "0.001",
+   "speed-index": "2.4 s"
+  },
+  "failedAudits": [
+   "target-size"
+  ]
+ },
+ {
+  "page": "/marquee-hire/weddings/",
+  "throttling": "simulate",
+  "lighthouse": "12.8.2",
+  "fetchedAt": "2026-12-02T10:50:10.050Z",
+  "scores": {
+   "performance": 85,
+   "accessibility": 96,
+   "best-practices": 100,
+   "seo": 100
+  },
+  "metrics": {
+   "first-contentful-paint": "3.1 s",
+   "largest-contentful-paint": "3.4 s",
+   "total-blocking-time": "70 ms",
+   "cumulative-layout-shift": "0.001",
+   "speed-index": "3.1 s"
+  },
+  "failedAudits": [
+   "target-size"
+  ]
+ },
+ {
+  "page": "/news/",
+  "throttling": "devtools",
+  "lighthouse": "12.8.2",
+  "fetchedAt": "2026-12-02T10:52:30.863Z",
+  "scores": {
+   "performance": 86,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  "metrics": {
+   "first-contentful-paint": "1.7 s",
+   "largest-contentful-paint": "4.0 s",
+   "total-blocking-time": "110 ms",
+   "cumulative-layout-shift": "0.001",
+   "speed-index": "2.0 s"
+  },
+  "failedAudits": []
+ },
+ {
+  "page": "/news/",
+  "throttling": "simulate",
+  "lighthouse": "12.8.2",
+  "fetchedAt": "2026-12-02T10:52:16.617Z",
+  "scores": {
+   "performance": 87,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  "metrics": {
+   "first-contentful-paint": "2.9 s",
+   "largest-contentful-paint": "3.4 s",
+   "total-blocking-time": "10 ms",
+   "cumulative-layout-shift": "0.001",
+   "speed-index": "2.9 s"
+  },
+  "failedAudits": []
+ },
+ {
+  "page": "/product-hire/glassware/",
+  "throttling": "devtools",
+  "lighthouse": "12.8.2",
+  "fetchedAt": "2026-12-02T10:51:08.784Z",
+  "scores": {
+   "performance": 85,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  "metrics": {
+   "first-contentful-paint": "1.8 s",
+   "largest-contentful-paint": "4.2 s",
+   "total-blocking-time": "80 ms",
+   "cumulative-layout-shift": "0.031",
+   "speed-index": "2.0 s"
+  },
+  "failedAudits": []
+ },
+ {
+  "page": "/product-hire/glassware/",
+  "throttling": "simulate",
+  "lighthouse": "12.8.2",
+  "fetchedAt": "2026-12-02T10:50:54.346Z",
+  "scores": {
+   "performance": 89,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  "metrics": {
+   "first-contentful-paint": "2.6 s",
+   "largest-contentful-paint": "3.2 s",
+   "total-blocking-time": "0 ms",
+   "cumulative-layout-shift": "0.031",
+   "speed-index": "2.6 s"
+  },
+  "failedAudits": []
+ },
+ {
+  "page": "/product/cake-slice/",
+  "throttling": "devtools",
+  "lighthouse": "12.8.2",
+  "fetchedAt": "2026-12-02T10:51:50.147Z",
+  "scores": {
+   "performance": 95,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  "metrics": {
+   "first-contentful-paint": "2.3 s",
+   "largest-contentful-paint": "2.3 s",
+   "total-blocking-time": "30 ms",
+   "cumulative-layout-shift": "0.001",
+   "speed-index": "2.6 s"
+  },
+  "failedAudits": []
+ },
+ {
+  "page": "/product/cake-slice/",
+  "throttling": "simulate",
+  "lighthouse": "12.8.2",
+  "fetchedAt": "2026-12-02T10:51:36.664Z",
+  "scores": {
+   "performance": 92,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  "metrics": {
+   "first-contentful-paint": "2.6 s",
+   "largest-contentful-paint": "2.8 s",
+   "total-blocking-time": "0 ms",
+   "cumulative-layout-shift": "0.001",
+   "speed-index": "2.6 s"
+  },
+  "failedAudits": []
+ }
+]

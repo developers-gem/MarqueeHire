@@ -1,0 +1,74 @@
+{
+ "key": "contact",
+ "name": "Contact us",
+ "submitLabel": "Send message",
+ "successTitle": "Thanks — message received",
+ "successMessage": "We’ll get back to you within 2 working days.",
+ "steps": [
+  {
+   "title": "Your message",
+   "fields": [
+    {
+     "name": "name",
+     "type": "text",
+     "label": "Full name",
+     "required": true,
+     "autocomplete": "name",
+     "width": "half",
+     "validation": {
+      "max": 120
+     }
+    },
+    {
+     "name": "email",
+     "type": "email",
+     "label": "Email address",
+     "required": true,
+     "autocomplete": "email",
+     "width": "half"
+    },
+    {
+     "name": "phone",
+     "type": "tel",
+     "label": "Phone number",
+     "required": false,
+     "autocomplete": "tel",
+     "width": "half"
+    },
+    {
+     "name": "topic",
+     "type": "select",
+     "label": "What is it about?",
+     "required": true,
+     "options": [
+      "Marquee hire",
+      "Product hire / orders",
+      "Payments",
+      "Showroom visit",
+      "Careers",
+      "Something else"
+     ],
+     "width": "half"
+    },
+    {
+     "name": "message",
+     "type": "textarea",
+     "label": "Message",
+     "required": true,
+     "validation": {
+      "min": 10,
+      "max": 4000
+     },
+     "width": "full"
+    },
+    {
+     "name": "consent",
+     "type": "consent",
+     "label": "I agree that All in One Event Hire may use these details to respond to my message, as described in the privacy policy.",
+     "required": true,
+     "width": "full"
+    }
+   ]
+  }
+ ]
+}

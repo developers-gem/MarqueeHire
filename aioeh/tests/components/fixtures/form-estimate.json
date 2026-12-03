@@ -1,0 +1,165 @@
+{
+ "key": "estimate",
+ "name": "Receive an estimate",
+ "submitLabel": "Send my enquiry",
+ "successTitle": "Thank you — your enquiry is with us",
+ "successMessage": "One of our team will be in touch within 2 working days to talk through your event. If it’s urgent, call us on 053 918 4535.",
+ "steps": [
+  {
+   "title": "Your event",
+   "fields": [
+    {
+     "name": "eventType",
+     "type": "select",
+     "label": "What type of event are you planning?",
+     "required": true,
+     "options": [
+      "Wedding",
+      "Party / celebration",
+      "Corporate event",
+      "Festival / show",
+      "Long term hire",
+      "Other"
+     ],
+     "width": "full"
+    },
+    {
+     "name": "guests",
+     "type": "number",
+     "label": "How many people will be attending?",
+     "required": true,
+     "validation": {
+      "min": 1,
+      "max": 20000
+     },
+     "width": "half",
+     "placeholder": "e.g. 150"
+    },
+    {
+     "name": "hasDate",
+     "type": "radio",
+     "label": "Do you already have a date?",
+     "required": true,
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "width": "half"
+    },
+    {
+     "name": "eventDate",
+     "type": "date",
+     "label": "When does your event start?",
+     "required": true,
+     "showIf": {
+      "field": "hasDate",
+      "equals": "Yes"
+     },
+     "width": "half"
+    },
+    {
+     "name": "days",
+     "type": "number",
+     "label": "How many days is your event?",
+     "required": true,
+     "validation": {
+      "min": 1,
+      "max": 365
+     },
+     "showIf": {
+      "field": "hasDate",
+      "equals": "Yes"
+     },
+     "width": "half",
+     "placeholder": "1"
+    },
+    {
+     "name": "venue",
+     "type": "text",
+     "label": "Event location (town / county)",
+     "required": false,
+     "width": "full",
+     "placeholder": "e.g. Our garden in Gorey, Co. Wexford",
+     "validation": {
+      "max": 160
+     }
+    }
+   ]
+  },
+  {
+   "title": "Your details",
+   "fields": [
+    {
+     "name": "name",
+     "type": "text",
+     "label": "Full name",
+     "required": true,
+     "autocomplete": "name",
+     "width": "full",
+     "validation": {
+      "max": 120
+     }
+    },
+    {
+     "name": "phone",
+     "type": "tel",
+     "label": "Phone number",
+     "required": true,
+     "autocomplete": "tel",
+     "width": "half"
+    },
+    {
+     "name": "email",
+     "type": "email",
+     "label": "Email address",
+     "required": true,
+     "autocomplete": "email",
+     "width": "half"
+    },
+    {
+     "name": "address",
+     "type": "text",
+     "label": "Address",
+     "required": true,
+     "autocomplete": "street-address",
+     "width": "full",
+     "validation": {
+      "max": 240
+     }
+    },
+    {
+     "name": "eircode",
+     "type": "eircode",
+     "label": "Eircode",
+     "required": false,
+     "autocomplete": "postal-code",
+     "width": "half"
+    }
+   ]
+  },
+  {
+   "title": "Tell us more",
+   "fields": [
+    {
+     "name": "message",
+     "type": "textarea",
+     "label": "Please describe your event or add any important details",
+     "required": true,
+     "validation": {
+      "min": 10,
+      "max": 4000
+     },
+     "width": "full",
+     "placeholder": "Marquee size, style, catering, furniture, lighting, power, toilets…"
+    },
+    {
+     "name": "consent",
+     "type": "consent",
+     "label": "I agree that All in One Event Hire may use these details to respond to my enquiry, as described in the privacy policy.",
+     "required": true,
+     "width": "full"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+Image aioeh (430 MB), run with --read-only, --cap-drop ALL, no-new-privileges, NODE_ENV=production, media mounted read-only
+user: node
+GET /healthz                                  200 application/json; charset=utf-8
+GET /                                         200 text/html; charset=utf-8
+GET /contact-us/                              200 text/html; charset=utf-8
+GET /product-hire/                            200 text/html; charset=utf-8
+GET /product/10l-burco-boiler/                200 text/html; charset=utf-8
+GET /news/                                    200 text/html; charset=utf-8
+GET /sitemap.xml                              200 application/xml
+GET /robots.txt                               200 text/plain
+GET /admin/login/                             200 text/html; charset=utf-8
+GET /api/v1/public/payments/config            200 application/json; charset=utf-8
+GET /api/docs                                 200 text/html; charset=utf-8
+GET /about-us (no slash)                      301 → http://localhost:3100/about-us/
+GET /contact-us/join-the-team/ (legacy)       301 → /careers/
+GET /.env                                     404
+admin headers: x-frame-options: DENY x-robots-tag: noindex, nofollow 
+page CSP nonce present: 1
+--- seed inside the image
+menus 0
+redirects 0
+media usage links 388
+--- integrity inside the image
+0 broken reference(s), 0 warning(s)
+health (after the 20 s start period): healthy

@@ -1,0 +1,19 @@
+# ===== Differences for STAGING (apply on top of the production examples)
+# app.env
+APP_ENV=staging
+SITE_URL=https://staging.marqueehire.ie
+CORS_ORIGINS=https://staging.marqueehire.ie
+ADMIN_ORIGIN=https://staging.marqueehire.ie
+ADMIN_URL=https://staging.marqueehire.ie/admin
+MONGODB_URI=<separate staging database — never the production one>
+# built-in test gateway (or the provider's test mode once integrated)
+PAYMENT_PROVIDER=sandbox
+PAYMENT_SANDBOX_ALLOWED=true
+PAYMENT_WEBHOOK_SECRET=<random 32+ chars>
+# staging never emails real customers…
+EMAIL_TRANSPORT=outbox
+# …(or use a test SMTP inbox such as Mailtrap with EMAIL_TRANSPORT=smtp)
+ALLOW_OUTBOX_EMAIL=true
+MEDIA_PROVIDER=local
+SITE_NOINDEX=true
+BASIC_AUTH=preview:<long random password>

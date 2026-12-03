@@ -1,0 +1,26 @@
+{
+ "generatedAt": "2026-12-03T08:47:01.771Z",
+ "newSite": "http://localhost:3000",
+ "urls": 321,
+ "byAction": {
+  "Not migrated (system URL)": 4,
+  "Keep URL": 152,
+  "301 redirect": 161,
+  "410 Gone": 1,
+  "NOT MAPPED": 3
+ },
+ "byPriority": {
+  "n/a": 4,
+  "P1 – critical": 19,
+  "P2 – high": 67,
+  "P3 – medium": 159,
+  "P4 – low": 72
+ },
+ "byValidation": {
+  "PASS": 321
+ },
+ "blocking": 0,
+ "review": 0,
+ "gscRows": 0,
+ "backlinkRows": 0
+}

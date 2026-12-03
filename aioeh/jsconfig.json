@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": { "@/*": ["./src/*"] },
+    "jsx": "preserve",
+    "checkJs": false
+  },
+  "include": ["src/**/*", "proxy.js", "next.config.mjs"]
+}

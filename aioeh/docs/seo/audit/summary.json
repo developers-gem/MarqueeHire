@@ -1,0 +1,180 @@
+{
+ "crawledAt": "2026-11-25T20:05:16.623Z",
+ "durationSeconds": 166,
+ "base": "https://www.marqueehire.ie",
+ "sitemaps": [
+  "https://www.marqueehire.ie/wp-sitemap.xml",
+  "https://www.marqueehire.ie/sitemap.xml"
+ ],
+ "sitemapUrls": 289,
+ "urlsChecked": 329,
+ "indexableHtml": 295,
+ "byType": {
+  "blog post": 47,
+  "page": 31,
+  "blog index": 1,
+  "shop archive": 4,
+  "shop utility": 3,
+  "homepage": 2,
+  "payment form": 1,
+  "banner (internal CPT)": 1,
+  "gallery": 7,
+  "product": 124,
+  "testimonial": 39,
+  "blog category": 5,
+  "blog tag": 2,
+  "product category": 15,
+  "gallery archive": 1,
+  "author archive": 6,
+  "blog index (paginated)": 4,
+  "date archive": 1,
+  "wp login": 2,
+  "search results": 1,
+  "testimonial archive": 4
+ },
+ "statusCounts": {
+  "200": 303,
+  "301": 10,
+  "302": 1,
+  "403": 2,
+  "404": 13
+ },
+ "redirects": 11,
+ "redirectChains": [],
+ "redirectLoops": [],
+ "notInSitemapButLive": [
+  "https://www.marqueehire.ie/gallery/",
+  "https://www.marqueehire.ie/author/admin/",
+  "https://www.marqueehire.ie/page/2/",
+  "https://www.marqueehire.ie/news/page/2/",
+  "https://www.marqueehire.ie/2019/",
+  "https://www.marqueehire.ie/wp-login.php",
+  "https://www.marqueehire.ie/?s=marquee",
+  "https://www.marqueehire.ie/testimonial/",
+  "https://www.marqueehire.ie/author/marie/",
+  "https://www.marqueehire.ie/shop/page/2/",
+  "https://www.marqueehire.ie/shop/page/3/",
+  "https://www.marqueehire.ie/shop/page/4/",
+  "https://www.marqueehire.ie/my-account/lost-password/",
+  "https://www.marqueehire.ie/category/uncategorized/page/2/",
+  "https://www.marqueehire.ie/category/blog/page/2/",
+  "https://www.marqueehire.ie/product-category/product-hire/page/2/",
+  "https://www.marqueehire.ie/product-category/product-hire/page/3/",
+  "https://www.marqueehire.ie/product-category/product-hire/page/4/",
+  "https://www.marqueehire.ie/author/graphedia-admin/",
+  "https://www.marqueehire.ie/author/admin/page/2/",
+  "https://www.marqueehire.ie/news/page/3/",
+  "https://www.marqueehire.ie/wp-login.php?action=lostpassword",
+  "https://www.marqueehire.ie/testimonial/page/2/",
+  "https://www.marqueehire.ie/author/marie/page/2/",
+  "https://www.marqueehire.ie/category/uncategorized/page/3/",
+  "https://www.marqueehire.ie/author/admin/page/3/",
+  "https://www.marqueehire.ie/news/page/4/",
+  "https://www.marqueehire.ie/testimonial/page/3/",
+  "https://www.marqueehire.ie/news/page/5/",
+  "https://www.marqueehire.ie/testimonial/page/4/"
+ ],
+ "sitemapUrlsNot200": [
+  "https://www.marqueehire.ie/?page_id=432 → 200 via https://www.marqueehire.ie/marquee-hire/wedding-packages/",
+  "https://www.marqueehire.ie/checkout/ → 200 via https://www.marqueehire.ie/cart/",
+  "https://www.marqueehire.ie/marquee-hire/wedding-marquees/ → 200 via https://www.marqueehire.ie/gallery/wedding-marquees-outside-view/",
+  "https://www.marqueehire.ie/sitemap/ → 404",
+  "https://www.marqueehire.ie/title-to-go-here/ → 200 via https://www.marqueehire.ie/equipment-hire-for-all-events/"
+ ],
+ "missingTitle": [],
+ "missingDescription": 301,
+ "duplicateTitles": [
+  {
+   "value": "Product Hire – All in One Event Hire",
+   "urls": [
+    "https://www.marqueehire.ie/product-hire/",
+    "https://www.marqueehire.ie/product-category/product-hire/"
+   ]
+  },
+  {
+   "value": "Long Term Hire – All in One Event Hire",
+   "urls": [
+    "https://www.marqueehire.ie/long-term-hire/",
+    "https://www.marqueehire.ie/gallery/long-term-hire/"
+   ]
+  },
+  {
+   "value": "Festivals – All in One Event Hire",
+   "urls": [
+    "https://www.marqueehire.ie/marquee-hire/festivals/",
+    "https://www.marqueehire.ie/gallery/festivals/"
+   ]
+  },
+  {
+   "value": "Linen – All in One Event Hire",
+   "urls": [
+    "https://www.marqueehire.ie/product/linen/",
+    "https://www.marqueehire.ie/product-category/product-hire/linen/"
+   ]
+  },
+  {
+   "value": "Suzanne – Ironman – All in One Event Hire",
+   "urls": [
+    "https://www.marqueehire.ie/testimonial/suzanne-ironman/",
+    "https://www.marqueehire.ie/testimonial/suzanne-ironman-2/"
+   ]
+  }
+ ],
+ "duplicateDescriptions": 0,
+ "missingCanonical": 46,
+ "nonSelfCanonical": [
+  "https://www.marqueehire.ie/page/2/ → https://www.marqueehire.ie/2/",
+  "https://www.marqueehire.ie/my-account/lost-password/ → https://www.marqueehire.ie/my-account/"
+ ],
+ "noH1": [
+  "https://www.marqueehire.ie/marquee-hire/",
+  "https://www.marqueehire.ie/marquee-hire/weddings/",
+  "https://www.marqueehire.ie/marquee-hire/event-marquees/",
+  "https://www.marqueehire.ie/marquee-hire/party-marquees/",
+  "https://www.marqueehire.ie/marquee-hire/planning-service/",
+  "https://www.marqueehire.ie/long-term-hire/",
+  "https://www.marqueehire.ie/marquee-hire/festivals/",
+  "https://www.marqueehire.ie/",
+  "https://www.marqueehire.ie/test-page/",
+  "https://www.marqueehire.ie/page/2/"
+ ],
+ "multipleH1": [
+  "https://www.marqueehire.ie/covid-19-marquee-solutions/",
+  "https://www.marqueehire.ie/news/",
+  "https://www.marqueehire.ie/category/uncategorized/",
+  "https://www.marqueehire.ie/category/blog/",
+  "https://www.marqueehire.ie/tag/wedding/",
+  "https://www.marqueehire.ie/tag/marquee/",
+  "https://www.marqueehire.ie/gallery/",
+  "https://www.marqueehire.ie/author/admin/",
+  "https://www.marqueehire.ie/news/page/2/",
+  "https://www.marqueehire.ie/2019/",
+  "https://www.marqueehire.ie/wp-login.php",
+  "https://www.marqueehire.ie/testimonial/",
+  "https://www.marqueehire.ie/author/marie/",
+  "https://www.marqueehire.ie/category/uncategorized/page/2/",
+  "https://www.marqueehire.ie/category/blog/page/2/",
+  "https://www.marqueehire.ie/author/admin/page/2/",
+  "https://www.marqueehire.ie/news/page/3/",
+  "https://www.marqueehire.ie/wp-login.php?action=lostpassword",
+  "https://www.marqueehire.ie/testimonial/page/2/",
+  "https://www.marqueehire.ie/author/marie/page/2/",
+  "https://www.marqueehire.ie/category/uncategorized/page/3/",
+  "https://www.marqueehire.ie/author/admin/page/3/",
+  "https://www.marqueehire.ie/news/page/4/",
+  "https://www.marqueehire.ie/testimonial/page/3/",
+  "https://www.marqueehire.ie/news/page/5/",
+  "https://www.marqueehire.ie/testimonial/page/4/"
+ ],
+ "imagesTotal": 4215,
+ "imagesMissingAlt": 650,
+ "brokenInternalLinks": [
+  "https://www.marqueehire.ie/marquee-hire/ → https://www.marqueehire.ie/marquee-hire/special-offerspackages/",
+  "https://www.marqueehire.ie/contact-us/join-the-team/ → https://www.marqueehire.ie/contact-us/join-the-team/info@allinoneeventhire.ie",
+  "https://www.marqueehire.ie/truck-driver/ → https://www.marqueehire.ie/truck-driver/info@allinoneeventhire.ie",
+  "https://www.marqueehire.ie/lead-foreman/ → https://www.marqueehire.ie/lead-foreman/info@allinoneeventhire.ie"
+ ],
+ "jsonLdTypes": [
+  "Product"
+ ]
+}

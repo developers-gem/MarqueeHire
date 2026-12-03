@@ -1,0 +1,68 @@
+# Build images → staging (automatic on main) → production (on a version tag, after manual approval).
+# Repository secrets/environments needed (Settings → Environments):
+#   staging:    DEPLOY_HOST, DEPLOY_USER, DEPLOY_SSH_KEY, DEPLOY_KNOWN_HOSTS
+#   production: same names (different values) + "Required reviewers" protection rule
+name: Release
+on:
+  push:
+    branches: [main]
+    tags: ["v*.*.*"]
+  workflow_dispatch:
+    inputs:
+      environment: { description: "staging or production", required: true, default: staging }
+      version: { description: "image tag to deploy (default: this commit)", required: false }
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  images:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      version: ${{ steps.v.outputs.version }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: v
+        run: |
+          if [[ "$GITHUB_REF" == refs/tags/v* ]]; then echo "version=${GITHUB_REF_NAME#v}" >> "$GITHUB_OUTPUT"; else echo "version=sha-${GITHUB_SHA::12}" >> "$GITHUB_OUTPUT"; fi
+      - uses: docker/setup-buildx-action@v3
+      - uses: docker/login-action@v3
+        with: { registry: ghcr.io, username: "${{ github.actor }}", password: "${{ secrets.GITHUB_TOKEN }}" }
+      - name: Build & push the application image
+        run: |
+          OWNER=$(echo "${{ github.repository_owner }}" | tr '[:upper:]' '[:lower:]')
+          docker buildx build --push \
+            --cache-from type=gha,scope=app --cache-to type=gha,mode=max,scope=app \
+            --label org.opencontainers.image.revision=$GITHUB_SHA \
+            -t ghcr.io/$OWNER/aioeh:${{ steps.v.outputs.version }} .
+
+  deploy-staging:
+    needs: images
+    if: github.ref == 'refs/heads/main' || (github.event_name == 'workflow_dispatch' && inputs.environment == 'staging')
+    runs-on: ubuntu-latest
+    environment: staging
+    steps:
+      - name: Deploy over SSH (deploy.sh rolls back automatically if checks fail)
+        env:
+          VERSION: ${{ inputs.version || needs.images.outputs.version }}
+          KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          KNOWN: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
+        run: |
+          install -m 700 -d ~/.ssh && echo "$KEY" > ~/.ssh/id && chmod 600 ~/.ssh/id && echo "$KNOWN" > ~/.ssh/known_hosts
+          ssh -i ~/.ssh/id ${{ secrets.DEPLOY_USER }}@${{ secrets.DEPLOY_HOST }} "cd aioeh && git fetch --quiet origin && git checkout --quiet ${GITHUB_SHA} -- deploy && ./deploy/scripts/deploy.sh '$VERSION' --seed"
+
+  deploy-production:
+    needs: [images]
+    if: startsWith(github.ref, 'refs/tags/v') || (github.event_name == 'workflow_dispatch' && inputs.environment == 'production')
+    runs-on: ubuntu-latest
+    environment: production   # protected: requires approval
+    steps:
+      - name: Deploy over SSH (deploy.sh rolls back automatically if checks fail)
+        env:
+          VERSION: ${{ inputs.version || needs.images.outputs.version }}
+          KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          KNOWN: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
+        run: |
+          install -m 700 -d ~/.ssh && echo "$KEY" > ~/.ssh/id && chmod 600 ~/.ssh/id && echo "$KNOWN" > ~/.ssh/known_hosts
+          ssh -i ~/.ssh/id ${{ secrets.DEPLOY_USER }}@${{ secrets.DEPLOY_HOST }} "cd aioeh && git fetch --quiet origin && git checkout --quiet ${GITHUB_SHA} -- deploy && ./deploy/scripts/deploy.sh '$VERSION' --seed"

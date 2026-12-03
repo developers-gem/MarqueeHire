@@ -1,0 +1,46 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/figtree';
+
+@theme {
+  --font-sans: 'Figtree Variable', ui-sans-serif, system-ui, sans-serif;
+  --color-brand-50: #f6f1fb; --color-brand-100: #ece2f6; --color-brand-200: #d7c3ec; --color-brand-500: #6c31a9;
+  --color-brand-600: #521296; --color-brand-700: #3b0083; --color-brand-800: #2d0064; --color-brand-900: #1f0647;
+  --color-gold-300: #dfc48d; --color-gold-500: #c49a52;
+  --color-ink: #1c1622;
+}
+@layer base {
+  body { @apply font-sans text-slate-700 antialiased; }
+  :focus-visible { outline: 2px solid var(--color-brand-500); outline-offset: 2px; }
+  h1, h2, h3 { @apply text-ink; }
+}
+@layer components {
+  .btn { @apply inline-flex h-9 items-center justify-center gap-1.5 rounded-lg px-3.5 text-sm font-semibold whitespace-nowrap transition disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply bg-brand-700 text-white hover:bg-brand-600; }
+  .btn-secondary { @apply border border-slate-300 bg-white text-slate-700 hover:border-slate-400 hover:bg-slate-50; }
+  .btn-danger { @apply bg-red-600 text-white hover:bg-red-700; }
+  .btn-ghost { @apply text-slate-600 hover:bg-slate-100; }
+  .btn-success { @apply bg-emerald-600 text-white hover:bg-emerald-700; }
+  .btn-sm { @apply h-8 px-2.5 text-xs; }
+  .btn-icon { @apply h-8 w-8 px-0; }
+  .input { @apply block w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-ink shadow-xs transition placeholder:text-slate-400 focus:border-brand-500 focus:ring-3 focus:ring-brand-100 focus:outline-none disabled:bg-slate-50; }
+  .input[aria-invalid='true'] { @apply border-red-500 focus:ring-red-100; }
+  .label { @apply mb-1 block text-sm font-semibold text-ink; }
+  .help { @apply mt-1 text-xs text-slate-500; }
+  .error { @apply mt-1 text-xs font-medium text-red-600; }
+  .card { @apply rounded-xl border border-slate-200 bg-white shadow-xs; }
+  .badge { @apply inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-xs font-semibold; }
+  .table-th { @apply px-4 py-2.5 text-left text-xs font-semibold tracking-wide text-slate-500 uppercase; }
+  .table-td { @apply px-4 py-3 text-sm; }
+  .prose-editor { @apply min-h-40 px-3 py-2 text-sm leading-relaxed text-ink outline-none; }
+  .prose-editor h2 { @apply mt-4 mb-2 text-xl font-bold; }
+  .prose-editor h3 { @apply mt-3 mb-2 text-lg font-bold; }
+  .prose-editor p { @apply my-2; }
+  .prose-editor ul { @apply my-2 list-disc pl-6; }
+  .prose-editor ol { @apply my-2 list-decimal pl-6; }
+  .prose-editor a { @apply text-brand-700 underline; }
+  .prose-editor blockquote { @apply border-l-2 border-gold-500 pl-3 italic; }
+}
+
+/* Scroll containers must contain their absolutely positioned descendants (e.g. sr-only table labels);
+   otherwise those escape the clipping and make the whole page scroll sideways on phones. */
+.overflow-x-auto, .overflow-auto { position: relative; }

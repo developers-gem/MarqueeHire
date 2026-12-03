@@ -1,0 +1,83 @@
+name: CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  unit:
+    name: API, shared & component tests + dependency audit + build
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci --no-audit --no-fund
+      - name: Dependency audit (fails on high/critical)
+        run: npm audit --audit-level=high
+      - name: API (node:test + in-memory MongoDB), shared and component (Vitest) tests
+        run: npm test
+      - name: Next.js production build
+        run: npm run build
+
+  e2e:
+    name: End-to-end (Chromium, Firefox, WebKit) + SEO validation
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    needs: unit
+    services:
+      mongo:
+        image: mongo:8.0
+        ports: ["27017:27017"]
+        options: >-
+          --health-cmd "mongosh --quiet --eval 'db.adminCommand(\"ping\").ok'" --health-interval 10s --health-timeout 5s --health-retries 10
+    env:
+      ADMIN_EMAIL: e2e-admin@example.com
+      ADMIN_PASSWORD: E2E-Lantern-Orchard-${{ github.run_id }}
+      REVALIDATE_SECRET: ci-revalidate-${{ github.run_id }}-secret
+      JWT_SECRET: ci-jwt-secret-${{ github.run_id }}-0123456789abcdef
+      PAYMENT_WEBHOOK_SECRET: ci-webhook-secret-${{ github.run_id }}-0123456789
+      BASE_URL: http://localhost:3000
+      E2E_BROWSERS: chromium,firefox,webkit
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci --no-audit --no-fund
+      - run: cp .env.example .env
+      - run: npm run build
+      - name: Seed database and verify integrity
+        run: |
+          npm run seed
+          npm run check:integrity
+      # Migrated photographs are not in git (see README): fetch them from the live site's media manifest
+      - name: Restore migrated media
+        run: npm run migrate:media
+        continue-on-error: true
+      - name: Start the application (production build)
+        run: |
+          (npx next start -p 3000 > app.log 2>&1 &)
+          npx -y wait-on@8.0.3 http://localhost:3000/healthz --timeout 90000
+      - name: Install browsers
+        run: npx playwright install --with-deps chromium firefox webkit
+      - name: End-to-end suite
+        run: npm run test:e2e
+      - name: SEO validation (sitemap, head tags, schema, SSR) and URL map
+        run: |
+          npm run seo:validate -- --base http://localhost:3000 --out seo-validation.json
+          npm run seo:map -- --new http://localhost:3000 --out seo-map
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: e2e-logs
+          path: |
+            app.log
+            seo-validation.json
+            seo-map/
+          retention-days: 14

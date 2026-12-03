@@ -1,0 +1,944 @@
+[
+ {
+  "from": "/banner/2429/",
+  "to": "/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 internal \"banner\" post type leaked into sitemap"
+ },
+ {
+  "from": "/equipment-hire/",
+  "to": "/product-hire/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 consolidate duplicate catalogue entry pages"
+ },
+ {
+  "from": "/company/",
+  "to": "/about-us/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 duplicate of /about-us/"
+ },
+ {
+  "from": "/company/testimonials/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301"
+ },
+ {
+  "from": "/official-company-opening-with-all-in-one-event-hire/",
+  "to": "/news/official-company-opening-with-all-in-one-event-hire/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 was a Page, is news"
+ },
+ {
+  "from": "/all-in-one-event-hire-and-cobh-150/",
+  "to": "/news/all-in-one-event-hire-and-cobh-150/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 was a Page, is news"
+ },
+ {
+  "from": "/saving-a-wedding-day/",
+  "to": "/news/saving-a-wedding-day/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 was a Page, is news"
+ },
+ {
+  "from": "/new-packages-for-christmas-and-new-year/",
+  "to": "/news/home-party-packages-2018/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 was a Page; outdated [CLIENT]"
+ },
+ {
+  "from": "/shop/",
+  "to": "/product-hire/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 WooCommerce shop archive duplicate"
+ },
+ {
+  "from": "/cart/",
+  "to": "/basket/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 noindex"
+ },
+ {
+  "from": "/my-account/",
+  "to": "/basket/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 noindex (only if customer accounts approved) [CLIENT]"
+ },
+ {
+  "from": "/long-term-hire/",
+  "to": "/marquee-hire/long-term-hire/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move under Marquee Hire to match nav hierarchy"
+ },
+ {
+  "from": "/online-payments/",
+  "to": "/pay-online/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 currently just \"This page has moved\""
+ },
+ {
+  "from": "/online-payments/thank-you/",
+  "to": "/pay-online/confirmation/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 noindex"
+ },
+ {
+  "from": "/contact-us/join-the-team/",
+  "to": "/careers/",
+  "code": 301,
+  "source": "migration",
+  "note": "301"
+ },
+ {
+  "from": "/operations-manager/",
+  "to": "/careers/operations-manager/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 (or 410 if role closed) [CLIENT]"
+ },
+ {
+  "from": "/truck-driver/",
+  "to": "/careers/truck-driver/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 (or 410 if role closed) [CLIENT]"
+ },
+ {
+  "from": "/site-build-crew/",
+  "to": "/careers/site-build-crew/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 (or 410 if role closed) [CLIENT]"
+ },
+ {
+  "from": "/lead-foreman/",
+  "to": "/careers/lead-foreman/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 (or 410 if role closed) [CLIENT]"
+ },
+ {
+  "from": "/covid-19-marquee-hire/",
+  "to": "/marquee-hire/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 outdated (2020) [CLIENT]"
+ },
+ {
+  "from": "/test-page/",
+  "to": null,
+  "code": 410,
+  "source": "migration",
+  "note": "410 Gone \u2013 test page indexed in sitemap"
+ },
+ {
+  "from": "/payment_form/payment-form/",
+  "to": "/pay-online/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 canonical online payment page (header \"Pay Online\" links here)"
+ },
+ {
+  "from": "/equipment-hire-for-all-events/",
+  "to": "/news/equipment-hire-for-all-events/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/"
+ },
+ {
+  "from": "/title-to-go-here-for-news-post-3/",
+  "to": "/news/new-premises-for-all-in-one-event-hire/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/ + clean slug"
+ },
+ {
+  "from": "/all-new-equipment-for-2012/",
+  "to": "/news/all-new-equipment-for-2012/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/"
+ },
+ {
+  "from": "/new-starlight-interior-roofing-and-led-lighting-a-match-made-in-heaven/",
+  "to": "/news/new-starlight-interior-roofing-and-led-lighting-a-match-made-in-heaven/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/"
+ },
+ {
+  "from": "/iarnrod-eireann-all-in-one-in-cobh-for-150/",
+  "to": "/news/iarnrod-eireann-all-in-one-in-cobh-for-150/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/"
+ },
+ {
+  "from": "/576/",
+  "to": "/news/biggest-ploughing-ever-for-all-in-one/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/ + clean slug"
+ },
+ {
+  "from": "/even-more-new-marquee-equipment-arrives-for-our-clients/",
+  "to": "/news/even-more-new-marquee-equipment-arrives-for-our-clients/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/"
+ },
+ {
+  "from": "/new-heater-units-for-winter-201213/",
+  "to": "/news/new-heater-units-for-winter-201213/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/"
+ },
+ {
+  "from": "/crockery-cutlery-glassware-from-all-in-one-event-hire/",
+  "to": "/news/crockery-cutlery-glassware-from-all-in-one-event-hire/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/"
+ },
+ {
+  "from": "/home-party-season-getting-busy/",
+  "to": "/news/home-party-season-getting-busy/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/"
+ },
+ {
+  "from": "/gearing-up-for-christmas-period-2013/",
+  "to": "/news/gearing-up-for-christmas-period-2013/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/"
+ },
+ {
+  "from": "/marquee-hire-wedding-and-party-packages-unvailed/",
+  "to": "/news/marquee-hire-wedding-and-party-packages-unvailed/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/"
+ },
+ {
+  "from": "/all-in-one-event-hire-do-all-the-washing-up-for-christmas/",
+  "to": "/news/all-in-one-event-hire-do-all-the-washing-up-for-christmas/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/"
+ },
+ {
+  "from": "/a-christmas-wish-from-all-in-one-event-hire/",
+  "to": "/news/a-christmas-wish-from-all-in-one-event-hire/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/ \u2013 THIN (<80 words): merge/prune candidate [CLIENT]"
+ },
+ {
+  "from": "/712/",
+  "to": "/news/marquee-wedding-packages-still-proving-popular/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/ + clean slug"
+ },
+ {
+  "from": "/what-a-year-and-we-are-still-committed-to-making-all-in-one-event-hire-even-better/",
+  "to": "/news/what-a-year-and-we-are-still-committed-to-making-all-in-one-event-hire-even-better/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/"
+ },
+ {
+  "from": "/watch-out-for-our-new-marquee-event-helpful-hints-guide-coming-shortly/",
+  "to": "/news/watch-out-for-our-new-marquee-event-helpful-hints-guide-coming-shortly/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/ \u2013 THIN (<80 words): merge/prune candidate [CLIENT]"
+ },
+ {
+  "from": "/thank-you-tom-and-anne-for-sending-our-latest-testimonial-about-our-marquee-event-service/",
+  "to": "/news/thank-you-tom-and-anne-for-sending-our-latest-testimonial-about-our-marquee-event-service/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/"
+ },
+ {
+  "from": "/new-crockery-cutlery-furniture-linen-hire-centre-opens/",
+  "to": "/news/new-crockery-cutlery-furniture-linen-hire-centre-opens/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/"
+ },
+ {
+  "from": "/it-is-christmas-time-of-year-again/",
+  "to": "/news/it-is-christmas-time-of-year-again/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/ \u2013 THIN (<80 words): merge/prune candidate [CLIENT]"
+ },
+ {
+  "from": "/we-are-opening-irelands-first-marquee-event-showroom/",
+  "to": "/news/we-are-opening-irelands-first-marquee-event-showroom/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/"
+ },
+ {
+  "from": "/christmas-at-home-packages-2015-are-now-available/",
+  "to": "/news/christmas-at-home-packages-2015-are-now-available/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/"
+ },
+ {
+  "from": "/chivari-chair-ceremony-for-our-final-wedding-in-2015/",
+  "to": "/news/chivari-chair-ceremony-for-our-final-wedding-in-2015/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/"
+ },
+ {
+  "from": "/tableware-packages-proving-very-popular/",
+  "to": "/news/tableware-packages-proving-very-popular/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/"
+ },
+ {
+  "from": "/great-night-on-wexford-quay-side/",
+  "to": "/news/great-night-on-wexford-quay-side/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/"
+ },
+ {
+  "from": "/new-pallet-bar-going-down-a-treat/",
+  "to": "/news/new-pallet-bar-going-down-a-treat/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/ \u2013 THIN (<80 words): merge/prune candidate [CLIENT]"
+ },
+ {
+  "from": "/season-2016-so-far-is-now-available-to-view/",
+  "to": "/news/season-2016-so-far-is-now-available-to-view/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/"
+ },
+ {
+  "from": "/new-sofa-units-have-arrived/",
+  "to": "/news/new-sofa-units-have-arrived/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/ \u2013 THIN (<80 words): merge/prune candidate [CLIENT]"
+ },
+ {
+  "from": "/irish-wedding-awards-2019-finalist/",
+  "to": "/news/irish-wedding-awards-2019-finalist/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/"
+ },
+ {
+  "from": "/why-choose-a-marquee-wedding/",
+  "to": "/news/why-choose-a-marquee-wedding/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/"
+ },
+ {
+  "from": "/new-stock-has-arrived/",
+  "to": "/news/new-stock-has-arrived/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/ \u2013 THIN (<80 words): merge/prune candidate [CLIENT]"
+ },
+ {
+  "from": "/new-product-has-arrived/",
+  "to": "/news/new-product-has-arrived/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/ \u2013 THIN (<80 words): merge/prune candidate [CLIENT]"
+ },
+ {
+  "from": "/communion-confirmation-packages-now-available/",
+  "to": "/news/communion-confirmation-packages-now-available/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/ \u2013 THIN (<80 words): merge/prune candidate [CLIENT]"
+ },
+ {
+  "from": "/2151-2/",
+  "to": "/news/new-stock-2019/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/ + clean slug"
+ },
+ {
+  "from": "/christmas-party-marquees/",
+  "to": "/news/christmas-party-marquees/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/"
+ },
+ {
+  "from": "/all-in-one-event-hir-lead-the-way-in-the-irish-wedding-business-at-the-4th-irish-wedding-awards-2020/",
+  "to": "/news/irish-wedding-awards-2020/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/ + clean slug"
+ },
+ {
+  "from": "/weddings-after-covid-19/",
+  "to": "/news/weddings-after-covid-19/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/ \u2013 COVID-era content: keep as archive or 301 [CLIENT]"
+ },
+ {
+  "from": "/tables-sizes-for-your-marquee-event/",
+  "to": "/news/tables-sizes-for-your-marquee-event/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/"
+ },
+ {
+  "from": "/covid-19-marquee-solutions/",
+  "to": "/news/covid-19-marquee-solutions/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/ \u2013 COVID-era content: keep as archive or 301 [CLIENT]"
+ },
+ {
+  "from": "/essential-services-marquees/",
+  "to": "/news/essential-services-marquees/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/ \u2013 THIN (<80 words): merge/prune candidate [CLIENT] \u2013 COVID-era content: keep as archive or"
+ },
+ {
+  "from": "/are-you-recently-engaged-let-us-build-your-day-your-way/",
+  "to": "/news/are-you-recently-engaged-let-us-build-your-day-your-way/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/ \u2013 THIN (<80 words): merge/prune candidate [CLIENT]"
+ },
+ {
+  "from": "/merry-christmas/",
+  "to": "/news/merry-christmas/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/ \u2013 THIN (<80 words): merge/prune candidate [CLIENT]"
+ },
+ {
+  "from": "/charity-donation/",
+  "to": "/news/charity-donation/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/ \u2013 THIN (<80 words): merge/prune candidate [CLIENT]"
+ },
+ {
+  "from": "/testimonial-couldnt-be-more-helpful/",
+  "to": "/news/testimonial-couldnt-be-more-helpful/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/ \u2013 THIN (<80 words): merge/prune candidate [CLIENT]"
+ },
+ {
+  "from": "/girls-under-14-rugby-presentation/",
+  "to": "/news/girls-under-14-rugby-presentation/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/ \u2013 THIN (<80 words): merge/prune candidate [CLIENT]"
+ },
+ {
+  "from": "/christmas-tableware/",
+  "to": "/news/christmas-tableware/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/ \u2013 THIN (<80 words): merge/prune candidate [CLIENT]"
+ },
+ {
+  "from": "/table-size-guide/",
+  "to": "/news/table-size-guide/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 move posts under /news/ \u2013 THIN (<80 words): merge/prune candidate [CLIENT]"
+ },
+ {
+  "from": "/product/\u00bd-pint-glasses/",
+  "to": "/product/half-pint-glasses/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 non-ASCII slug normalised"
+ },
+ {
+  "from": "/testimonial/mr-mrs-c-bray-co-wicklow/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 thin single-testimonial pages; content migrated to Testimonial collection"
+ },
+ {
+  "from": "/testimonial/mr-mrs-t-co-meath/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 thin single-testimonial pages; content migrated to Testimonial collection"
+ },
+ {
+  "from": "/testimonial/audrey-ross-wexford/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 thin single-testimonial pages; content migrated to Testimonial collection"
+ },
+ {
+  "from": "/testimonial/mr-v-flynn-wicklow/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 thin single-testimonial pages; content migrated to Testimonial collection"
+ },
+ {
+  "from": "/testimonial/isabel-jonny-waterford/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 thin single-testimonial pages; content migrated to Testimonial collection"
+ },
+ {
+  "from": "/testimonial/royal-st-george-yacht-club-dun-laoghaire-co-dublin/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 thin single-testimonial pages; content migrated to Testimonial collection"
+ },
+ {
+  "from": "/testimonial/bernie-doyle-wexford/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 thin single-testimonial pages; content migrated to Testimonial collection"
+ },
+ {
+  "from": "/testimonial/bernadette-levingstone-hr-manager-cardo-production-wexford-group-formerly-abs-pumps/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 thin single-testimonial pages; content migrated to Testimonial collection"
+ },
+ {
+  "from": "/testimonial/events-pr-iarnrod-eireann/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 thin single-testimonial pages; content migrated to Testimonial collection"
+ },
+ {
+  "from": "/testimonial/dave-martha-dublin/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 thin single-testimonial pages; content migrated to Testimonial collection"
+ },
+ {
+  "from": "/testimonial/elaine-mullally-co-laois/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 thin single-testimonial pages; content migrated to Testimonial collection"
+ },
+ {
+  "from": "/testimonial/caroline-and-damian-co-meath/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 thin single-testimonial pages; content migrated to Testimonial collection"
+ },
+ {
+  "from": "/testimonial/charlotte/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 thin single-testimonial pages; content migrated to Testimonial collection"
+ },
+ {
+  "from": "/testimonial/alice-bell-and-emma-furlong-wexford/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 thin single-testimonial pages; content migrated to Testimonial collection"
+ },
+ {
+  "from": "/testimonial/conor-annamarie-foxrock-dublin/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 thin single-testimonial pages; content migrated to Testimonial collection"
+ },
+ {
+  "from": "/testimonial/m-v-leo-co-waterford/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 thin single-testimonial pages; content migrated to Testimonial collection"
+ },
+ {
+  "from": "/testimonial/aaron-thomson/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 thin single-testimonial pages; content migrated to Testimonial collection"
+ },
+ {
+  "from": "/testimonial/ailise-pat/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 thin single-testimonial pages; content migrated to Testimonial collection"
+ },
+ {
+  "from": "/testimonial/grellan/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 thin single-testimonial pages; content migrated to Testimonial collection"
+ },
+ {
+  "from": "/testimonial/anne-marie-and-ciaran/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 thin single-testimonial pages; content migrated to Testimonial collection"
+ },
+ {
+  "from": "/testimonial/aoife/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 thin single-testimonial pages; content migrated to Testimonial collection"
+ },
+ {
+  "from": "/testimonial/michelle/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 thin single-testimonial pages; content migrated to Testimonial collection"
+ },
+ {
+  "from": "/testimonial/niall/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 thin single-testimonial pages; content migrated to Testimonial collection"
+ },
+ {
+  "from": "/testimonial/hannah/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 thin single-testimonial pages; content migrated to Testimonial collection"
+ },
+ {
+  "from": "/testimonial/peter/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 thin single-testimonial pages; content migrated to Testimonial collection"
+ },
+ {
+  "from": "/testimonial/jill/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 thin single-testimonial pages; content migrated to Testimonial collection"
+ },
+ {
+  "from": "/testimonial/finola/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 thin single-testimonial pages; content migrated to Testimonial collection"
+ },
+ {
+  "from": "/testimonial/suzanne-ironman/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 thin single-testimonial pages; content migrated to Testimonial collection"
+ },
+ {
+  "from": "/testimonial/solar-pump-solutions/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 thin single-testimonial pages; content migrated to Testimonial collection"
+ },
+ {
+  "from": "/testimonial/suzanne-ironman-2/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 thin single-testimonial pages; content migrated to Testimonial collection"
+ },
+ {
+  "from": "/testimonial/bernadette/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 thin single-testimonial pages; content migrated to Testimonial collection"
+ },
+ {
+  "from": "/testimonial/fiona-and-jason/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 thin single-testimonial pages; content migrated to Testimonial collection"
+ },
+ {
+  "from": "/testimonial/siobhan/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 thin single-testimonial pages; content migrated to Testimonial collection"
+ },
+ {
+  "from": "/testimonial/amy-emma/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 thin single-testimonial pages; content migrated to Testimonial collection"
+ },
+ {
+  "from": "/testimonial/tissy/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 thin single-testimonial pages; content migrated to Testimonial collection"
+ },
+ {
+  "from": "/testimonial/3106/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 thin single-testimonial pages; content migrated to Testimonial collection"
+ },
+ {
+  "from": "/testimonial/kerlouge-nursing-home/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 thin single-testimonial pages; content migrated to Testimonial collection"
+ },
+ {
+  "from": "/testimonial/chris-debbie-2/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 thin single-testimonial pages; content migrated to Testimonial collection"
+ },
+ {
+  "from": "/testimonial/adrian-power-bridgetown-college/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 thin single-testimonial pages; content migrated to Testimonial collection"
+ },
+ {
+  "from": "/category/uncategorized/",
+  "to": "/news/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 WP default categories (Uncategorized/Blog) dropped"
+ },
+ {
+  "from": "/category/blog/",
+  "to": "/news/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 WP default categories (Uncategorized/Blog) dropped"
+ },
+ {
+  "from": "/tag/wedding/",
+  "to": "/news/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 only 2 tags, thin archives"
+ },
+ {
+  "from": "/tag/marquee/",
+  "to": "/news/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 only 2 tags, thin archives"
+ },
+ {
+  "from": "/product-category/product-hire/",
+  "to": "/product-hire/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 shorter category URLs under /product-hire/"
+ },
+ {
+  "from": "/product-category/product-hire/tables/",
+  "to": "/product-hire/tables/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 shorter category URLs under /product-hire/"
+ },
+ {
+  "from": "/product-category/product-hire/chairs/",
+  "to": "/product-hire/chairs/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 shorter category URLs under /product-hire/"
+ },
+ {
+  "from": "/product-category/product-hire/crockery/",
+  "to": "/product-hire/crockery/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 shorter category URLs under /product-hire/"
+ },
+ {
+  "from": "/product-category/product-hire/cutlery/",
+  "to": "/product-hire/cutlery/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 shorter category URLs under /product-hire/"
+ },
+ {
+  "from": "/product-category/product-hire/glassware/",
+  "to": "/product-hire/glassware/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 shorter category URLs under /product-hire/"
+ },
+ {
+  "from": "/product-category/product-hire/linen/",
+  "to": "/product-hire/linen/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 shorter category URLs under /product-hire/"
+ },
+ {
+  "from": "/product-category/product-hire/kitchen-catering-equipment/",
+  "to": "/product-hire/catering-equipment/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 shorter category URLs under /product-hire/"
+ },
+ {
+  "from": "/product-category/product-hire/baraccessories/",
+  "to": "/product-hire/bar-accessories/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 shorter category URLs under /product-hire/"
+ },
+ {
+  "from": "/product-category/product-hire/party-packages/",
+  "to": "/product-hire/party-packages/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 shorter category URLs under /product-hire/"
+ },
+ {
+  "from": "/product-category/product-hire/miscellaneous/",
+  "to": "/product-hire/miscellaneous/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 shorter category URLs under /product-hire/"
+ },
+ {
+  "from": "/product-category/product-hire/dance-floors/",
+  "to": "/product-hire/dance-floors/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 shorter category URLs under /product-hire/"
+ },
+ {
+  "from": "/marquee-hire/wedding-marquees/",
+  "to": "/marquee-hire/weddings/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 legacy (2011 sitemap.xml); currently 301s to a gallery \u2013 point to service page instead"
+ },
+ {
+  "from": "/?page_id=432",
+  "to": "/marquee-hire/wedding-packages/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 legacy query URL"
+ },
+ {
+  "from": "/title-to-go-here/",
+  "to": "/news/equipment-hire-for-all-events/",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 legacy"
+ },
+ {
+  "from": "/wp-sitemap.xml",
+  "to": "/sitemap.xml",
+  "code": 301,
+  "source": "migration",
+  "note": "301 \u2013 WP core sitemap index"
+ },
+ {
+  "from": "/wp-admin/",
+  "to": null,
+  "code": 410,
+  "source": "migration",
+  "match": "prefix",
+  "note": "WordPress admin"
+ },
+ {
+  "from": "/wp-login.php",
+  "to": null,
+  "code": 410,
+  "source": "migration",
+  "note": "WordPress login"
+ },
+ {
+  "from": "/feed/",
+  "to": "/news/",
+  "code": 301,
+  "source": "migration",
+  "match": "prefix",
+  "note": "RSS feed"
+ },
+ {
+  "from": "/product-category/",
+  "to": "/product-hire/",
+  "code": 301,
+  "source": "migration",
+  "match": "prefix",
+  "note": "unknown legacy category"
+ },
+ {
+  "from": "/testimonial/",
+  "to": "/testimonials/",
+  "code": 301,
+  "source": "migration",
+  "match": "prefix",
+  "note": "testimonial CPT"
+ }
+]

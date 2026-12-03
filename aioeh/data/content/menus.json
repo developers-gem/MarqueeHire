@@ -1,0 +1,123 @@
+{
+  "header": [
+    {
+      "label": "Marquee Hire",
+      "href": "/marquee-hire/",
+      "mega": {
+        "intro": "Beautiful solid-glass and soft-walled marquees for every occasion, with everything inside them taken care of.",
+        "feature": { "media": "gal-2016-07-23-10-01-17", "title": "Our planning service", "text": "Site visit, comprehensive quote and an on-site technician for large events.", "href": "/marquee-hire/planning-service/" },
+        "columns": [
+          {
+            "title": "Marquees for",
+            "items": [
+              { "label": "Weddings", "href": "/marquee-hire/weddings/", "description": "Your day, your way — at home or the venue of your choice" },
+              { "label": "Corporate Events", "href": "/marquee-hire/event-marquees/", "description": "Launches, conferences, gala dinners & client days" },
+              { "label": "Parties", "href": "/marquee-hire/party-marquees/", "description": "Birthdays, anniversaries, communions & Christmas" },
+              { "label": "Festivals", "href": "/marquee-hire/festivals/", "description": "Music, food, sporting & agricultural shows" }
+            ]
+          },
+          {
+            "title": "Services",
+            "items": [
+              { "label": "Long Term Hire", "href": "/marquee-hire/long-term-hire/", "description": "Temporary space for offices, storage & venues" },
+              { "label": "Planning Service", "href": "/marquee-hire/planning-service/", "description": "From consultation to completion" },
+              { "label": "Wedding Packages", "href": "/marquee-hire/wedding-packages/", "description": "Compare our A, B & C marquee packages" },
+              { "label": "All marquee hire", "href": "/marquee-hire/" }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "label": "Product Hire",
+      "href": "/product-hire/",
+      "mega": {
+        "intro": "Everything for your table, bar and kitchen — prepared, polished and ready to use.",
+        "feature": { "media": "pg-2016-09-03-13-48-06-copy", "title": "Party packages", "text": "Complete tableware for 10 or 20 guests — order online for collection.", "href": "/product-hire/party-packages/" },
+        "columns": [
+          { "title": "Tableware", "source": "categories", "slugs": ["crockery", "cutlery", "glassware", "linen"] },
+          { "title": "Furniture & equipment", "source": "categories", "slugs": ["chairs", "tables", "catering-equipment", "bar-accessories", "dance-floors", "miscellaneous"] }
+        ]
+      }
+    },
+    { "label": "Order Online", "href": "/product-hire/party-packages/" },
+    {
+      "label": "Gallery",
+      "href": "/gallery/",
+      "children": [
+        { "label": "Wedding marquees — inside", "href": "/gallery/wedding/" },
+        { "label": "Wedding marquees — outside", "href": "/gallery/wedding-marquees-outside-view/" },
+        { "label": "Wedding ceremony settings", "href": "/gallery/wedding-ceremony-settings/" },
+        { "label": "Corporate events", "href": "/gallery/corporate/" },
+        { "label": "Home parties", "href": "/gallery/home-parties/" },
+        { "label": "Long term hire", "href": "/gallery/long-term-hire/" },
+        { "label": "Festivals", "href": "/gallery/festivals/" }
+      ]
+    },
+    { "label": "Testimonials", "href": "/testimonials/" },
+    { "label": "News", "href": "/news/" },
+    {
+      "label": "About Us",
+      "href": "/about-us/",
+      "children": [
+        { "label": "About All in One", "href": "/about-us/" },
+        { "label": "Testimonials", "href": "/testimonials/" },
+        { "label": "Latest news", "href": "/news/" },
+        { "label": "Careers", "href": "/careers/" },
+        { "label": "FAQs", "href": "/faqs/" }
+      ]
+    },
+    { "label": "Contact Us", "href": "/contact-us/" }
+  ],
+  "footer": [
+    {
+      "title": "Marquee hire",
+      "items": [
+        { "label": "Weddings", "href": "/marquee-hire/weddings/" },
+        { "label": "Corporate events", "href": "/marquee-hire/event-marquees/" },
+        { "label": "Parties", "href": "/marquee-hire/party-marquees/" },
+        { "label": "Festivals", "href": "/marquee-hire/festivals/" },
+        { "label": "Long term hire", "href": "/marquee-hire/long-term-hire/" },
+        { "label": "Planning service", "href": "/marquee-hire/planning-service/" },
+        { "label": "Wedding packages", "href": "/marquee-hire/wedding-packages/" }
+      ]
+    },
+    {
+      "title": "Product hire",
+      "items": [
+        { "label": "All products", "href": "/product-hire/" },
+        { "label": "Party packages", "href": "/product-hire/party-packages/" },
+        { "label": "Chairs", "href": "/product-hire/chairs/" },
+        { "label": "Tables", "href": "/product-hire/tables/" },
+        { "label": "Glassware", "href": "/product-hire/glassware/" },
+        { "label": "Catering equipment", "href": "/product-hire/catering-equipment/" }
+      ]
+    },
+    {
+      "title": "Company",
+      "items": [
+        { "label": "About us", "href": "/about-us/" },
+        { "label": "Testimonials", "href": "/testimonials/" },
+        { "label": "Gallery", "href": "/gallery/" },
+        { "label": "News", "href": "/news/" },
+        { "label": "Careers", "href": "/careers/" },
+        { "label": "FAQs", "href": "/faqs/" }
+      ]
+    },
+    {
+      "title": "Get in touch",
+      "items": [
+        { "label": "Receive an estimate", "href": "/receive-an-estimate/" },
+        { "label": "Contact us", "href": "/contact-us/" },
+        { "label": "Pay online", "href": "/pay-online/" },
+        { "label": "Your basket", "href": "/basket/" }
+      ]
+    }
+  ],
+  "legal": [
+    { "label": "Privacy policy", "href": "/privacy-policy/" },
+    { "label": "Cookie policy", "href": "/cookie-policy/" },
+    { "label": "Terms & conditions", "href": "/terms-conditions/" },
+    { "label": "Sitemap", "href": "/sitemap/" }
+  ]
+}

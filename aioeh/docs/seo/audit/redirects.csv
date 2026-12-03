@@ -1,0 +1,12 @@
+url,hop,status,location,final_url,final_status,hops_total,loop,sources
+https://www.marqueehire.ie/?page_id=2,1,301,https://www.marqueehire.ie/equipment-hire/,https://www.marqueehire.ie/equipment-hire/,200,1,false,pattern-probe
+https://www.marqueehire.ie/?page_id=432,1,301,https://www.marqueehire.ie/marquee-hire/wedding-packages/,https://www.marqueehire.ie/marquee-hire/wedding-packages/,200,1,false,sitemap:/sitemap.xml
+https://www.marqueehire.ie/about/,1,301,https://www.marqueehire.ie/about-us/,https://www.marqueehire.ie/about-us/,200,1,false,pattern-probe
+https://www.marqueehire.ie/checkout/,1,302,https://www.marqueehire.ie/cart/,https://www.marqueehire.ie/cart/,200,1,false,sitemap:/wp-sitemap-posts-page-1.xml phase1-inventory pattern-probe
+https://www.marqueehire.ie/contact/,1,301,https://www.marqueehire.ie/contact-us/,https://www.marqueehire.ie/contact-us/,200,1,false,pattern-probe
+https://www.marqueehire.ie/home/,1,301,https://www.marqueehire.ie/,https://www.marqueehire.ie/,200,1,false,pattern-probe
+https://www.marqueehire.ie/index.php,1,301,https://www.marqueehire.ie/,https://www.marqueehire.ie/,200,1,false,pattern-probe
+https://www.marqueehire.ie/marquee-hire/wedding-marquees/,1,301,https://www.marqueehire.ie/gallery/wedding-marquees-outside-view/,https://www.marqueehire.ie/gallery/wedding-marquees-outside-view/,200,1,false,sitemap:/sitemap.xml
+https://www.marqueehire.ie/product/,1,301,https://www.marqueehire.ie/product-hire/,https://www.marqueehire.ie/product-hire/,200,1,false,pattern-probe
+https://www.marqueehire.ie/testimonials/,1,301,https://www.marqueehire.ie/company/testimonials/,https://www.marqueehire.ie/company/testimonials/,200,1,false,pattern-probe
+https://www.marqueehire.ie/title-to-go-here/,1,301,https://www.marqueehire.ie/equipment-hire-for-all-events/,https://www.marqueehire.ie/equipment-hire-for-all-events/,200,1,false,sitemap:/sitemap.xml

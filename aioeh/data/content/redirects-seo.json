@@ -1,0 +1,10 @@
+[
+  { "from": "/about/", "to": "/about-us/", "note": "Phase 6 audit: existing WordPress 301 alias (/about/ → /about-us/) preserved" },
+  { "from": "/contact/", "to": "/contact-us/", "note": "Phase 6 audit: existing WordPress 301 alias preserved" },
+  { "from": "/home/", "to": "/", "note": "Phase 6 audit: existing WordPress 301 alias of the homepage" },
+  { "from": "/index.php", "to": "/", "note": "Phase 6 audit: WordPress front controller alias of the homepage" },
+  { "from": "/product/", "to": "/product-hire/", "note": "Phase 6 audit: existing WordPress 301 (/product/ base → product hub)" },
+  { "from": "/author/", "to": "/news/", "match": "prefix", "note": "Phase 6 audit: author archives (admin, marie, graphedia-admin) duplicated the blog" },
+  { "from": "/my-account/", "to": "/basket/", "match": "prefix", "note": "Phase 6 audit: WooCommerce account area (incl. /my-account/lost-password/) — customer accounts not in scope (open question 8)" },
+  { "from": "/marquee-hire/special-offerspackages/", "to": "/marquee-hire/wedding-packages/", "note": "Phase 6 audit: dead URL still linked from /marquee-hire/ on the live site — recovers the internal link" }
+]
