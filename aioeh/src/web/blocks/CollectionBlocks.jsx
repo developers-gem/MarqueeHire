@@ -12,6 +12,7 @@ import { EmptyState, Spinner } from '../components/ui/States.jsx';
 
 // Form engine (React Hook Form + Zod) is code-split: only pages with a form block download it.
 const DynamicForm = lazy(() => import('../components/forms/DynamicForm.jsx').then((m) => ({ default: m.DynamicForm })));
+const ContactForm = lazy(() => import('../components/forms/ContactForm.jsx').then((m) => ({ default: m.ContactForm })));
 import { useSite } from '../hooks/site.js';
 import { cn } from '../lib/format.js';
 
@@ -191,7 +192,11 @@ export function FormBlock({ block }) {
           <h2 id={hid(block)} className="text-h2">{d.heading}</h2>
           <div className="rule" />
           {d.intro && <p className="mt-6 max-w-2xl">{d.intro}</p>}
-          <div className="mt-10"><Suspense fallback={<Spinner label="Loading form…" />}><DynamicForm form={d.form} /></Suspense></div>
+          <div className="mt-10">
+            <Suspense fallback={<Spinner label="Loading form…" />}>
+              {d.form?.key === 'contact' ? <ContactForm form={d.form} /> : <DynamicForm form={d.form} />}
+            </Suspense>
+          </div>
         </div>
         {d.aside === 'contact' && site && (
           <aside className="lg:col-span-4" aria-label="Other ways to reach us">

@@ -45,10 +45,28 @@ async function content(template, d = {}) {
     case 'password-reset':
       return { heading: 'Reset your password', intro: `Hi ${d.name || ''}, someone (hopefully you) asked to reset the password for your All in One Event Hire CMS account.`, cta: { label: 'Choose a new password', href: d.link }, outro: `This link works once and expires in ${d.minutes || 30} minutes. If you didn’t ask for this, ignore this email — your password won’t change.` };
     case 'enquiry-notification':
-      return { heading: `New enquiry ${d.number || ''}`, intro: 'A new enquiry has arrived from the website.', cta: d.link && { label: 'Open in the CMS', href: d.link } };
+      return {
+        heading: `New enquiry ${d.number || ''}`,
+        intro: 'A new enquiry has arrived from the website.',
+        rows: [
+          ['Reference', d.number],
+          ['Form', d.source],
+          ['Name', d.name],
+          ['Email', d.email],
+          ['Phone', d.phone],
+          ['Event type', d.eventType],
+          ['Location', d.eventLocation],
+          ['Event date', day(d.eventDate)],
+          ['Guests', d.guestCount != null ? String(d.guestCount) : ''],
+          ['Marquee', d.marqueeRequirements],
+          ['Additional', d.additionalRequirements],
+        ],
+        outro: d.message ? `Message:\n${d.message}` : undefined,
+        cta: d.link && { label: 'Open in the CMS', href: d.link },
+      };
     case 'enquiry-assigned':
       return { heading: `Enquiry ${d.number} assigned to you`, intro: `${d.by || 'A colleague'} assigned this enquiry to you.`, cta: d.link && { label: 'Open the enquiry', href: d.link } };
-    case 'enquiry-autoresponder': case 'contact-autoresponder': case 'estimate-autoresponder': case 'careers-autoresponder':
+    case 'enquiry-autoresponder': case 'contact-autoresponder': case 'contact-received': case 'estimate-autoresponder': case 'estimate-received': case 'careers-autoresponder':
       return { heading: 'Thanks for getting in touch', intro: `Hi ${d.name || ''}, thank you for contacting All in One Event Hire. Your reference is ${d.number}. A member of our team will reply within one working day.`, outro: 'If your event is within the next 48 hours, please phone us.' };
     case 'quote':
       return { heading: `Your quote ${d.number}`, intro: d.message || `Thank you for your enquiry. Here is your quote${d.title ? ` for ${d.title}` : ''}.`, rows: [['Quote', d.number], ['Total', d.total], ['Valid until', day(d.validUntil)]], list: (d.items || []).map((i) => `${i.qty ?? 1} × ${i.description || i.name || ''}`) };
@@ -115,7 +133,13 @@ let transporter = null;
 async function smtp() {
   if (transporter) return transporter;
   const nodemailer = (await import('nodemailer')).default;
-  transporter = nodemailer.createTransport(config.SMTP_URL, { pool: true, maxConnections: 3 });
+  transporter = nodemailer.createTransport(config.SMTP_URL, {
+    pool: true,
+    maxConnections: 3,
+    connectionTimeout: 8000,
+    greetingTimeout: 8000,
+    socketTimeout: 10000,
+  });
   return transporter;
 }
 
@@ -123,7 +147,7 @@ async function deliver(rec) {
   if (config.EMAIL_TRANSPORT !== 'smtp') return;
   try {
     const t = await smtp();
-    const info = await t.sendMail({ from: config.EMAIL_FROM, replyTo: config.EMAIL_REPLY_TO || undefined, to: rec.to.join(', '), subject: rec.subject, html: rec.html, text: rec.text });
+    const info = await t.sendMail({ from: config.EMAIL_FROM, replyTo: rec.data?.replyTo || config.EMAIL_REPLY_TO || undefined, to: rec.to.join(', '), subject: rec.subject, html: rec.html, text: rec.text });
     await Outbox.updateOne({ _id: rec._id }, { $set: { status: 'sent', sentAt: new Date(), providerId: info.messageId, error: null }, $inc: { attempts: 1 } });
   } catch (e) {
     const attempts = (rec.attempts || 0) + 1;
@@ -138,8 +162,8 @@ export async function sendEmail(msg) {
   const { html, text } = await renderEmail(msg.template, msg.data || {}, msg.subject);
   const rec = await Outbox.create({ ...msg, to, html, text, transport: config.EMAIL_TRANSPORT, status: config.EMAIL_TRANSPORT === 'smtp' ? 'sending' : 'queued', attempts: 0 });
   logger.info({ to: rec.to.length, template: msg.template, transport: config.EMAIL_TRANSPORT }, 'email');
-  // never block the user's request on the mail server
-  deliver(rec.toObject()).catch(() => {});
+  // Await delivery (errors are caught inside deliver and queued for retry) so serverless runtimes like Vercel complete SMTP sends.
+  await deliver(rec.toObject()).catch(() => {});
   return rec;
 }
 

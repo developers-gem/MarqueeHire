@@ -25,9 +25,19 @@ async function imageMeta(buf) {
   return meta;
 }
 async function derive(buf) {
-  const { dominant } = await sharp(buf).stats();
-  const blur = await sharp(buf).resize(16).webp({ quality: 40 }).toBuffer();
+  const oriented = await sharp(buf).rotate().toBuffer();
+  const { dominant } = await sharp(oriented).stats();
+  const blur = await sharp(oriented).resize(16).webp({ quality: 40 }).toBuffer();
   return { dominantColor: `#${[dominant.r, dominant.g, dominant.b].map((v) => v.toString(16).padStart(2, '0')).join('')}`, blurDataUrl: `data:image/webp;base64,${blur.toString('base64')}` };
+}
+
+function sniffNonImage(file) {
+  const ext = { 'video/mp4': 'mp4', 'video/webm': 'webm', 'video/quicktime': 'mov', 'application/pdf': 'pdf' }[file.mimetype];
+  if (!ext) throw new AppError(415, 'unsupported_type', 'Unsupported file type');
+  const head = file.buffer.subarray(0, 12).toString('latin1');
+  const sniff = ext === 'pdf' ? head.startsWith('%PDF') : ext === 'webm' ? file.buffer.readUInt32BE(0) === 0x1a45dfa3 : head.slice(4, 8) === 'ftyp';
+  if (!sniff) throw new AppError(422, 'bad_file', 'File contents do not match its type');
+  return ext;
 }
 
 const local = {
@@ -43,11 +53,7 @@ const local = {
       await fs.writeFile(path.join(ROOT, rel), out.data);
       return { kind: 'image', provider: 'local', file: rel, mime: 'image/webp', format: 'webp', width: out.info.width, height: out.info.height, bytes: out.info.size, ...(await derive(out.data)) };
     }
-    const ext = { 'video/mp4': 'mp4', 'video/webm': 'webm', 'video/quicktime': 'mov', 'application/pdf': 'pdf' }[file.mimetype];
-    if (!ext) throw new AppError(415, 'unsupported_type', 'Unsupported file type');
-    const head = file.buffer.subarray(0, 12).toString('latin1');
-    const sniff = ext === 'pdf' ? head.startsWith('%PDF') : ext === 'webm' ? file.buffer.readUInt32BE(0) === 0x1a45dfa3 : head.slice(4, 8) === 'ftyp';
-    if (!sniff) throw new AppError(422, 'bad_file', 'File contents do not match its type');
+    const ext = sniffNonImage(file);
     const rel = `uploads/${ym}/${id}-v${version}.${ext}`;
     await fs.mkdir(path.join(ROOT, path.dirname(rel)), { recursive: true });
     await fs.writeFile(path.join(ROOT, rel), file.buffer);
@@ -72,16 +78,25 @@ const cloudinary = {
   name: 'cloudinary',
   async store(file, { id, version, folder = 'uploads' }) {
     if (IMAGE_TYPES.includes(file.mimetype)) await imageMeta(file.buffer);
-    else if (![...VIDEO_TYPES, ...DOC_TYPES].includes(file.mimetype)) throw new AppError(415, 'unsupported_type', 'Unsupported file type');
+    else sniffNonImage(file);
     const c = await cld();
     const r = await new Promise((resolve, reject) =>
       c.uploader.upload_stream({ public_id: `${id}-v${version}`, folder: `aioeh/${folder}`, resource_type: 'auto', overwrite: true, colors: true }, (e, out) => (e ? reject(e) : resolve(out))).end(file.buffer));
-    const kind = r.resource_type === 'video' ? 'video' : r.format === 'pdf' ? 'document' : 'image';
+    const kind = r.resource_type === 'video' ? 'video' : (r.resource_type === 'raw' || r.format === 'pdf') ? 'document' : 'image';
     const extra = kind === 'image' ? await derive(file.buffer) : {};
     return { kind, provider: 'cloudinary', publicId: r.public_id, url: r.secure_url, mime: file.mimetype, format: r.format, width: r.width, height: r.height, bytes: r.bytes, duration: r.duration, ...extra };
   },
   async remove(doc) {
-    if (doc.publicId) await (await cld()).uploader.destroy(doc.publicId, { resource_type: doc.kind === 'video' ? 'video' : 'image', invalidate: true });
+    if (!doc.publicId) return;
+    const c = await cld();
+    const resourceType = doc.kind === 'video' ? 'video' : doc.url?.includes('/raw/upload/') ? 'raw' : 'image';
+    let res = await c.uploader.destroy(doc.publicId, { resource_type: resourceType, invalidate: true });
+    if (doc.kind === 'document' && resourceType === 'image' && res?.result === 'not found') {
+      res = await c.uploader.destroy(doc.publicId, { resource_type: 'raw', invalidate: true });
+    }
+    if (res?.result && res.result !== 'ok' && res.result !== 'not found') {
+      throw new Error(`Cloudinary destroy returned "${res.result}" for ${doc.publicId}`);
+    }
   },
 };
 

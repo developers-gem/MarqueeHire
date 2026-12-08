@@ -7,6 +7,7 @@ import { mediaStore, removeStored, IMAGE_TYPES, VIDEO_TYPES, DOC_TYPES } from '.
 import { toPublicMedia } from './media.js';
 import { contentChanged } from './publish.js';
 import { config } from '../config.js';
+import { logger } from '../lib/logger.js';
 import { escapeRegex } from '../lib/listQuery.js';
 import { videoEmbedUrl } from '#shared/blocks';
 
@@ -65,6 +66,7 @@ export async function upload(user, files, folderInput) {
       const title = safeName(f.originalname).replace(/\.[^.]+$/, '').replace(/[-_]+/g, ' ').trim().slice(0, 120);
       created.push((await Media.create({ _id: id, ...stored, originalName: safeName(f.originalname), title, alt: '', folder, createdBy: user.id, updatedBy: user.id })).toObject());
     } catch (e) {
+      if (!e?.status || e.status >= 500) logger.error({ err: e, file: safeName(f.originalname), provider: config.MEDIA_PROVIDER }, 'Media upload failed');
       failed.push({ file: safeName(f.originalname), message: e.status && e.status < 500 ? e.message : 'Could not process this file' });
     }
   }
@@ -98,7 +100,7 @@ export async function replace(user, id, f) {
   const version = (before.version || 1) + 1;
   const stored = await mediaStore().store(f, { id: before._id, version, folder: before.folder });
   const d = await Media.findByIdAndUpdate(before._id, { $set: { ...stored, version, originalName: safeName(f.originalname), updatedBy: user.id } }, { returnDocument: 'after' }).lean();
-  await removeStored(before).catch(() => {});
+  await removeStored(before).catch((err) => logger.warn({ err, mediaId: before._id, provider: before.provider, publicId: before.publicId }, 'Failed to remove previous media asset'));
   contentChanged('media');
   return (await view([d]))[0];
 }
@@ -109,6 +111,7 @@ export async function remove(id) {
   const usage = await MediaUsage.find({ media: d._id }).lean();
   if (usage.length) throw new AppError(409, 'in_use', `Used in ${usage.length} place(s): ${usage.slice(0, 5).map((u) => u.label).join(', ')}. Remove it there first.`, usage.map((u) => ({ entityType: u.entityType, entityId: u.entityId, label: u.label })));
   await Media.deleteOne({ _id: d._id });
-  await removeStored(d).catch(() => {});
+  await removeStored(d).catch((err) => logger.warn({ err, mediaId: d._id, provider: d.provider, publicId: d.publicId }, 'Failed to remove stored media asset'));
+  contentChanged('media');
   return d;
 }

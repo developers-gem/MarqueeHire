@@ -38,6 +38,8 @@ const Env = z.object({
   SMTP_URL: z.string().optional(),
   EMAIL_FROM: z.string().default('All in One Event Hire <no-reply@localhost>'),
   EMAIL_REPLY_TO: z.string().optional(),
+  /** Optional override for enquiry notification recipient(s) (comma-separated); falls back to CMS form notifyEmails */
+  ENQUIRY_NOTIFY_EMAIL: z.string().optional(),
   /** Production only: allow EMAIL_TRANSPORT=outbox (e.g. a staging server that must not email customers) */
   ALLOW_OUTBOX_EMAIL: z.enum(['true', 'false']).default('false'),
   /** Public URL of the admin app — used in password-reset emails */

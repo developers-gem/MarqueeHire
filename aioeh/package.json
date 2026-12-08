@@ -4,7 +4,9 @@
   "private": true,
   "type": "module",
   "description": "All in One Event Hire — website, CMS and API in one Next.js application",
-  "engines": { "node": ">=22.12" },
+  "engines": {
+    "node": ">=22.12"
+  },
   "imports": {
     "#shared/*": "./src/shared/*.js",
     "#server/*": "./src/server/*"

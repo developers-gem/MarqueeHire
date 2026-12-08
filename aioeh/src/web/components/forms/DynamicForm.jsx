@@ -170,7 +170,7 @@ export function DynamicForm({ form, onSuccess, initialValues }) {
       <div className="mt-8 flex flex-wrap items-center gap-3">
         {multi && step > 0 && <Button type="button" variant="secondary" onClick={() => setStep(step - 1)}><Icon name="chevron-left" size={18} /> Back</Button>}
         <Button type="submit" loading={isSubmitting}>
-          {isLast ? form.submitLabel : 'Continue'} {!isSubmitting && <Icon name="arrow" size={18} />}
+          {isLast ? form.submitLabel : '  inue'} {!isSubmitting && <Icon name="arrow" size={18} />}
         </Button>
         {multi && <span className="text-sm text-muted">Step {step + 1} of {form.steps.length}</span>}
       </div>

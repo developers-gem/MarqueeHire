@@ -46,8 +46,32 @@ export async function createFromWebsite(fields, o) {
     purgeAt: new Date(Date.now() + (o.retentionDays || form?.retentionDays || 730) * DAY),
   });
   await touch(customer?._id, 'enquiries');
-  const recipients = form?.notifyEmails?.length ? form.notifyEmails : [];
-  if (recipients.length) await sendEmail({ to: recipients, template: 'enquiry-notification', subject: `New ${form?.name || 'website'} enquiry ${e.number} from ${e.name}`, data: { enquiryId: String(e._id), number: e.number, link: `${config.adminUrl}/enquiries?open=${e._id}` } });
+  const override = config.ENQUIRY_NOTIFY_EMAIL ? config.ENQUIRY_NOTIFY_EMAIL.split(',').map((s) => s.trim()).filter(Boolean) : [];
+  const recipients = override.length ? override : (form?.notifyEmails?.length ? form.notifyEmails : []);
+  if (recipients.length) {
+    await sendEmail({
+      to: recipients,
+      template: 'enquiry-notification',
+      subject: `New ${form?.name || 'website'} enquiry ${e.number} from ${e.name}`,
+      data: {
+        enquiryId: String(e._id),
+        number: e.number,
+        source: form?.name || o.formKey || o.source,
+        name: e.name,
+        email: e.email,
+        phone: e.phone,
+        eventType: e.eventType,
+        eventLocation: e.eventLocation,
+        eventDate: e.eventDate,
+        guestCount: e.guestCount,
+        marqueeRequirements: e.marqueeRequirements,
+        additionalRequirements: e.additionalRequirements,
+        message: e.message,
+        replyTo: e.email,
+        link: `${config.adminUrl}/enquiries?open=${e._id}`,
+      },
+    });
+  }
   if (form?.autoresponder && e.email) await sendEmail({ to: e.email, template: form.autoresponder, subject: 'Thanks for getting in touch — All in One Event Hire', data: { name: e.name, number: e.number } });
   return e;
 }
