@@ -9,7 +9,7 @@ import { AppError, notFound, unprocessable } from '../lib/errors.js';
 import { escapeRegex, sortSpec } from '../lib/listQuery.js';
 import { sendEmail } from './email.js';
 import { upsertFromContact, touch } from './customers.js';
-import { config } from '../config.js';
+import { config, parseEmailList } from '../config.js';
 
 const DAY = 86400_000;
 const STRUCTURED = ['name', 'email', 'phone', 'eventType', 'eventLocation', 'eircode', 'eventDate', 'guestCount', 'marqueeRequirements', 'additionalRequirements', 'message'];
@@ -46,7 +46,7 @@ export async function createFromWebsite(fields, o) {
     purgeAt: new Date(Date.now() + (o.retentionDays || form?.retentionDays || 730) * DAY),
   });
   await touch(customer?._id, 'enquiries');
-  const override = config.ENQUIRY_NOTIFY_EMAIL ? config.ENQUIRY_NOTIFY_EMAIL.split(',').map((s) => s.trim()).filter(Boolean) : [];
+  const override = parseEmailList(config.ENQUIRY_NOTIFY_EMAIL);
   const recipients = override.length ? override : (form?.notifyEmails?.length ? form.notifyEmails : []);
   if (recipients.length) {
     await sendEmail({

@@ -16,6 +16,7 @@ import { productMode, calculateCharges, validateHireDates, PRICING_UNITS } from 
 import { withMedia } from './media.js';
 import { sendEmail } from './email.js';
 import { getSetting } from './settings.js';
+import { config, parseEmailList } from '../config.js';
 import { upsertFromContact, touch } from './customers.js';
 import { createPayment } from './payments/index.js';
 
@@ -213,7 +214,8 @@ export async function checkout(b, body, { idempotencyKey } = {}) {
   b.orderId = String(order._id);
   await b.save();
   await touch(customer?._id, 'orders');
-  const office = (await getSetting('site')).email || 'info@allinoneeventhire.ie';
+  const override = parseEmailList(config.ORDER_NOTIFY_EMAIL);
+  const office = override.length ? override : ((await getSetting('site')).email || 'info@allinoneeventhire.ie');
   await sendEmail({ to: office, template: 'order-notification', subject: `New online order ${number} for ${b.hireDate}${charges.priceToBeConfirmed ? ' (needs pricing)' : ''}`, data: { orderId: String(order._id) } });
 
   if (payNow) {
@@ -251,3 +253,7 @@ export async function getOrderForCustomer(number, token) {
     canRetryPayment: o.status === 'pending_payment', totalLabel: formatEUR(o.charges?.totalCents ?? o.totals?.total ?? 0),
   };
 }
+
+
+
+

@@ -11,7 +11,7 @@
 import crypto from 'node:crypto';
 import { Payment, PaymentRequest, Order, WebhookEvent, Customer } from '../../models/index.js';
 import { getSetting } from '../settings.js';
-import { config } from '../../config.js';
+import { config, parseEmailList } from '../../config.js';
 import { AppError, notFound, unprocessable, zodDetails } from '../../lib/errors.js';
 import { formatEUR, payOnlineSchema as sharedPayOnlineSchema } from '#shared/commerce';
 import { getProvider } from './provider.js';
@@ -20,7 +20,10 @@ import { logger } from '../../lib/logger.js';
 import { upsertFromContact } from '../customers.js';
 
 const site = () => config.SITE_URL.replace(/\/$/, '');
-const notifyTo = async () => (await getSetting('payments')).notifyEmail || (await getSetting('site')).email || 'info@allinoneeventhire.ie';
+const notifyTo = async () => {
+  const override = parseEmailList(config.ORDER_NOTIFY_EMAIL);
+  return override.length ? override : ((await getSetting('payments')).notifyEmail || (await getSetting('site')).email || 'info@allinoneeventhire.ie');
+};
 
 /** Allowed status transitions (provider-reported). Late success after a failure/expiry is accepted — the provider is authoritative. */
 const TRANSITIONS = {

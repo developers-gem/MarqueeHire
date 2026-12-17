@@ -40,6 +40,8 @@ const Env = z.object({
   EMAIL_REPLY_TO: z.string().optional(),
   /** Optional override for enquiry notification recipient(s) (comma-separated); falls back to CMS form notifyEmails */
   ENQUIRY_NOTIFY_EMAIL: z.string().optional(),
+  /** Optional override for online order and payment notification recipient(s) (comma-separated); falls back to WebsiteSettings email */
+  ORDER_NOTIFY_EMAIL: z.string().optional(),
   /** Production only: allow EMAIL_TRANSPORT=outbox (e.g. a staging server that must not email customers) */
   ALLOW_OUTBOX_EMAIL: z.enum(['true', 'false']).default('false'),
   /** Public URL of the admin app — used in password-reset emails */
@@ -90,6 +92,9 @@ if (!building && parsed.success && parsed.data.NODE_ENV === 'production' && pars
   console.error('Production needs a real email transport (EMAIL_TRANSPORT=smtp + SMTP_URL) — password resets and enquiry notifications depend on it. On staging set ALLOW_OUTBOX_EMAIL=true.');
   process.exit(1);
 }
+/** Parse a comma-separated list of email addresses from env config. @param {string | undefined} v */
+export const parseEmailList = (v) => (v ? String(v).split(',').map((s) => s.trim()).filter(Boolean) : []);
+
 export const config = {
   ...parsed.data,
   isProd: parsed.data.NODE_ENV === 'production',

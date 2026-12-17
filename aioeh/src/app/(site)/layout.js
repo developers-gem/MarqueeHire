@@ -29,6 +29,13 @@ export default async function RootLayout({ children }) {
     <html lang="en-IE" className="scroll-smooth">
       <head>
         <script nonce={nonce} dangerouslySetInnerHTML={{ __html: CONSENT_DEFAULTS }} />
+        <script async nonce={nonce} src="https://www.googletagmanager.com/gtag/js?id=G-Z8MSCC30V0" />
+        <script
+          nonce={nonce}
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-Z8MSCC30V0');`,
+          }}
+        />
       </head>
       <body>
         <Shell boot={bootstrap} siteUrl={siteUrl} overlayPaths={overlayPaths}>{children}</Shell>
